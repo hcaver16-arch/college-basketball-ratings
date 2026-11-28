@@ -1,24 +1,34 @@
 {
-  "as_of_utc": "2026-11-27T22:55:45+00:00",
-  "discovered_d1_team_game_boxscores": 2619,
-  "verified_d1_team_game_boxscores": 2617,
-  "unverified_d1_team_game_boxscores": 2,
+  "as_of_utc": "2026-11-28T21:52:53+00:00",
+  "discovered_d1_team_game_boxscores": 2741,
+  "verified_d1_team_game_boxscores": 2737,
+  "unverified_d1_team_game_boxscores": 4,
   "espn_source_score_mismatch_boxscores": 0,
   "possible_parser_scoring_gap_boxscores": 0,
-  "observed_boxscore_coverage": 0.9992,
-  "athletes_with_observed_games": 5130,
+  "observed_boxscore_coverage": 0.9985,
+  "athletes_with_observed_games": 5141,
   "player_leaders_publishable": true,
   "publication_minimum_observed_games": 30,
   "publication_minimum_coverage": 0.95,
   "unverified_examples": [
     {
-      "game_id": "401929181",
-      "team": "South Alabama Jaguars",
+      "game_id": "401929289",
+      "team": "Mississippi State Bulldogs",
       "reason": "No player rows found for this D1 team"
     },
     {
-      "game_id": "401929181",
-      "team": "Fresno State Bulldogs",
+      "game_id": "401929289",
+      "team": "Penn State Nittany Lions",
+      "reason": "No player rows found for this D1 team"
+    },
+    {
+      "game_id": "401920737",
+      "team": "Northwestern Wildcats",
+      "reason": "No player rows found for this D1 team"
+    },
+    {
+      "game_id": "401920737",
+      "team": "Northeastern Huskies",
       "reason": "No player rows found for this D1 team"
     }
   ],
@@ -27,11 +37,11 @@
   "version": 228,
   "division": "mens",
   "season": "2026-27",
-  "last_discovered_date_et": "2026-11-27",
+  "last_discovered_date_et": "2026-11-28",
   "verified_d1_team_directory_count": 365,
   "scoreboard_dates_fetched": 6,
-  "summary_games_fetched": 32,
-  "last_collection_run_utc": "2026-11-27T22:55:45+00:00",
+  "summary_games_fetched": 66,
+  "last_collection_run_utc": "2026-11-28T21:52:53+00:00",
   "source": "ESPN group-50 scoreboard and ESPN per-game individual boxscores",
   "historical_first_forecasts_modified": false
 }
