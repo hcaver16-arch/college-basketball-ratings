@@ -2,7 +2,7 @@
   "version": 260,
   "model_id": "multifactor_shadow_v260",
   "mode": "INDEPENDENT_RESEARCH_SHADOW",
-  "generated_utc": "2026-11-29T22:10:26Z",
+  "generated_utc": "2026-11-30T04:16:03Z",
   "season": "2026-27",
   "coefficients_untrained_and_frozen": {
     "ridge": 8.0,
@@ -56,15 +56,32 @@
         "Source game results and player boxscores only from earlier ET dates; not same-day live games."
       ],
       "coaching_source": {
-        "status": "unavailable",
-        "reason": "503 Server Error: Backend fetch failed for url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/mens-college-basketball/seasons/2026/coaches?limit=100&page=1",
-        "observed_at_utc": "2026-11-29T22:10:26.145530+00:00",
-        "seasons": [],
-        "qualified_teams": 0
+        "status": "not_verified",
+        "observed_at_utc": "2026-11-30T04:16:03.846297+00:00",
+        "seasons": [
+          {
+            "season": 2026,
+            "pages": 4,
+            "rows": 374,
+            "explicit_unique_head_coaches": 0,
+            "source": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/mens-college-basketball/seasons/2026/coaches",
+            "basis": "ESPN catalog rows with explicit head-coach designation and unique team association"
+          },
+          {
+            "season": 2027,
+            "pages": 4,
+            "rows": 381,
+            "explicit_unique_head_coaches": 0,
+            "source": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/mens-college-basketball/seasons/2027/coaches",
+            "basis": "ESPN catalog rows with explicit head-coach designation and unique team association"
+          }
+        ],
+        "qualified_teams": 0,
+        "warning": "Coach ID continuity is not coach quality. Assistants, anonymous roles and ambiguous entries are excluded."
       },
       "events_discovered": 262,
-      "new_immutable_forecasts": 11,
-      "new_final_results": 27
+      "new_immutable_forecasts": 1,
+      "new_final_results": 19
     },
     "womens": {
       "official_source_utc": "2026-11-29T20:45:23Z",
@@ -105,59 +122,76 @@
         "Source game results and player boxscores only from earlier ET dates; not same-day live games."
       ],
       "coaching_source": {
-        "status": "unavailable",
-        "reason": "503 Server Error: Backend fetch failed for url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/womens-college-basketball/seasons/2026/coaches?limit=100&page=1",
-        "observed_at_utc": "2026-11-29T22:10:26.145530+00:00",
-        "seasons": [],
-        "qualified_teams": 0
+        "status": "not_verified",
+        "observed_at_utc": "2026-11-30T04:16:03.846297+00:00",
+        "seasons": [
+          {
+            "season": 2026,
+            "pages": 4,
+            "rows": 375,
+            "explicit_unique_head_coaches": 0,
+            "source": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/womens-college-basketball/seasons/2026/coaches",
+            "basis": "ESPN catalog rows with explicit head-coach designation and unique team association"
+          },
+          {
+            "season": 2027,
+            "pages": 4,
+            "rows": 377,
+            "explicit_unique_head_coaches": 0,
+            "source": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/womens-college-basketball/seasons/2027/coaches",
+            "basis": "ESPN catalog rows with explicit head-coach designation and unique team association"
+          }
+        ],
+        "qualified_teams": 0,
+        "warning": "Coach ID continuity is not coach quality. Assistants, anonymous roles and ambiguous entries are excluded."
       },
       "events_discovered": 274,
-      "new_immutable_forecasts": 16,
-      "new_final_results": 43
+      "new_immutable_forecasts": 2,
+      "new_final_results": 16
     }
   },
-  "total_immutable_forecasts": 382,
-  "total_final_results": 320,
+  "total_immutable_forecasts": 385,
+  "total_final_results": 355,
   "comparison_with_immutable_official_forecasts": {
     "mens": {
       "shadow_all_locked_games": {
-        "games": 137,
-        "mae": 9.8027,
-        "signed_bias": -0.1788,
-        "winner_accuracy": 0.7372
+        "games": 156,
+        "mae": 9.6707,
+        "signed_bias": -0.2026,
+        "winner_accuracy": 0.7436
       },
       "same_game_paired_shadow": {
-        "games": 137,
-        "mae": 9.8027,
-        "signed_bias": -0.1788,
-        "winner_accuracy": 0.7372
+        "games": 156,
+        "mae": 9.6707,
+        "signed_bias": -0.2026,
+        "winner_accuracy": 0.7436
       },
       "same_game_paired_official": {
-        "games": 137,
-        "mae": 10.5964,
-        "signed_bias": 1.081,
-        "winner_accuracy": 0.6788
+        "games": 156,
+        "mae": 10.5486,
+        "signed_bias": 1.238,
+        "winner_accuracy": 0.6859
       },
       "informative_only_note": "Small early samples are observational; do not select model parameters on these results."
     },
     "womens": {
       "shadow_all_locked_games": {
-        "games": 183,
-        "mae": 13.0616,
-        "signed_bias": 1.5413,
-        "winner_accuracy": 0.6667
+        "games": 199,
+        "mae": 13.0712,
+        "signed_bias": 1.4804,
+        "winner_accuracy": 0.6533
       },
       "same_game_paired_shadow": {
-        "games": 183,
-        "mae": 13.0616,
-        "signed_bias": 1.5413,
-        "winner_accuracy": 0.6667
+        "games": 199,
+        "mae": 13.0712,
+        "signed_bias": 1.4804,
+        "winner_accuracy": 0.6533
       },
       "same_game_paired_official": {
-        "games": 183,
-        "mae": 14.1513,
-        "signed_bias": 2.6779,
-        "winner_accuracy": 0.6339
+        "games": 199,
+        "mae": 14.0387,
+        "signed_bias": 2.5354,
+        "winner_accuracy": 0.6181
       },
       "informative_only_note": "Small early samples are observational; do not select model parameters on these results."
     }
