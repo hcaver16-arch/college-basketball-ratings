@@ -1,7 +1,7 @@
 {
   "version": 227,
-  "as_of_utc": "2026-11-23T16:32:36.898977+00:00",
-  "asof_date": "2026-11-23",
+  "as_of_utc": "2026-12-01T06:05:55.641691+00:00",
+  "asof_date": "2026-12-01",
   "notes": [
     "RESEARCH ONLY. No values are loaded into official rating snapshots, model lines, or forecast archives.",
     "Opponents anchored to preseason priors; 5 completed rated D1 games against 3 opponents before a provisional estimate is calculated.",
@@ -14,7 +14,7 @@
       "verified_d1_count": 365,
       "missing_official_d1_ratings": 0,
       "source_confirmed_transition_count": 1,
-      "research_only_estimate_count": 0,
+      "research_only_estimate_count": 1,
       "blocked_from_official_forecasts": [
         "West Florida Argonauts"
       ],
@@ -25,7 +25,7 @@
       "verified_d1_count": 363,
       "missing_official_d1_ratings": 0,
       "source_confirmed_transition_count": 1,
-      "research_only_estimate_count": 0,
+      "research_only_estimate_count": 1,
       "blocked_from_official_forecasts": [
         "West Florida Argonauts"
       ],
