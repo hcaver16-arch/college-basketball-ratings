@@ -1,6 +1,6 @@
 {
   "version": 235,
-  "asof_utc": "2026-12-01T03:05:19Z",
+  "asof_utc": "2026-12-02T11:16:30Z",
   "mode": "track",
   "status": "RESEARCH_ONLY_NOT_DEPLOYED",
   "divisions": {
@@ -27,42 +27,42 @@
           "qualified_roster_evidence": true
         }
       },
-      "new_pregame_pairs": 18,
+      "new_pregame_pairs": 25,
       "scope": "IMMUTABLE_PROSPECTIVE_ONLY_NEW_GAMES",
       "prospective": {
-        "matched_games": 248,
-        "informative_model_disagreement_games": 206,
+        "matched_games": 266,
+        "informative_model_disagreement_games": 221,
         "official_preseason_only": {
-          "games": 248,
-          "mae": 12.4665,
-          "rmse": 15.7477,
-          "winner_accuracy": 0.6734,
-          "signed_bias": 4.2954
+          "games": 266,
+          "mae": 12.3805,
+          "rmse": 15.5986,
+          "winner_accuracy": 0.6692,
+          "signed_bias": 3.9305
         },
         "experimental_roster_preseason": {
-          "games": 248,
-          "mae": 12.402,
-          "rmse": 15.6767,
-          "winner_accuracy": 0.6774,
-          "signed_bias": 4.2572
+          "games": 266,
+          "mae": 12.318,
+          "rmse": 15.5288,
+          "winner_accuracy": 0.6729,
+          "signed_bias": 3.8914
         },
         "informative_only_baseline": {
-          "games": 206,
-          "mae": 12.7059,
-          "rmse": 16.194,
-          "winner_accuracy": 0.699,
-          "signed_bias": 4.3491
+          "games": 221,
+          "mae": 12.5944,
+          "rmse": 16.0133,
+          "winner_accuracy": 0.6968,
+          "signed_bias": 4.1003
         },
         "informative_only_roster": {
-          "games": 206,
-          "mae": 12.6281,
-          "rmse": 16.1106,
-          "winner_accuracy": 0.7039,
-          "signed_bias": 4.3028
+          "games": 221,
+          "mae": 12.5187,
+          "rmse": 15.931,
+          "winner_accuracy": 0.7014,
+          "signed_bias": 4.0531
         },
         "status": "EXPLORATORY_MINIMUM_NOT_INDEPENDENT_VALIDATION"
       },
-      "locked_first_forecasts": 267
+      "locked_first_forecasts": 292
     },
     "womens": {
       "source": {
@@ -80,42 +80,42 @@
         "qualified_d1_median_abs_rank_change": 1.0,
         "qualified_d1_rank_shift_gt_5": 6
       },
-      "new_pregame_pairs": 7,
+      "new_pregame_pairs": 32,
       "scope": "IMMUTABLE_PROSPECTIVE_ONLY_NEW_GAMES",
       "prospective": {
-        "matched_games": 298,
-        "informative_model_disagreement_games": 229,
+        "matched_games": 305,
+        "informative_model_disagreement_games": 236,
         "official_preseason_only": {
-          "games": 298,
-          "mae": 12.9285,
-          "rmse": 16.0394,
-          "winner_accuracy": 0.7282,
-          "signed_bias": 2.4988
+          "games": 305,
+          "mae": 12.851,
+          "rmse": 15.9463,
+          "winner_accuracy": 0.7311,
+          "signed_bias": 2.5206
         },
         "experimental_roster_preseason": {
-          "games": 298,
-          "mae": 12.9024,
-          "rmse": 16.0013,
-          "winner_accuracy": 0.7282,
-          "signed_bias": 2.4912
+          "games": 305,
+          "mae": 12.8247,
+          "rmse": 15.9083,
+          "winner_accuracy": 0.7311,
+          "signed_bias": 2.514
         },
         "informative_only_baseline": {
-          "games": 229,
-          "mae": 12.9404,
-          "rmse": 15.9328,
-          "winner_accuracy": 0.7205,
-          "signed_bias": 2.5446
+          "games": 236,
+          "mae": 12.8398,
+          "rmse": 15.8148,
+          "winner_accuracy": 0.7246,
+          "signed_bias": 2.5714
         },
         "informative_only_roster": {
-          "games": 229,
-          "mae": 12.9073,
-          "rmse": 15.8835,
-          "winner_accuracy": 0.7205,
-          "signed_bias": 2.5336
+          "games": 236,
+          "mae": 12.8068,
+          "rmse": 15.7659,
+          "winner_accuracy": 0.7246,
+          "signed_bias": 2.5619
         },
         "status": "EXPLORATORY_MINIMUM_NOT_INDEPENDENT_VALIDATION"
       },
-      "locked_first_forecasts": 306
+      "locked_first_forecasts": 338
     }
   },
   "baseline_model_id": "v235_2025_26_preseason_only",
