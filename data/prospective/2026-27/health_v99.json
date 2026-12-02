@@ -1,12 +1,12 @@
 {
   "version": 226,
   "season": "2026-27",
-  "checked_at_utc": "2026-12-01T03:11:36+00:00",
+  "checked_at_utc": "2026-12-02T03:35:38+00:00",
   "status": "ok",
   "divisions": {
     "mens": {
       "status": "ok",
-      "games_seen": 333,
+      "games_seen": 307,
       "upcoming_12h": 0,
       "upcoming_3h": 0,
       "verified_d1_upcoming_12h": 0,
@@ -15,15 +15,15 @@
       "expected_forecast_holds": [],
       "excluded_non_d1_upcoming_12h": 0,
       "d1_classification_available": true,
-      "official_forecasts_total": 1606,
-      "final_results_total": 1528,
-      "results_waiting_for_next_archive": 0,
-      "archive_as_of_utc": "2026-12-01T02:34:46+00:00",
+      "official_forecasts_total": 1671,
+      "final_results_total": 1535,
+      "results_waiting_for_next_archive": 2,
+      "archive_as_of_utc": "2026-12-01T12:11:26+00:00",
       "issues": []
     },
     "womens": {
       "status": "ok",
-      "games_seen": 347,
+      "games_seen": 334,
       "upcoming_12h": 0,
       "upcoming_3h": 0,
       "verified_d1_upcoming_12h": 0,
@@ -32,10 +32,10 @@
       "expected_forecast_holds": [],
       "excluded_non_d1_upcoming_12h": 0,
       "d1_classification_available": true,
-      "official_forecasts_total": 1560,
-      "final_results_total": 1512,
-      "results_waiting_for_next_archive": 0,
-      "archive_as_of_utc": "2026-12-01T02:34:46+00:00",
+      "official_forecasts_total": 1618,
+      "final_results_total": 1518,
+      "results_waiting_for_next_archive": 5,
+      "archive_as_of_utc": "2026-12-01T12:11:26+00:00",
       "issues": []
     }
   },
