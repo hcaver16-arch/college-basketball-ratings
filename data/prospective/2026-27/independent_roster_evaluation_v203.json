@@ -1,7 +1,7 @@
 {
   "version": 203,
   "season": "2026-27",
-  "as_of_utc": "2026-12-02T11:19:35.531985Z",
+  "as_of_utc": "2026-12-03T15:18:50.943814Z",
   "status": "PROSPECTIVE_RESEARCH_ONLY_NOT_DEPLOYED",
   "production_model_modified": false,
   "published_pregame_forecasts_unchanged": true,
@@ -462,9 +462,8 @@
   "new_pairs": 0,
   "total_pairs": 2,
   "skipped": {
-    "invalid_evidence_or_pregame_timing": 1601,
-    "baseline_prediction_not_fresh_no_backfill": 68,
-    "one_or_both_teams_lack_verified_evidence": 28
+    "invalid_evidence_or_pregame_timing": 1669,
+    "baseline_prediction_not_fresh_no_backfill": 47
   },
   "paired_results": {
     "mens": {
@@ -486,25 +485,20 @@
   "matchup_readiness": {
     "source": "V97 first official pregame forecast journal, future start times only",
     "counts": {
-      "upcoming_locked_mens_baselines": 96,
-      "neither_team_qualified": 93,
-      "exactly_one_team_qualified": 3,
-      "upcoming_opponents_missing_qualification": 3
+      "upcoming_locked_mens_baselines": 47,
+      "neither_team_qualified": 45,
+      "exactly_one_team_qualified": 2,
+      "upcoming_opponents_missing_qualification": 2
     },
     "opponents_to_prioritize": [
       {
-        "team_id": "2110",
-        "team": "Central Arkansas Bears",
+        "team_id": "356",
+        "team": "Illinois Fighting Illini",
         "upcoming_one_sided_games": 1
       },
       {
-        "team_id": "2390",
-        "team": "Miami Hurricanes",
-        "upcoming_one_sided_games": 1
-      },
-      {
-        "team_id": "135",
-        "team": "Minnesota Golden Gophers",
+        "team_id": "314",
+        "team": "Iona Gaels",
         "upcoming_one_sided_games": 1
       }
     ],
