@@ -1,7 +1,7 @@
 {
   "version": 203,
   "season": "2026-27",
-  "as_of_utc": "2026-12-04T21:13:03.959437Z",
+  "as_of_utc": "2026-12-05T20:55:21.746337Z",
   "status": "PROSPECTIVE_RESEARCH_ONLY_NOT_DEPLOYED",
   "production_model_modified": false,
   "published_pregame_forecasts_unchanged": true,
@@ -462,8 +462,8 @@
   "new_pairs": 0,
   "total_pairs": 2,
   "skipped": {
-    "invalid_evidence_or_pregame_timing": 1716,
-    "baseline_prediction_not_fresh_no_backfill": 118
+    "invalid_evidence_or_pregame_timing": 1786,
+    "baseline_prediction_not_fresh_no_backfill": 87
   },
   "paired_results": {
     "mens": {
@@ -485,30 +485,20 @@
   "matchup_readiness": {
     "source": "V97 first official pregame forecast journal, future start times only",
     "counts": {
-      "upcoming_locked_mens_baselines": 136,
-      "neither_team_qualified": 129,
+      "upcoming_locked_mens_baselines": 97,
+      "neither_team_qualified": 90,
       "exactly_one_team_qualified": 7,
       "upcoming_opponents_missing_qualification": 7
     },
     "opponents_to_prioritize": [
       {
-        "team_id": "2181",
-        "team": "Drake Bulldogs",
+        "team_id": "2086",
+        "team": "Butler Bulldogs",
         "upcoming_one_sided_games": 1
       },
       {
-        "team_id": "356",
-        "team": "Illinois Fighting Illini",
-        "upcoming_one_sided_games": 1
-      },
-      {
-        "team_id": "314",
-        "team": "Iona Gaels",
-        "upcoming_one_sided_games": 1
-      },
-      {
-        "team_id": "269",
-        "team": "Marquette Golden Eagles",
+        "team_id": "152",
+        "team": "NC State Wolfpack",
         "upcoming_one_sided_games": 1
       },
       {
@@ -522,8 +512,18 @@
         "upcoming_one_sided_games": 1
       },
       {
+        "team_id": "2561",
+        "team": "Siena Saints",
+        "upcoming_one_sided_games": 1
+      },
+      {
         "team_id": "326",
         "team": "Texas State Bobcats",
+        "upcoming_one_sided_games": 1
+      },
+      {
+        "team_id": "261",
+        "team": "Vermont Catamounts",
         "upcoming_one_sided_games": 1
       }
     ],
