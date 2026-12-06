@@ -1,7 +1,7 @@
 {
   "version": 203,
   "season": "2026-27",
-  "as_of_utc": "2026-12-05T20:55:21.746337Z",
+  "as_of_utc": "2026-12-06T20:56:41.930869Z",
   "status": "PROSPECTIVE_RESEARCH_ONLY_NOT_DEPLOYED",
   "production_model_modified": false,
   "published_pregame_forecasts_unchanged": true,
@@ -462,8 +462,8 @@
   "new_pairs": 0,
   "total_pairs": 2,
   "skipped": {
-    "invalid_evidence_or_pregame_timing": 1786,
-    "baseline_prediction_not_fresh_no_backfill": 87
+    "invalid_evidence_or_pregame_timing": 1868,
+    "baseline_prediction_not_fresh_no_backfill": 23
   },
   "paired_results": {
     "mens": {
@@ -485,45 +485,15 @@
   "matchup_readiness": {
     "source": "V97 first official pregame forecast journal, future start times only",
     "counts": {
-      "upcoming_locked_mens_baselines": 97,
-      "neither_team_qualified": 90,
-      "exactly_one_team_qualified": 7,
-      "upcoming_opponents_missing_qualification": 7
+      "upcoming_locked_mens_baselines": 31,
+      "neither_team_qualified": 30,
+      "exactly_one_team_qualified": 1,
+      "upcoming_opponents_missing_qualification": 1
     },
     "opponents_to_prioritize": [
       {
-        "team_id": "2086",
-        "team": "Butler Bulldogs",
-        "upcoming_one_sided_games": 1
-      },
-      {
         "team_id": "152",
         "team": "NC State Wolfpack",
-        "upcoming_one_sided_games": 1
-      },
-      {
-        "team_id": "155",
-        "team": "North Dakota Fighting Hawks",
-        "upcoming_one_sided_games": 1
-      },
-      {
-        "team_id": "2509",
-        "team": "Purdue Boilermakers",
-        "upcoming_one_sided_games": 1
-      },
-      {
-        "team_id": "2561",
-        "team": "Siena Saints",
-        "upcoming_one_sided_games": 1
-      },
-      {
-        "team_id": "326",
-        "team": "Texas State Bobcats",
-        "upcoming_one_sided_games": 1
-      },
-      {
-        "team_id": "261",
-        "team": "Vermont Catamounts",
         "upcoming_one_sided_games": 1
       }
     ],
