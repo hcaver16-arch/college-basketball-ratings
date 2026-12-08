@@ -1,14 +1,14 @@
 {
   "version": 203,
   "season": "2026-27",
-  "as_of_utc": "2026-12-06T20:56:41.930869Z",
+  "as_of_utc": "2026-12-08T02:36:22.131729Z",
   "status": "PROSPECTIVE_RESEARCH_ONLY_NOT_DEPLOYED",
   "production_model_modified": false,
   "published_pregame_forecasts_unchanged": true,
   "baseline_source": "immutable V97 official_saved_v97 forecasts",
   "source_errors": null,
-  "source_checked_utc": "2026-12-04T06:59:52.591560Z",
-  "source_sha256": "7ddae40d21bc5fc585a6f275b81892e05999df34636d6273d08de078ce1fddf3",
+  "source_checked_utc": "2026-12-07T23:13:28.787664Z",
+  "source_sha256": "129e82e9f24defd43a848357ea9b7a971665a9423f3347ce4657367147956b2d",
   "teams_audited": {
     "127": {
       "team_id": "127",
@@ -127,21 +127,6 @@
       "retention_pct_known_only": 9.27,
       "blocked_reasons": [
         "current_player_identity_not_all_correlated"
-      ],
-      "qualified": false,
-      "hypothetical_adjustment_points": null
-    },
-    "2306": {
-      "team_id": "2306",
-      "official_prior_players": 14,
-      "official_current_players": 14,
-      "matched_prior_stats": 13,
-      "prior_stats_coverage_pct": 92.9,
-      "current_identity_coverage_pct": 100.0,
-      "returning_players_in_valid_stats": 1,
-      "retention_pct_known_only": 4.97,
-      "blocked_reasons": [
-        "ambiguous_or_unlinked_prior_player"
       ],
       "qualified": false,
       "hypothetical_adjustment_points": null
@@ -462,8 +447,8 @@
   "new_pairs": 0,
   "total_pairs": 2,
   "skipped": {
-    "invalid_evidence_or_pregame_timing": 1868,
-    "baseline_prediction_not_fresh_no_backfill": 23
+    "invalid_evidence_or_pregame_timing": 1947,
+    "one_or_both_teams_lack_verified_evidence": 2
   },
   "paired_results": {
     "mens": {
@@ -485,15 +470,22 @@
   "matchup_readiness": {
     "source": "V97 first official pregame forecast journal, future start times only",
     "counts": {
-      "upcoming_locked_mens_baselines": 31,
-      "neither_team_qualified": 30,
-      "exactly_one_team_qualified": 1,
-      "upcoming_opponents_missing_qualification": 1
+      "upcoming_locked_mens_baselines": 58,
+      "neither_team_qualified": 55,
+      "both_teams_qualified": 1,
+      "both_but_first_baseline_predates_verified_evidence": 1,
+      "exactly_one_team_qualified": 2,
+      "upcoming_opponents_missing_qualification": 2
     },
     "opponents_to_prioritize": [
       {
-        "team_id": "152",
-        "team": "NC State Wolfpack",
+        "team_id": "2400",
+        "team": "Mississippi Valley State Delta Devils",
+        "upcoming_one_sided_games": 1
+      },
+      {
+        "team_id": "2509",
+        "team": "Purdue Boilermakers",
         "upcoming_one_sided_games": 1
       }
     ],
