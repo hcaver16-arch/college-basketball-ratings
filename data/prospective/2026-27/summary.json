@@ -1,23 +1,23 @@
 {
   "version": 97,
   "season": "2026-27",
-  "as_of_utc": "2026-12-08T14:14:02Z",
+  "as_of_utc": "2026-12-08T23:37:56Z",
   "counts": {
-    "immutable_forecasts": 7077,
-    "final_results": 3739
+    "immutable_forecasts": 7087,
+    "final_results": 3743
   },
   "today": {
     "mens": {
       "games_seen": 190,
-      "forecasts_created": 90,
-      "results_added": 3,
+      "forecasts_created": 0,
+      "results_added": 0,
       "official_ratings": "available",
       "experimental_ratings": "available"
     },
     "womens": {
       "games_seen": 199,
-      "forecasts_created": 70,
-      "results_added": 2,
+      "forecasts_created": 10,
+      "results_added": 4,
       "official_ratings": "available",
       "experimental_ratings": "available"
     }
@@ -42,20 +42,20 @@
       "brier_reason": "No saved pregame win probabilities"
     },
     "womens/experimental_anchored_ridge8_v233": {
-      "graded_games": 1475,
-      "margin_mae": 14.7692,
-      "winner_accuracy_non_ties": 0.7634,
-      "winner_sample": 1475,
-      "bias_actual_minus_prediction": 6.1029,
+      "graded_games": 1478,
+      "margin_mae": 14.7458,
+      "winner_accuracy_non_ties": 0.7632,
+      "winner_sample": 1478,
+      "bias_actual_minus_prediction": 6.0868,
       "brier_score": null,
       "brier_reason": "No saved pregame win probabilities"
     },
     "womens/official_saved_v97": {
-      "graded_games": 1851,
-      "margin_mae": 16.9938,
-      "winner_accuracy_non_ties": 0.7709,
-      "winner_sample": 1851,
-      "bias_actual_minus_prediction": 8.672,
+      "graded_games": 1855,
+      "margin_mae": 16.9757,
+      "winner_accuracy_non_ties": 0.7704,
+      "winner_sample": 1855,
+      "bias_actual_minus_prediction": 8.6623,
       "brier_score": null,
       "brier_reason": "No saved pregame win probabilities"
     }
