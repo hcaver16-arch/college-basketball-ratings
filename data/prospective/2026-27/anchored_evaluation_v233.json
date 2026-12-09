@@ -1,6 +1,6 @@
 {
   "version": 233,
-  "generated_utc": "2026-12-08T14:14:03.865084+00:00",
+  "generated_utc": "2026-12-09T00:57:30.516795+00:00",
   "status": "PROSPECTIVE_PAIRED_RESEARCH_ONLY",
   "model_ids": {
     "official": "official_saved_v97",
@@ -8,7 +8,7 @@
   },
   "max_lock_gap_hours": 6,
   "lock_integrity_checks": {
-    "paired_ever_locked": 3155,
+    "paired_ever_locked": 3160,
     "late_or_invalid_time": 0,
     "different_lock_windows": 126,
     "missing_valid_score": 0,
@@ -52,40 +52,40 @@
       "informative_anchor_minus_baseline_mae": -0.9139
     },
     "womens": {
-      "paired_graded_games": 1405,
-      "informative_grades": 1392,
+      "paired_graded_games": 1411,
+      "informative_grades": 1398,
       "forecast_tolerance_for_information": 0.05,
       "same_fixtures": true,
       "baseline": {
-        "games": 1405,
-        "mae": 15.9359,
-        "rmse": 21.2887,
-        "winner_accuracy": 0.7502,
-        "bias": 6.8765
+        "games": 1411,
+        "mae": 15.918,
+        "rmse": 21.2662,
+        "winner_accuracy": 0.7498,
+        "bias": 6.8654
       },
       "anchored": {
-        "games": 1405,
-        "mae": 14.66,
-        "rmse": 19.7755,
-        "winner_accuracy": 0.7559,
-        "bias": 6.0408
+        "games": 1411,
+        "mae": 14.6421,
+        "rmse": 19.7522,
+        "winner_accuracy": 0.7562,
+        "bias": 6.0339
       },
       "informative_only_baseline": {
-        "games": 1392,
-        "mae": 15.969,
-        "rmse": 21.3283,
-        "winner_accuracy": 0.7493,
-        "bias": 6.8758
+        "games": 1398,
+        "mae": 15.9508,
+        "rmse": 21.3055,
+        "winner_accuracy": 0.7489,
+        "bias": 6.8645
       },
       "informative_only_anchored": {
-        "games": 1392,
-        "mae": 14.6813,
-        "rmse": 19.8035,
-        "winner_accuracy": 0.755,
-        "bias": 6.0323
+        "games": 1398,
+        "mae": 14.6632,
+        "rmse": 19.7799,
+        "winner_accuracy": 0.7554,
+        "bias": 6.0254
       },
       "status": "RESEARCH_SAMPLE_REVIEW_REQUIRED",
-      "informative_anchor_minus_baseline_mae": -1.2877
+      "informative_anchor_minus_baseline_mae": -1.2876
     }
   },
   "limitations": [
