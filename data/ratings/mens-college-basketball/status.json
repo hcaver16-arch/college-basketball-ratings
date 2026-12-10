@@ -1,10 +1,10 @@
 {
   "division": "mens-college-basketball",
-  "snapshot_date": "2026-12-08",
-  "updated_utc": "2026-12-08T23:40:24.886632+00:00",
+  "snapshot_date": "2026-12-10",
+  "updated_utc": "2026-12-10T03:25:43.060295+00:00",
   "historical_final_games": 6300,
-  "current_final_games": 2013,
-  "team_count": 837,
+  "current_final_games": 2110,
+  "team_count": 842,
   "method": "regularized scoring margins; 2025-26 preseason prior; no automatic roster adjustment",
   "warning": "Season-specific fitting and scale calibration remain experimental; no betting guarantee."
 }
