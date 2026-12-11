@@ -1,7 +1,7 @@
 {
   "version": 109,
   "season": "2026-27",
-  "generated_at_utc": "2026-12-10T03:19:30.116276Z",
+  "generated_at_utc": "2026-12-11T05:58:10.329361Z",
   "status": "PROSPECTIVE_PAIRED_RESEARCH_ONLY",
   "production_modified": false,
   "baseline_source": "V97 official_saved_v97 pregame forecast archive",
@@ -15,12 +15,12 @@
   ],
   "roster_errors": {},
   "skipped_new_pairs": {
-    "invalid_or_late_forecast": 1613,
-    "not_contemporaneous_or_roster_postdates_forecast": 41,
-    "missing_roster_signal": 1
+    "invalid_or_late_forecast": 1654,
+    "not_contemporaneous_or_roster_postdates_forecast": 25,
+    "missing_roster_signal": 10
   },
-  "new_pairs": 4,
-  "total_pairs": 2316,
+  "new_pairs": 115,
+  "total_pairs": 2431,
   "paired_results": {
     "mens": {
       "paired_completed_games": 1134,
@@ -34,14 +34,14 @@
       "status": "DESCRIPTIVE_ONLY_NOT_CAUSAL_OR_VALIDATED"
     },
     "womens": {
-      "paired_completed_games": 1166,
-      "baseline_margin_mae": 14.6282,
-      "experimental_margin_mae": 14.5541,
-      "mae_improvement_positive_is_better": 0.0741,
-      "baseline_winner_accuracy": 0.777,
-      "experimental_winner_accuracy": 0.7787,
-      "baseline_winner_n": 1166,
-      "experimental_winner_n": 1166,
+      "paired_completed_games": 1170,
+      "baseline_margin_mae": 14.6198,
+      "experimental_margin_mae": 14.5462,
+      "mae_improvement_positive_is_better": 0.0736,
+      "baseline_winner_accuracy": 0.7769,
+      "experimental_winner_accuracy": 0.7786,
+      "baseline_winner_n": 1170,
+      "experimental_winner_n": 1170,
       "status": "DESCRIPTIVE_ONLY_NOT_CAUSAL_OR_VALIDATED"
     }
   }
