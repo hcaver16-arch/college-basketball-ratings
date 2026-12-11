@@ -1,14 +1,14 @@
 {
   "version": 203,
   "season": "2026-27",
-  "as_of_utc": "2026-12-10T03:41:29.591906Z",
+  "as_of_utc": "2026-12-11T06:11:20.754912Z",
   "status": "PROSPECTIVE_RESEARCH_ONLY_NOT_DEPLOYED",
   "production_model_modified": false,
   "published_pregame_forecasts_unchanged": true,
   "baseline_source": "immutable V97 official_saved_v97 forecasts",
   "source_errors": null,
-  "source_checked_utc": "2026-12-07T23:13:28.787664Z",
-  "source_sha256": "129e82e9f24defd43a848357ea9b7a971665a9423f3347ce4657367147956b2d",
+  "source_checked_utc": "2026-12-11T02:51:23.511828Z",
+  "source_sha256": "539ffa5721c86fbfc5d490bcba39a87fe0b120fa2b0a1c48d100a003ac01d1cd",
   "teams_audited": {
     "127": {
       "team_id": "127",
@@ -127,6 +127,21 @@
       "retention_pct_known_only": 9.27,
       "blocked_reasons": [
         "current_player_identity_not_all_correlated"
+      ],
+      "qualified": false,
+      "hypothetical_adjustment_points": null
+    },
+    "2306": {
+      "team_id": "2306",
+      "official_prior_players": 14,
+      "official_current_players": 14,
+      "matched_prior_stats": 13,
+      "prior_stats_coverage_pct": 92.9,
+      "current_identity_coverage_pct": 100.0,
+      "returning_players_in_valid_stats": 1,
+      "retention_pct_known_only": 4.97,
+      "blocked_reasons": [
+        "ambiguous_or_unlinked_prior_player"
       ],
       "qualified": false,
       "hypothetical_adjustment_points": null
@@ -447,9 +462,8 @@
   "new_pairs": 0,
   "total_pairs": 2,
   "skipped": {
-    "invalid_evidence_or_pregame_timing": 1994,
-    "baseline_prediction_not_fresh_no_backfill": 19,
-    "one_or_both_teams_lack_verified_evidence": 2
+    "invalid_evidence_or_pregame_timing": 2030,
+    "one_or_both_teams_lack_verified_evidence": 77
   },
   "paired_results": {
     "mens": {
@@ -471,15 +485,45 @@
   "matchup_readiness": {
     "source": "V97 first official pregame forecast journal, future start times only",
     "counts": {
-      "upcoming_locked_mens_baselines": 21,
-      "neither_team_qualified": 20,
-      "exactly_one_team_qualified": 1,
-      "upcoming_opponents_missing_qualification": 1
+      "upcoming_locked_mens_baselines": 94,
+      "neither_team_qualified": 87,
+      "exactly_one_team_qualified": 7,
+      "upcoming_opponents_missing_qualification": 7
     },
     "opponents_to_prioritize": [
       {
-        "team_id": "2294",
-        "team": "Iowa Hawkeyes",
+        "team_id": "46",
+        "team": "Georgetown Hoyas",
+        "upcoming_one_sided_games": 1
+      },
+      {
+        "team_id": "59",
+        "team": "Georgia Tech Yellow Jackets",
+        "upcoming_one_sided_games": 1
+      },
+      {
+        "team_id": "2275",
+        "team": "Hofstra Pride",
+        "upcoming_one_sided_games": 1
+      },
+      {
+        "team_id": "2771",
+        "team": "Merrimack Warriors",
+        "upcoming_one_sided_games": 1
+      },
+      {
+        "team_id": "2509",
+        "team": "Purdue Boilermakers",
+        "upcoming_one_sided_games": 1
+      },
+      {
+        "team_id": "2599",
+        "team": "St. John's Red Storm",
+        "upcoming_one_sided_games": 1
+      },
+      {
+        "team_id": "222",
+        "team": "Villanova Wildcats",
         "upcoming_one_sided_games": 1
       }
     ],
