@@ -1,7 +1,7 @@
 {
   "version": 109,
   "season": "2026-27",
-  "generated_at_utc": "2026-12-11T05:58:10.329361Z",
+  "generated_at_utc": "2026-12-12T05:57:41.041802Z",
   "status": "PROSPECTIVE_PAIRED_RESEARCH_ONLY",
   "production_modified": false,
   "baseline_source": "V97 official_saved_v97 pregame forecast archive",
@@ -15,33 +15,33 @@
   ],
   "roster_errors": {},
   "skipped_new_pairs": {
-    "invalid_or_late_forecast": 1654,
-    "not_contemporaneous_or_roster_postdates_forecast": 25,
-    "missing_roster_signal": 10
+    "invalid_or_late_forecast": 1679,
+    "not_contemporaneous_or_roster_postdates_forecast": 109,
+    "missing_roster_signal": 3
   },
-  "new_pairs": 115,
-  "total_pairs": 2431,
+  "new_pairs": 32,
+  "total_pairs": 2463,
   "paired_results": {
     "mens": {
-      "paired_completed_games": 1134,
-      "baseline_margin_mae": 12.0908,
-      "experimental_margin_mae": 12.0179,
-      "mae_improvement_positive_is_better": 0.0729,
-      "baseline_winner_accuracy": 0.7328,
-      "experimental_winner_accuracy": 0.7346,
-      "baseline_winner_n": 1134,
-      "experimental_winner_n": 1134,
+      "paired_completed_games": 1135,
+      "baseline_margin_mae": 12.0855,
+      "experimental_margin_mae": 12.0127,
+      "mae_improvement_positive_is_better": 0.0727,
+      "baseline_winner_accuracy": 0.733,
+      "experimental_winner_accuracy": 0.7348,
+      "baseline_winner_n": 1135,
+      "experimental_winner_n": 1135,
       "status": "DESCRIPTIVE_ONLY_NOT_CAUSAL_OR_VALIDATED"
     },
     "womens": {
-      "paired_completed_games": 1170,
-      "baseline_margin_mae": 14.6198,
-      "experimental_margin_mae": 14.5462,
-      "mae_improvement_positive_is_better": 0.0736,
-      "baseline_winner_accuracy": 0.7769,
-      "experimental_winner_accuracy": 0.7786,
-      "baseline_winner_n": 1170,
-      "experimental_winner_n": 1170,
+      "paired_completed_games": 1173,
+      "baseline_margin_mae": 14.6169,
+      "experimental_margin_mae": 14.5434,
+      "mae_improvement_positive_is_better": 0.0735,
+      "baseline_winner_accuracy": 0.7775,
+      "experimental_winner_accuracy": 0.7792,
+      "baseline_winner_n": 1173,
+      "experimental_winner_n": 1173,
       "status": "DESCRIPTIVE_ONLY_NOT_CAUSAL_OR_VALIDATED"
     }
   }
