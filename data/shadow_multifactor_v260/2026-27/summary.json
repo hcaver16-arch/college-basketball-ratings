@@ -2,7 +2,7 @@
   "version": 260,
   "model_id": "multifactor_shadow_v260",
   "mode": "INDEPENDENT_RESEARCH_SHADOW",
-  "generated_utc": "2026-12-11T07:37:59Z",
+  "generated_utc": "2026-12-12T07:44:12Z",
   "season": "2026-27",
   "coefficients_untrained_and_frozen": {
     "ridge": 8.0,
@@ -18,23 +18,23 @@
   },
   "divisions": {
     "mens": {
-      "official_source_utc": "2026-12-11T06:00:36Z",
-      "official_source_hash": "817b228c8d61e7d3f1a9fdaeb9f2518ceeb5d533e50c29735864523c9c8e1cef",
+      "official_source_utc": "2026-12-12T05:59:35Z",
+      "official_source_hash": "26b2245551819dc46c01ce8b009c33c04dfc75d5072008323eab534111d6ad78",
       "model_id": "multifactor_shadow_v260",
-      "input_sha256": "653699ee8abf155868eb9dd9c5dd6c76a9954ac11cf3d61722c0200a6e9fe49d",
+      "input_sha256": "d83ef49ade8f4a6d7847318f865d0184b9d11f6835d04c32378d8e5a2ccee545",
       "source_sha256": {
-        "saved_ratings": "817b228c8d61e7d3f1a9fdaeb9f2518ceeb5d533e50c29735864523c9c8e1cef",
-        "saved_ratings_status": "69ab33748f94148ef02ac0ff64597a362d9ddecff98857fb7ede09277aed2e33",
-        "current_scores": "9840b6f6a9c57a7971a843477a5c2e45f17e6fa6f8474f7bffa027cd59a0c6bd",
-        "current_players": "9a28e55ba85c226d1097f79a16f5ecf2cc995d5360dc38406da4f248ce4fa0bb",
-        "current_player_coverage": "b05fa50027d0c24ac1e23df4887ef8e09e99276fe2eca79cf6f0ccdd338f2fec",
+        "saved_ratings": "26b2245551819dc46c01ce8b009c33c04dfc75d5072008323eab534111d6ad78",
+        "saved_ratings_status": "42e26448797a79fbe569109c4c93a4ca0ae919281b681174108ee64d4c0175bc",
+        "current_scores": "8bb9dec266867548d5b6350a7756efe9a71cdce53b2b771f8b68d71babac6a20",
+        "current_players": "b7cc842f3aa8dcd9a92202c06c24c91f3bfa787fdaa050667d05628cc5e89d85",
+        "current_player_coverage": "a8076054ec15baaa4bd9a186e57d32d3cf463348791fd1e41ea9ffbfb4ebee1c",
         "current_roster": "f8dc4173591f9fca80a784dd301cdd1b82b07c44cd4a26e8bc0cc66694a3aa90",
         "previous_stats": "f624ded86a33ad96a9428e3f3229ae28c0e261c7d5fd24369019c2344ec6b1eb",
         "v105_roster": "9b33f552280f1454c82b24c20017c207f2a914927e2bf1537dae9bd8c69ae0ba",
         "verified_coaching_index": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
       },
-      "on_court_archived_d1_finals_older_than_today_et": 1717,
-      "last_game_day_used": "2026-12-10",
+      "on_court_archived_d1_finals_older_than_today_et": 1731,
+      "last_game_day_used": "2026-12-11",
       "roster_proxy_coverage": 146,
       "playing_time_proxy_coverage": 132,
       "coach_continuity_verified": 0,
@@ -57,7 +57,7 @@
       ],
       "coaching_source": {
         "status": "not_verified",
-        "observed_at_utc": "2026-12-11T07:37:59.608192+00:00",
+        "observed_at_utc": "2026-12-12T07:44:12.174752+00:00",
         "seasons": [
           {
             "season": 2026,
@@ -79,28 +79,28 @@
         "qualified_teams": 0,
         "warning": "Coach ID continuity is not coach quality. Assistants, anonymous roles and ambiguous entries are excluded."
       },
-      "events_discovered": 228,
-      "new_immutable_forecasts": 97,
-      "new_final_results": 15
+      "events_discovered": 190,
+      "new_immutable_forecasts": 34,
+      "new_final_results": 14
     },
     "womens": {
-      "official_source_utc": "2026-12-11T06:00:36Z",
-      "official_source_hash": "549a05d55b9ead454d5cba4002692ce12d6f1237742fe6d190a2f9134d201fa8",
+      "official_source_utc": "2026-12-12T05:59:35Z",
+      "official_source_hash": "5c50109f26608bee2cd1d91efc19dc0e2191da601e3d12ad8a22120b63435354",
       "model_id": "multifactor_shadow_v260",
-      "input_sha256": "9d440a6118eebf93aa118d9d698d8dbe43e548703d29124a1d42e61cf2b0c870",
+      "input_sha256": "3d7d6ed5e0bad296a1dcc525ea2b14e91a11f9103521dc3360ac61d48f1f5178",
       "source_sha256": {
-        "saved_ratings": "549a05d55b9ead454d5cba4002692ce12d6f1237742fe6d190a2f9134d201fa8",
-        "saved_ratings_status": "84a9e0de0058cf9ce7f1214e5d35d6c50cc81845a0cfe7c1bde3489a92770b14",
-        "current_scores": "17a7eff89295935c4d89d19a2e3da4dd403ee057c17bf3fdc84b6d895940eaeb",
-        "current_players": "a564596d3e62cc81c92dac082c286c0e6d544b02ee9a92c108ccfe5060f94d44",
-        "current_player_coverage": "0e40601b5887360eaae726057186ff516809cab3c69ac892858c8e9e6b5d70e0",
+        "saved_ratings": "5c50109f26608bee2cd1d91efc19dc0e2191da601e3d12ad8a22120b63435354",
+        "saved_ratings_status": "67b4a04a4f8a21ba0495cbe583ec6aed6aa096740de48e6893c26398faa59b8e",
+        "current_scores": "d9c3410c449af09b2c587f1f05de5bc83ba948333e59a82228718a98e7e44e52",
+        "current_players": "3bc1cad4c6f377cbe6977877e0d7bd6b2da6a558ee932b06c344a09ba6ea0004",
+        "current_player_coverage": "aeae7882cf576aae9647d59b0131145c1336da8718285a6c233102692d2fdb55",
         "current_roster": "18e5140f8e549b82aa2c3fdcda44025f3cdf7ca5dd9e831dd921b51f809bdcbb",
         "previous_stats": "6129bf6d06580ec3189253460802e2316cec49324960dc3ad4b5ccdf75450bf9",
         "v105_roster": "d6d1fc37707a689d67fc1cb1bf2f5556c41cf8a34c714e55afb689f11e4ddb84",
         "verified_coaching_index": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
       },
-      "on_court_archived_d1_finals_older_than_today_et": 1715,
-      "last_game_day_used": "2026-12-10",
+      "on_court_archived_d1_finals_older_than_today_et": 1727,
+      "last_game_day_used": "2026-12-11",
       "roster_proxy_coverage": 245,
       "playing_time_proxy_coverage": 212,
       "coach_continuity_verified": 0,
@@ -123,7 +123,7 @@
       ],
       "coaching_source": {
         "status": "not_verified",
-        "observed_at_utc": "2026-12-11T07:37:59.608192+00:00",
+        "observed_at_utc": "2026-12-12T07:44:12.174752+00:00",
         "seasons": [
           {
             "season": 2026,
@@ -145,53 +145,53 @@
         "qualified_teams": 0,
         "warning": "Coach ID continuity is not coach quality. Assistants, anonymous roles and ambiguous entries are excluded."
       },
-      "events_discovered": 219,
-      "new_immutable_forecasts": 53,
-      "new_final_results": 22
+      "events_discovered": 192,
+      "new_immutable_forecasts": 77,
+      "new_final_results": 12
     }
   },
-  "total_immutable_forecasts": 1340,
-  "total_final_results": 1183,
+  "total_immutable_forecasts": 1451,
+  "total_final_results": 1209,
   "comparison_with_immutable_official_forecasts": {
     "mens": {
       "shadow_all_locked_games": {
-        "games": 579,
-        "mae": 9.5939,
-        "signed_bias": 0.9583,
-        "winner_accuracy": 0.7306
+        "games": 593,
+        "mae": 9.5925,
+        "signed_bias": 1.0727,
+        "winner_accuracy": 0.7302
       },
       "same_game_paired_shadow": {
-        "games": 579,
-        "mae": 9.5939,
-        "signed_bias": 0.9583,
-        "winner_accuracy": 0.7306
+        "games": 593,
+        "mae": 9.5925,
+        "signed_bias": 1.0727,
+        "winner_accuracy": 0.7302
       },
       "same_game_paired_official": {
-        "games": 579,
-        "mae": 10.7807,
-        "signed_bias": 2.4979,
-        "winner_accuracy": 0.715
+        "games": 593,
+        "mae": 10.7926,
+        "signed_bias": 2.62,
+        "winner_accuracy": 0.7184
       },
       "informative_only_note": "Small early samples are observational; do not select model parameters on these results."
     },
     "womens": {
       "shadow_all_locked_games": {
-        "games": 604,
-        "mae": 11.7187,
-        "signed_bias": 2.2141,
-        "winner_accuracy": 0.7434
+        "games": 616,
+        "mae": 11.7346,
+        "signed_bias": 2.1419,
+        "winner_accuracy": 0.7435
       },
       "same_game_paired_shadow": {
-        "games": 604,
-        "mae": 11.7187,
-        "signed_bias": 2.2141,
-        "winner_accuracy": 0.7434
+        "games": 616,
+        "mae": 11.7346,
+        "signed_bias": 2.1419,
+        "winner_accuracy": 0.7435
       },
       "same_game_paired_official": {
-        "games": 604,
-        "mae": 13.3845,
-        "signed_bias": 3.4442,
-        "winner_accuracy": 0.7202
+        "games": 616,
+        "mae": 13.3847,
+        "signed_bias": 3.3621,
+        "winner_accuracy": 0.7224
       },
       "informative_only_note": "Small early samples are observational; do not select model parameters on these results."
     }
