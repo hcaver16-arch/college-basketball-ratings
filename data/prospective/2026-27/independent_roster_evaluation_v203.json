@@ -1,7 +1,7 @@
 {
   "version": 203,
   "season": "2026-27",
-  "as_of_utc": "2026-12-12T06:10:18.405605Z",
+  "as_of_utc": "2026-12-14T03:59:12.906346Z",
   "status": "PROSPECTIVE_RESEARCH_ONLY_NOT_DEPLOYED",
   "production_model_modified": false,
   "published_pregame_forecasts_unchanged": true,
@@ -462,9 +462,8 @@
   "new_pairs": 0,
   "total_pairs": 2,
   "skipped": {
-    "invalid_evidence_or_pregame_timing": 2030,
-    "baseline_prediction_not_fresh_no_backfill": 117,
-    "one_or_both_teams_lack_verified_evidence": 15
+    "invalid_evidence_or_pregame_timing": 2164,
+    "baseline_prediction_not_fresh_no_backfill": 18
   },
   "paired_results": {
     "mens": {
@@ -486,58 +485,11 @@
   "matchup_readiness": {
     "source": "V97 first official pregame forecast journal, future start times only",
     "counts": {
-      "upcoming_locked_mens_baselines": 132,
-      "exactly_one_team_qualified": 9,
-      "neither_team_qualified": 123,
-      "upcoming_opponents_missing_qualification": 9
+      "upcoming_locked_mens_baselines": 18,
+      "neither_team_qualified": 18,
+      "upcoming_opponents_missing_qualification": 0
     },
-    "opponents_to_prioritize": [
-      {
-        "team_id": "46",
-        "team": "Georgetown Hoyas",
-        "upcoming_one_sided_games": 1
-      },
-      {
-        "team_id": "59",
-        "team": "Georgia Tech Yellow Jackets",
-        "upcoming_one_sided_games": 1
-      },
-      {
-        "team_id": "2275",
-        "team": "Hofstra Pride",
-        "upcoming_one_sided_games": 1
-      },
-      {
-        "team_id": "2305",
-        "team": "Kansas Jayhawks",
-        "upcoming_one_sided_games": 1
-      },
-      {
-        "team_id": "99",
-        "team": "LSU Tigers",
-        "upcoming_one_sided_games": 1
-      },
-      {
-        "team_id": "2771",
-        "team": "Merrimack Warriors",
-        "upcoming_one_sided_games": 1
-      },
-      {
-        "team_id": "2428",
-        "team": "North Carolina Central Eagles",
-        "upcoming_one_sided_games": 1
-      },
-      {
-        "team_id": "2599",
-        "team": "St. John's Red Storm",
-        "upcoming_one_sided_games": 1
-      },
-      {
-        "team_id": "222",
-        "team": "Villanova Wildcats",
-        "upcoming_one_sided_games": 1
-      }
-    ],
+    "opponents_to_prioritize": [],
     "note": "Unqualified opponents are priorities for independent verification, not automatic exemptions. Archived baselines that predate evidence cannot be used for V203 pairing."
   },
   "limitations": [
