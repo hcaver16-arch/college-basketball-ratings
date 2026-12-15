@@ -1,28 +1,28 @@
 {
   "version": 209,
   "model_id": "cross_division_v209_experimental_v1",
-  "as_of_utc": "2026-12-14T02:29:45.459720+00:00",
+  "as_of_utc": "2026-12-15T08:40:46.446630+00:00",
   "status": "EXPERIMENTAL_CROSS_DIVISION_NOT_OFFICIAL",
   "public_d1_ratings_modified": false,
-  "new_pregame_pairs": 19,
-  "saved_pregame_pairs": 824,
-  "new_completed_results": 14,
+  "new_pregame_pairs": 10,
+  "saved_pregame_pairs": 834,
+  "new_completed_results": 10,
   "overall": {
-    "completed_paired_games": 749,
-    "margin_mae": 15.859,
-    "winner_accuracy": 0.9893,
+    "completed_paired_games": 759,
+    "margin_mae": 15.885,
+    "winner_accuracy": 0.9895,
     "note": "Exploratory only; small samples are not proof of accuracy."
   },
   "mens": {
-    "completed_paired_games": 433,
-    "margin_mae": 14.594,
+    "completed_paired_games": 438,
+    "margin_mae": 14.553,
     "winner_accuracy": 0.9954,
     "note": "Exploratory only; small samples are not proof of accuracy."
   },
   "womens": {
-    "completed_paired_games": 316,
-    "margin_mae": 17.594,
-    "winner_accuracy": 0.981,
+    "completed_paired_games": 321,
+    "margin_mae": 17.702,
+    "winner_accuracy": 0.9813,
     "note": "Exploratory only; small samples are not proof of accuracy."
   },
   "issues": [],
