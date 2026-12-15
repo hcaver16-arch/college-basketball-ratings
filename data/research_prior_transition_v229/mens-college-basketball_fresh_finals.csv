@@ -1,355 +1,33 @@
 Game ID,Date,Away,Home,Away ID,Home ID,Venue,Status,Away score,Home score
-401920428,2026-11-25,Virginia Cavaliers,Marquette Golden Eagles,258,269,Neutral,Final,60.0,54.0
-401921715,2026-11-25,Ole Miss Rebels,Arizona Wildcats,145,12,Neutral,Final,73.0,84.0
-401909568,2026-11-25,Duke Blue Devils,UConn Huskies,150,41,Neutral,Final,77.0,63.0
-401921670,2026-11-25,South Carolina Gamecocks,USC Trojans,2579,30,Neutral,Final,69.0,71.0
-401921716,2026-11-25,BYU Cougars,Providence Friars,252,2507,Neutral,Final,85.0,82.0
-401921669,2026-11-25,LSU Tigers,Arizona State Sun Devils,99,9,Neutral,Final,94.0,92.0
-401926065,2026-11-25,Southern Jaguars,Nebraska Cornhuskers,2582,158,Home,Final,72.0,101.0
-401917182,2026-11-25,Memphis Tigers,Penn State Nittany Lions,235,213,Neutral,Final,83.0,70.0
-401927399,2026-11-25,St. Bonaventure Bonnies,Belmont Bruins,179,2057,Neutral,Final,71.0,68.0
-401928845,2026-11-25,Rice Owls,Ohio Bobcats,242,195,Neutral,Final,82.0,74.0
-401921702,2026-11-25,Northern Iowa Panthers,Charlotte 49ers,2460,2429,Neutral,Final,72.0,85.0
-401911201,2026-11-25,Mercy Mavericks,Fordham Rams,2384,2230,Home,Final,56.0,104.0
-401920196,2026-11-25,Penn State Abington Nittany Lions,Saint Joseph's Hawks,3183,2603,Home,Final,48.0,104.0
-401919762,2026-11-25,Vermont State Randolph Knights,Fairleigh Dickinson Knights,130189,161,Home,Final,48.0,123.0
-401920547,2026-11-25,Northern Colorado Bears,Detroit Mercy Titans,2458,2174,Neutral,Final,93.0,83.0
-401928831,2026-11-25,Yale Bulldogs,Wright State Raiders,43,2750,Neutral,Final,72.0,70.0
-401926835,2026-11-25,Lindenwood Lions,Stony Brook Seawolves,2815,2619,Home,Final,63.0,69.0
-401924268,2026-11-25,Southern Utah Thunderbirds,Long Beach State Beach,253,299,Neutral,Final,64.0,65.0
-401920067,2026-11-25,American International Yellow Jackets,Rhode Island Rams,2022,227,Home,Final,89.0,98.0
-401911029,2026-11-25,Eastern Kentucky Colonels,Miami (OH) RedHawks,2198,193,Home,Final,72.0,85.0
-401919007,2026-11-25,Tulane Green Wave,Davidson Wildcats,2655,2166,Neutral,Final,47.0,74.0
-401929406,2026-11-25,Arkansas-Pine Bluff Golden Lions,South Dakota Coyotes,2029,233,Home,Final,50.0,86.0
-401928850,2026-11-25,Grace Christian Tigers,Western Michigan Broncos,126822,2711,Home,Final,52.0,104.0
-401926207,2026-11-25,Montreat Cavaliers,Western Carolina Catamounts,2410,2717,Home,Final,42.0,100.0
-401924705,2026-11-25,Saint Peter's Peacocks,Columbia Lions,2612,171,Home,Final,44.0,65.0
-401922223,2026-11-25,Warner Royals,North Florida Ospreys,2683,2454,Home,Final,68.0,100.0
-401920868,2026-11-25,Manhattan Jaspers,NJIT Highlanders,2363,2885,Home,Final,81.0,70.0
-401917967,2026-11-25,Abilene Christian Wildcats,South Dakota State Jackrabbits,2000,2571,Home,Final,101.0,95.0
-401911311,2026-11-25,Johnson & Wales Griffins,Brown Bears,353,225,Home,Final,52.0,98.0
-401928836,2026-11-25,Akron Zips,App State Mountaineers,2006,2026,Neutral,Final,66.0,76.0
-401920548,2026-11-25,SE Louisiana Lions,North Dakota Fighting Hawks,2545,155,Neutral,Final,73.0,72.0
-401919042,2026-11-25,Jackson State Tigers,Oklahoma State Cowboys,2296,197,Home,Final,58.0,93.0
-401928359,2026-11-25,Arkansas State Red Wolves,Florida International Panthers,2032,2229,Home,Final,92.0,88.0
-401925943,2026-11-25,Bethesda Flames,Utah Tech Trailblazers,3246,3101,Home,Final,54.0,124.0
-401925050,2026-11-25,Grambling Tigers,LSU New Orleans Privateers,2755,2443,Home,Final,81.0,80.0
-401924737,2026-11-25,Princeton Tigers,Liberty Flames,163,2335,Neutral,Final,79.0,72.0
-401921703,2026-11-25,Georgia State Panthers,Florida Gulf Coast Eagles,2247,526,Neutral,Final,72.0,77.0
-401920858,2026-11-25,Prairie View A&M Panthers,Marshall Thundering Herd,2504,276,Home,Final,58.0,64.0
-401920809,2026-11-25,Texas A&M Aggies,Xavier Musketeers,245,2752,Neutral,Final,83.0,88.0
-401925917,2026-11-25,Portland State Vikings,UC Riverside Highlanders,2502,27,Home,Final,72.0,65.0
-401925688,2026-11-25,Alcorn State Braves,Texas State Bobcats,2016,326,Neutral,Final,70.0,97.0
-401920237,2026-11-25,Holy Cross Crusaders,Dartmouth Big Green,107,159,Home,Final,67.0,65.0
-401922253,2026-11-25,West Florida Argonauts,Northwestern State Demons,2697,2466,Home,Final,57.0,71.0
-401920549,2026-11-25,Kennesaw State Owls,Charleston Cougars,338,232,Neutral,Final,77.0,91.0
-401920299,2026-11-25,Cal State Northridge Matadors,Weber State Wildcats,2463,2692,Home,Final,89.0,67.0
-401911241,2026-11-25,Bethune-Cookman Wildcats,Richmond Spiders,2065,257,Home,Final,79.0,86.0
-401909720,2026-11-25,UAlbany Great Danes,Syracuse Orange,399,183,Home,Final,53.0,74.0
-401922285,2026-11-25,South Carolina Upstate Spartans,The Citadel Bulldogs,2908,2643,Home,Final,54.0,72.0
-401921170,2026-11-25,Case Western Reserve Spartans,Cleveland State Vikings,2963,325,Home,Final,46.0,76.0
-401921108,2026-11-25,Bellarmine Knights,Northern Kentucky Norse,91,94,Home,Final,66.0,52.0
-401920916,2026-11-25,Northern Illinois Huskies,SIU Edwardsville Cougars,2459,2565,Home,Final,68.0,65.0
-401920847,2026-11-25,St. Thomas Tommies,UNC Wilmington Seahawks,2900,350,Home,Final,77.0,86.0
-401920076,2026-11-25,Longwood Lancers,George Mason Patriots,2344,2244,Home,Final,58.0,93.0
-401918960,2026-11-25,Norfolk State Spartans,NC State Wolfpack,2450,152,Home,Final,49.0,80.0
-401911028,2026-11-25,Northeastern Huskies,Wisconsin Badgers,111,275,Home,Final,54.0,91.0
-401918971,2026-11-25,SMU Mustangs,Utah State Aggies,2567,328,Neutral,Final,59.0,93.0
-401920138,2026-11-25,Cal State Bakersfield Roadrunners,Pepperdine Waves,2934,2492,Home,Final,68.0,70.0
-401911522,2026-11-25,Omaha Mavericks,UC Davis Aggies,2437,302,Neutral,Final,78.0,80.0
-401920550,2026-11-25,Eastern Michigan Eagles,UTEP Miners,2199,2638,Neutral,Final,54.0,72.0
-401925880,2026-11-25,Northwest Indian RedHawks,Montana State Bobcats,3218,147,Home,Final,43.0,110.0
-401924897,2026-11-25,Mississippi Valley State Delta Devils,New Mexico Lobos,2400,167,Home,Final,77.0,100.0
-401917545,2026-11-25,Eastern Washington Eagles,Loyola Marymount Lions,331,2351,Home,Final,72.0,81.0
-401929287,2026-11-25,Wake Forest Demon Deacons,Mississippi State Bulldogs,154,344,Neutral,Final,78.0,71.0
-401921713,2026-11-25,Washington Huskies,VCU Rams,264,2670,Neutral,Final,78.0,80.0
-401921671,2026-11-25,Grand Canyon Lopes,Colorado Buffaloes,2253,38,Neutral,Final,79.0,73.0
-401917544,2026-11-25,Pacific Tigers,Jacksonville State Gamecocks,279,55,Neutral,Final,76.0,83.0
-401929005,2026-11-25,Incarnate Word Cardinals,Hawai'i Rainbow Warriors,2916,62,Home,Final,81.0,83.0
-401921714,2026-11-26,Clemson Tigers,Colorado State Rams,228,36,Neutral,Final,75.0,77.0
-401921672,2026-11-26,Stanford Cardinal,Saint Louis Billikens,24,139,Neutral,Final,64.0,66.0
-401920531,2026-11-26,Texas Tech Red Raiders,Oregon Ducks,2641,2483,Neutral,Final,62.0,59.0
-401917547,2026-11-26,UCLA Bruins,Saint Mary's Gaels,26,2608,Neutral,Final,70.0,85.0
-401906869,2026-11-26,Georgetown Hoyas,Texas Longhorns,46,251,Neutral,Final,83.0,92.0
-401920529,2026-11-26,Tennessee Volunteers,Iowa State Cyclones,2633,66,Neutral,Final,75.0,64.0
-401925757,2026-11-26,Arkansas Razorbacks,Michigan State Spartans,8,127,Neutral,Final,67.0,70.0
-401920530,2026-11-26,Louisville Cardinals,St. John's Red Storm,97,2599,Neutral,Final,93.0,90.0
-401920539,2026-11-26,Alabama Crimson Tide,Kansas State Wildcats,333,2306,Neutral,Final,104.0,91.0
-401920537,2026-11-26,Miami Hurricanes,Michigan Wolverines,2390,130,Neutral,Final,97.0,70.0
-401921673,2026-11-26,USC Trojans,Utah State Aggies,30,328,Neutral,Final,74.0,78.0
-401918972,2026-11-26,LSU Tigers,SMU Mustangs,99,2567,Neutral,Final,95.0,86.0
-401920540,2026-11-26,Baylor Bears,Gonzaga Bulldogs,239,2250,Neutral,Final,64.0,72.0
-401929281,2026-11-26,Georgia Bulldogs,Cincinnati Bearcats,61,2132,Neutral,Final,81.0,83.0
-401912231,2026-11-26,Army Black Knights,UTSA Roadrunners,349,2636,Home,Final,79.0,61.0
-401906807,2026-11-26,Oklahoma Sooners,Purdue Boilermakers,201,2509,Neutral,Final,70.0,63.0
-401920528,2026-11-26,Maryland Terrapins,San Diego State Aztecs,120,21,Neutral,Final,71.0,75.0
-401929282,2026-11-26,Boston College Eagles,UCF Knights,103,2116,Neutral,Final,75.0,73.0
-401921674,2026-11-26,Arizona State Sun Devils,South Carolina Gamecocks,9,2579,Neutral,Final,73.0,80.0
-401920538,2026-11-26,TCU Horned Frogs,Creighton Bluejays,2628,156,Neutral,Final,87.0,95.0
-401909506,2026-11-26,DePaul Blue Demons,Pittsburgh Panthers,305,221,Neutral,Final,64.0,71.0
-401911523,2026-11-26,UC Davis Aggies,Jacksonville State Gamecocks,302,55,Neutral,Final,68.0,63.0
-401917546,2026-11-26,Pacific Tigers,Omaha Mavericks,279,2437,Neutral,Final,71.0,62.0
-401925703,2026-11-27,Oakland Golden Grizzlies,Houston Cougars,2473,248,Home,Final,46.0,77.0
-401920429,2026-11-27,Virginia Cavaliers,Xavier Musketeers,258,2752,Neutral,Final,83.0,71.0
-401913531,2026-11-27,Western Kentucky Hilltoppers,Illinois Fighting Illini,98,356,Home,Final,76.0,116.0
-401920535,2026-11-27,San Diego State Aztecs,Texas Tech Red Raiders,21,2641,Neutral,Final,75.0,78.0
-401921717,2026-11-27,Georgetown Hoyas,UCLA Bruins,46,26,Neutral,Final,63.0,75.0
-401921718,2026-11-27,Texas Longhorns,Saint Mary's Gaels,251,2608,Neutral,Final,76.0,73.0
-401920534,2026-11-27,Tennessee Volunteers,Louisville Cardinals,2633,97,Neutral,Final,64.0,84.0
-401909789,2026-11-27,Villanova Wildcats,Kansas Jayhawks,222,2305,Home,Final,50.0,65.0
-401920533,2026-11-27,Iowa State Cyclones,St. John's Red Storm,66,2599,Neutral,Final,75.0,80.0
-401921827,2026-11-27,Southern Jaguars,Vanderbilt Commodores,2582,238,Home,Final,56.0,111.0
-401920543,2026-11-27,Miami Hurricanes,Alabama Crimson Tide,2390,333,Neutral,Final,87.0,81.0
-401920544,2026-11-27,Creighton Bluejays,Gonzaga Bulldogs,156,2250,Neutral,Final,97.0,89.0
-401911030,2026-11-27,Bowling Green Falcons,Indiana Hoosiers,189,84,Home,Final,57.0,93.0
-401929288,2026-11-27,Memphis Tigers,Wake Forest Demon Deacons,235,154,Neutral,Final,88.0,85.0
-401920848,2026-11-27,St. Thomas Tommies,Liberty Flames,2900,2335,Neutral,Final,67.0,76.0
-401924810,2026-11-27,Merrimack Warriors,Vermont Catamounts,2771,261,Neutral,Final,75.0,57.0
-401921416,2026-11-27,UMass Lowell River Hawks,Hampton Pirates,2349,2261,Neutral,Final,72.0,55.0
-401920753,2026-11-27,Bryant & Stratton (OH) Bobcats,Youngstown State Penguins,131761,2754,Home,Final,66.0,96.0
-401929407,2026-11-27,Clarke Pride,South Dakota Coyotes,2965,233,Home,Final,47.0,99.0
-401929181,2026-11-27,Fresno State Bulldogs,South Alabama Jaguars,278,6,Neutral,Final,81.0,61.0
-401921224,2026-11-27,Navy Midshipmen,Fairfield Stags,2426,2217,Home,Final,59.0,75.0
-401919786,2026-11-27,Maine Black Bears,Le Moyne Dolphins,311,2330,Neutral,Final,90.0,86.0
-401928468,2026-11-27,Texas State Bobcats,Louisiana Tech Bulldogs,326,2348,Home,Final,78.0,70.0
-401924738,2026-11-27,Princeton Tigers,UNC Wilmington Seahawks,163,350,Home,Final,66.0,68.0
-401920542,2026-11-27,TCU Horned Frogs,Baylor Bears,2628,239,Neutral,Final,88.0,69.0
-401919021,2026-11-27,Auburn Montgomery Senators,UAB Blazers,2040,5,Home,Final,62.0,102.0
-401902282,2026-11-27,Bellarmine Knights,Butler Bulldogs,91,2086,Home,Final,56.0,92.0
-401921417,2026-11-27,La Salle Explorers,Bucknell Bison,2325,2083,Neutral,Final,89.0,86.0
-401920774,2026-11-27,Colgate Raiders,Hofstra Pride,2142,2275,Home,Final,75.0,49.0
-401920532,2026-11-27,Maryland Terrapins,Oregon Ducks,120,2483,Neutral,Final,73.0,88.0
-401921818,2026-11-27,Arkansas-Pine Bluff Golden Lions,Missouri Tigers,2029,142,Home,Final,61.0,97.0
-401912213,2026-11-27,Radford Highlanders,American University Eagles,2515,44,Home,Final,62.0,64.0
-401911212,2026-11-27,UMBC Retrievers,George Washington Revolutionaries,2378,45,Home,Final,51.0,91.0
-401929283,2026-11-27,Cincinnati Bearcats,Boston College Eagles,2132,103,Neutral,Final,70.0,59.0
-401924845,2026-11-27,Niagara Purple Eagles,Lafayette Leopards,315,322,Home,Final,54.0,82.0
-401920810,2026-11-27,Marquette Golden Eagles,Texas A&M Aggies,269,245,Neutral,Final,76.0,78.0
-401920382,2026-11-27,Old Dominion Monarchs,Virginia Tech Hokies,295,259,Home,Final,61.0,70.0
-401927366,2026-11-27,Drake Bulldogs,Boise State Broncos,2181,68,Neutral,Final,71.0,88.0
-401920541,2026-11-27,Michigan Wolverines,Kansas State Wildcats,130,2306,Neutral,Final,98.0,69.0
-401933055,2026-11-27,Southern Wesleyan Warriors,South Carolina Upstate Spartans,2576,2908,Home,Final,78.0,87.0
-401921185,2026-11-27,Towson Tigers,Pennsylvania Quakers,119,219,Home,Final,72.0,61.0
-401929284,2026-11-27,UCF Knights,Georgia Bulldogs,2116,61,Neutral,Final,88.0,76.0
-401926756,2026-11-27,Lehigh Mountain Hawks,UC Santa Barbara Gauchos,2329,2540,Neutral,Final,43.0,75.0
-401918980,2026-11-27,North Carolina Wesleyan Battling Bishops,East Carolina Pirates,286,151,Home,Final,43.0,92.0
-401912711,2026-11-27,West Virginia Mountaineers,North Carolina Tar Heels,277,153,Neutral,Final,72.0,59.0
-401911380,2026-11-27,Charleston Southern Buccaneers,East Tennessee State Buccaneers,2127,2193,Home,Final,76.0,67.0
-401929289,2026-11-27,Penn State Nittany Lions,Mississippi State Bulldogs,213,344,Neutral,Final,68.0,63.0
-401929381,2026-11-27,Lane College Dragons,Little Rock Trojans,6371,2031,Home,Final,58.0,88.0
-401928624,2026-11-27,Missouri State Bears,Oral Roberts Golden Eagles,2623,198,Home,Final,66.0,72.0
-401925829,2026-11-27,North Dakota State Bison,North Texas Mean Green,2449,249,Neutral,Final,73.0,75.0
-401922264,2026-11-27,Idaho Vandals,Washington State Cougars,70,265,Home,Final,61.0,69.0
-401920737,2026-11-27,Northeastern Huskies,Northwestern Wildcats,111,77,Home,Final,61.0,65.0
-401911524,2026-11-27,Pacific Tigers,UC Davis Aggies,279,302,Neutral,Final,78.0,61.0
-401919033,2026-11-27,Wichita State Shockers,Kentucky Wildcats,2724,96,Home,Final,73.0,71.0
-401926783,2026-11-27,Omaha Mavericks,Jacksonville State Gamecocks,2437,55,Neutral,Final,78.0,69.0
-401920536,2026-11-28,Louisville Cardinals,Creighton Bluejays,97,156,Neutral,Final,96.0,69.0
-401920890,2026-11-28,Siena Saints,Seton Hall Pirates,2561,2550,Home,Final,89.0,92.0
-401920849,2026-11-28,St. Thomas Tommies,Princeton Tigers,2900,163,Neutral,Final,76.0,77.0
-401918961,2026-11-28,Elon Phoenix,NC State Wolfpack,2210,152,Home,Final,72.0,96.0
-401927389,2026-11-28,Robert Morris Colonials,Northern Iowa Panthers,2523,2460,Home,Final,60.0,71.0
-401927379,2026-11-28,IU Columbus Crimson Pride,Indiana State Sycamores,130262,282,Home,Final,41.0,91.0
-401926212,2026-11-28,Wofford Terriers,Purdue Fort Wayne Mastodons,2747,2870,Home,Final,87.0,92.0
-401921414,2026-11-28,Hampton Pirates,Radford Highlanders,2261,2515,Neutral,Final,54.0,74.0
-401920775,2026-11-28,Vermont Catamounts,Colgate Raiders,261,2142,Neutral,Final,58.0,63.0
-401920310,2026-11-28,Alcorn State Braves,Georgia Tech Yellow Jackets,2016,59,Home,Final,77.0,97.0
-401911395,2026-11-28,North Carolina Central Eagles,Gardner-Webb Runnin' Bulldogs,2428,2241,Home,Final,69.0,82.0
-401926757,2026-11-28,Lehigh Mountain Hawks,Pepperdine Waves,2329,2492,Neutral,Final,82.0,88.0
-401925710,2026-11-28,Clinton Golden Bears,Winthrop Eagles,126954,2737,Home,Final,68.0,107.0
-401924779,2026-11-28,Manhattan Jaspers,Morgan State Bears,2363,2415,Home,Final,86.0,60.0
-401922241,2026-11-28,New College Mighty Banyans,Stetson Hatters,128550,56,Home,Final,48.0,94.0
-401922224,2026-11-28,North Florida Ospreys,Columbia Lions,2454,171,Home,Final,93.0,89.0
-401921245,2026-11-28,Central Connecticut Blue Devils,Navy Midshipmen,2115,2426,Neutral,Final,49.0,50.0
-401921158,2026-11-28,Delaware State Hornets,North Carolina A&T Aggies,2169,2448,Home,Final,61.0,72.0
-401921031,2026-11-28,Georgia Southern Eagles,UNC Asheville Bulldogs,290,2427,Home,Final,84.0,91.0
-401920977,2026-11-28,Troy Trojans,Chattanooga Mocs,2653,236,Home,Final,62.0,80.0
-401920859,2026-11-28,East Texas A&M Lions,Marshall Thundering Herd,2837,276,Home,Final,59.0,88.0
-401920728,2026-11-28,Prairie View A&M Panthers,Iowa Hawkeyes,2504,2294,Home,Final,47.0,88.0
-401920415,2026-11-28,The Citadel Bulldogs,High Point Panthers,2643,2272,Home,Final,89.0,95.0
-401920350,2026-11-28,Sacramento State Hornets,Presbyterian Blue Hose,16,2506,Home,Final,72.0,74.0
-401920077,2026-11-28,Marist Red Foxes,George Mason Patriots,2368,2244,Home,Final,42.0,75.0
-401919787,2026-11-28,Le Moyne Dolphins,Niagara Purple Eagles,2330,315,Neutral,Final,83.0,75.0
-401919736,2026-11-28,Chicago State Cougars,Bradley Braves,2130,71,Home,Final,57.0,49.0
-401917920,2026-11-28,Southwestern Christian U Eagles,Central Arkansas Bears,3238,2110,Home,Final,68.0,120.0
-401911202,2026-11-28,Fordham Rams,Harvard Crimson,2230,108,Home,Final,63.0,60.0
-401911031,2026-11-28,Ball State Cardinals,Southern Indiana Screaming Eagles,2050,88,Home,Final,62.0,60.0
-401929048,2026-11-28,Western Illinois Leathernecks,Coastal Carolina Chanticleers,2710,324,Home,Final,57.0,60.0
-401928848,2026-11-28,Toledo Rockets,Valparaiso Beacons,2649,2674,Home,Final,64.0,74.0
-401926796,2026-11-28,Liberty Flames,UNC Wilmington Seahawks,2335,350,Home,Final,80.0,83.0
-401926734,2026-11-28,Kentucky Christian Knights,UT Martin Skyhawks,3077,2630,Home,Final,65.0,108.0
-401926229,2026-11-28,Denver Pioneers,New Mexico State Aggies,2172,166,Home,Final,54.0,65.0
-401924913,2026-11-28,UT Rio Grande Valley Vaqueros,UNLV Rebels,292,2439,Home,Final,76.0,99.0
-401921009,2026-11-28,Southeast Missouri State Redhawks,Kansas City Roos,2546,140,Home,Final,83.0,91.0
-401920917,2026-11-28,Northern Illinois Huskies,Eastern Illinois Panthers,2459,2197,Home,Final,72.0,68.0
-401911312,2026-11-28,Brown Bears,Air Force Falcons,225,2005,Home,Final,72.0,83.0
-401929172,2026-11-28,North Texas Mean Green,Boise State Broncos,249,68,Neutral,Final,71.0,84.0
-401928797,2026-11-28,Paul Quinn Tigers,Sam Houston Bearkats,2491,2534,Home,Final,61.0,73.0
-401924811,2026-11-28,Merrimack Warriors,Hofstra Pride,2771,2275,Home,Final,65.0,54.0
-401911032,2026-11-28,Buffalo Bulls,Towson Tigers,2084,119,Neutral,Final,69.0,73.0
-401926218,2026-11-28,Tennessee Tech Golden Eagles,Eastern Kentucky Colonels,2635,2198,Home,Final,95.0,70.0
-401925033,2026-11-28,McNeese Cowboys,Louisiana Ragin' Cajuns,2377,309,Home,Final,54.0,49.0
-401922024,2026-11-28,Azusa Pacific Cougars,Idaho State Bengals,5305,304,Home,Final,59.0,102.0
-401920924,2026-11-28,Drexel Dragons,Mount St. Mary's Mountaineers,2182,116,Home,Final,70.0,60.0
-401920906,2026-11-28,Delaware Blue Hens,Stony Brook Seawolves,48,2619,Home,Final,69.0,74.0
-401920436,2026-11-28,San José State Spartans,Utah Valley Wolverines,23,3084,Home,Final,81.0,66.0
-401917954,2026-11-28,Austin Peay Governors,Furman Paladins,2046,231,Home,Final,86.0,90.0
-401917549,2026-11-28,Northern Colorado Bears,San Diego Toreros,2458,301,Home,Final,66.0,78.0
-401912214,2026-11-28,UMass Lowell River Hawks,American University Eagles,2349,44,Home,Final,63.0,60.0
-401923305,2026-11-28,Maine Black Bears,Lafayette Leopards,311,322,Home,Final,82.0,73.0
-401926778,2026-11-28,Lincoln (CA) Oaklanders,UC Riverside Highlanders,124946,27,Home,Final,45.0,95.0
-401920160,2026-11-28,Weber State Wildcats,Cal State Fullerton Titans,2692,2239,Home,Final,92.0,102.0
-401920139,2026-11-28,Northern Arizona Lumberjacks,Cal State Bakersfield Roadrunners,2464,2934,Home,Final,67.0,61.0
-401917548,2026-11-28,UC Irvine Anteaters,Seattle U Redhawks,300,2547,Home,Final,83.0,80.0
-401911459,2026-11-28,Cal Poly Humboldt Lumberjacks,Nevada Wolf Pack,6183,2440,Home,Final,51.0,87.0
-401929413,2026-11-28,South Alabama Jaguars,South Dakota State Jackrabbits,6,2571,Neutral,Final,82.0,72.0
-401927367,2026-11-28,Drake Bulldogs,North Dakota State Bison,2181,2449,Neutral,Final,82.0,70.0
-401921186,2026-11-28,Bucknell Bison,Pennsylvania Quakers,2083,219,Home,Final,68.0,83.0
-401920879,2026-11-28,Trinity College of Jacksonville Eagles,Jacksonville Dolphins,3174,294,Home,Final,60.0,96.0
-401911242,2026-11-28,VMI Keydets,Richmond Spiders,2678,257,Home,Final,87.0,89.0
-401928620,2026-11-28,Toccoa Falls Eagles,Middle Tennessee Blue Raiders,2648,2393,Home,Final,56.0,91.0
-401924724,2026-11-28,St. Lawrence Saints,Cornell Big Red,2779,172,Home,Final,49.0,82.0
-401921065,2026-11-28,Bethune-Cookman Wildcats,San Francisco Dons,2065,2539,Home,Final,74.0,75.0
-401920954,2026-11-28,Portland State Vikings,Southern Illinois Salukis,2502,79,Home,Final,85.0,80.0
-401920197,2026-11-28,Saint Joseph's Hawks,Monmouth Hawks,2603,2405,Home,Final,79.0,68.0
-401917550,2026-11-28,Utah Tech Trailblazers,Santa Clara Broncos,3101,2541,Home,Final,52.0,79.0
-401912232,2026-11-28,Rider Broncs,Army Black Knights,2520,349,Home,Final,64.0,65.0
-401911381,2026-11-28,Morehead State Eagles,Charleston Southern Buccaneers,2413,2127,Neutral,Final,86.0,88.0
-401925783,2026-11-28,South Carolina State Bulldogs,Duquesne Dukes,2569,2184,Home,Final,53.0,79.0
-401919851,2026-11-28,Stonehill Skyhawks,Notre Dame Fighting Irish,284,87,Home,Final,51.0,70.0
-401917968,2026-11-28,Dallas Crusaders,Abilene Christian Wildcats,2163,2000,Home,Final,62.0,106.0
-401916308,2026-11-28,California Golden Bears,Minnesota Golden Gophers,25,135,Neutral,Final,66.0,54.0
-401917551,2026-11-28,Loyola Marymount Lions,UC San Diego Tritons,2351,28,Home,Final,77.0,84.0
-401922232,2026-11-29,Queens University Royals,Houston Cougars,2511,248,Home,Final,60.0,95.0
-401911189,2026-11-29,Memphis Tigers,Dayton Flyers,235,2168,Neutral,Final,70.0,78.0
-401923306,2026-11-29,Niagara Purple Eagles,Maine Black Bears,315,311,Neutral,Final,89.0,80.0
-401920776,2026-11-29,Merrimack Warriors,Colgate Raiders,2771,2142,Neutral,Final,54.0,61.0
-401929036,2026-11-29,Mitchell Mariners,New Haven Chargers,108838,2441,Home,Final,49.0,84.0
-401927392,2026-11-29,Loyola Chicago Ramblers,Massachusetts Minutemen,2350,113,Home,Final,62.0,66.0
-401921415,2026-11-29,Radford Highlanders,UMass Lowell River Hawks,2515,2349,Neutral,Final,76.0,69.0
-401920238,2026-11-29,Dartmouth Big Green,App State Mountaineers,159,2026,Home,Final,84.0,85.0
-401920280,2026-11-29,Canisius Golden Griffins,UIC Flames,2099,82,Home,Final,66.0,83.0
-401929389,2026-11-29,Georgia Southern-East Georgia Golden Eagles,Mercer Bears,134948,2382,Home,Final,56.0,95.0
-401928808,2026-11-29,North Dakota Fighting Hawks,Green Bay Phoenix,155,2739,Home,Final,75.0,67.0
-401926815,2026-11-29,Howard Bison,Charleston Cougars,47,232,Home,Final,78.0,86.0
-401925866,2026-11-29,IU Indianapolis Jaguars,Tulsa Golden Hurricane,85,202,Home,Final,62.0,93.0
-401924898,2026-11-29,Utah State Aggies,New Mexico Lobos,328,167,Home,Final,71.0,77.0
-401924764,2026-11-29,Central Connecticut Blue Devils,Fairfield Stags,2115,2217,Home,Final,46.0,71.0
-401924745,2026-11-29,Quinnipiac Bobcats,Yale Bulldogs,2514,43,Home,Final,56.0,63.0
-401923263,2026-11-29,Davidson Wildcats,Florida Atlantic Owls,2166,2226,Home,Final,78.0,72.0
-401921288,2026-11-29,New Hampshire Wildcats,Holy Cross Crusaders,160,107,Home,Final,70.0,64.0
-401921098,2026-11-29,Rice Owls,Arkansas State Red Wolves,242,2032,Home,Final,115.0,118.0
-401920869,2026-11-29,NJIT Highlanders,Sacred Heart Pioneers,2885,2529,Home,Final,103.0,108.0
-401917984,2026-11-29,UL Monroe Warhawks,Tulane Green Wave,2433,2655,Home,Final,68.0,88.0
-401917905,2026-11-29,West Georgia Wolves,South Carolina Upstate Spartans,2698,2908,Home,Final,72.0,82.0
-401926869,2026-11-29,Milwaukee Panthers,Oregon State Beavers,270,204,Home,Final,76.0,85.0
-401924823,2026-11-29,Vermont Catamounts,Hofstra Pride,261,2275,Home,Final,64.0,82.0
-401919788,2026-11-29,Le Moyne Dolphins,Lafayette Leopards,2330,322,Home,Final,64.0,75.0
-401925821,2026-11-29,Western Carolina Catamounts,Charlotte 49ers,2717,2429,Home,Final,77.0,84.0
-401922254,2026-11-29,West Florida Argonauts,Florida State Seminoles,2697,52,Neutral,Final,72.0,93.0
-401922049,2026-11-29,Maryland Eastern Shore Hawks,Longwood Lancers,2379,2344,Home,Final,68.0,86.0
-401920722,2026-11-29,Eastern Washington Eagles,Wyoming Cowboys,331,2751,Home,Final,45.0,88.0
-401919043,2026-11-29,Tennessee State Tigers,Oklahoma State Cowboys,2634,197,Home,Final,71.0,85.0
-401928842,2026-11-29,Malone Pioneers,Kent State Golden Flashes,556,2309,Home,Final,51.0,93.0
-401929368,2026-11-29,Tarleton State Texans,Texas Southern Tigers,2627,2640,Home,Final,76.0,55.0
-401928390,2026-11-29,Grambling Tigers,Southern Miss Golden Eagles,2755,2572,Home,Final,70.0,59.0
-401926145,2026-11-29,UTSA Roadrunners,SIU Edwardsville Cougars,2636,2565,Home,Final,65.0,81.0
-401925831,2026-11-29,North Dakota State Bison,Boise State Broncos,2449,68,Neutral,Final,73.0,97.0
-401921192,2026-11-29,Iona Gaels,Bryant Bulldogs,314,2803,Home,Final,72.0,83.0
-401920965,2026-11-29,Morehead State Eagles,East Tennessee State Buccaneers,2413,2193,Home,Final,77.0,81.0
-401918456,2026-11-29,William & Mary Tribe,James Madison Dukes,2729,256,Home,Final,86.0,90.0
-401917552,2026-11-29,Portland Pilots,Stanford Cardinal,2501,24,Home,Final,60.0,81.0
-401912215,2026-11-29,Hampton Pirates,American University Eagles,2261,44,Home,Final,61.0,78.0
-401911255,2026-11-29,South Florida Bulls,Saint Louis Billikens,58,139,Neutral,Final,87.0,84.0
-401926754,2026-11-29,Point Skyhawks,Samford Bulldogs,2932,2535,Home,Final,63.0,108.0
-401925665,2026-11-29,Arkansas Monticello Boll Weevils,Alabama State Hornets,2028,2011,Home,Final,60.0,72.0
-401925067,2026-11-29,Nicholls Colonels,Texas State Bobcats,2447,326,Home,Final,61.0,82.0
-401922213,2026-11-29,Florida Gulf Coast Eagles,LSU New Orleans Privateers,526,2443,Home,Final,95.0,86.0
-401916320,2026-11-29,Lipscomb Bisons,Ohio State Buckeyes,288,194,Home,Final,71.0,93.0
-401929182,2026-11-29,South Dakota State Jackrabbits,Fresno State Bulldogs,2571,278,Neutral,Final,79.0,81.0
-401925830,2026-11-29,North Texas Mean Green,Drake Bulldogs,249,2181,Neutral,Final,62.0,47.0
-401925898,2026-11-29,Norfolk State Spartans,Washington Huskies,2450,264,Home,Final,59.0,68.0
-401911348,2026-11-29,Incarnate Word Cardinals,Grand Canyon Lopes,2916,2253,Home,Final,71.0,91.0
-401920687,2026-11-30,Rider Broncs,UConn Huskies,2520,41,Home,Final,49.0,103.0
-401925100,2026-11-30,Southwestern Adventist Knights,Texas A&M-Corpus Christi Islanders,2903,357,Home,Final,36.0,79.0
-401926789,2026-11-30,Florida A&M Rattlers,Kennesaw State Owls,50,338,Home,Final,54.0,70.0
-401925633,2026-11-30,Central Penn Knights,Coppin State Eagles,3164,2154,Home,Final,27.0,106.0
-401921267,2026-11-30,Hartwick Hawks,Loyola Maryland Greyhounds,173,2352,Home,Final,54.0,62.0
-401911280,2026-11-30,Binghamton Bearcats,Fairleigh Dickinson Knights,2066,161,Home,Final,70.0,76.0
-401929596,2026-11-30,Champion Christian Tigers,McNeese Cowboys,3134,2377,Home,Final,64.0,86.0
-401919034,2026-11-30,Southeast Missouri State Redhawks,Wichita State Shockers,2546,2724,Home,Final,70.0,97.0
-401928625,2026-11-30,Lindenwood Lions,Missouri State Bears,2815,2623,Home,Final,84.0,61.0
-401927383,2026-11-30,Washington State Cougars,Murray State Racers,265,93,Home,Final,72.0,76.0
-401925881,2026-11-30,Montana State Bobcats,South Dakota Coyotes,147,233,Home,Final,84.0,72.0
-401924954,2026-11-30,Western Illinois Leathernecks,Houston Christian Huskies,2710,2277,Home,Final,65.0,80.0
-401921010,2026-11-30,Peru State Bobcats,Kansas City Roos,596,140,Home,Final,57.0,102.0
-401919737,2026-11-30,Chicago State Cougars,Evansville Purple Aces,2130,339,Home,Final,81.0,85.0
-401921735,2026-11-30,Montana Grizzlies,Arizona State Sun Devils,149,9,Home,Final,57.0,72.0
-401906775,2026-12-01,Duke Blue Devils,Florida Gators,150,57,Home,Final,74.0,63.0
-401906870,2026-12-01,Texas Longhorns,Louisville Cardinals,251,97,Home,Final,77.0,64.0
-401909744,2026-12-01,LSU New Orleans Privateers,Arizona Wildcats,2443,12,Home,Final,63.0,97.0
-401909790,2026-12-01,Northern Iowa Panthers,Kansas Jayhawks,2460,2305,Home,Final,57.0,80.0
-401906854,2026-12-01,Florida State Seminoles,Tennessee Volunteers,52,2633,Home,Final,75.0,87.0
-401921875,2026-12-01,Oregon Ducks,UCLA Bruins,2483,26,Home,Final,73.0,88.0
-401920683,2026-12-01,Columbia Lions,St. John's Red Storm,171,2599,Home,Final,57.0,92.0
-401909731,2026-12-01,Wake Forest Demon Deacons,LSU Tigers,154,99,Home,Final,80.0,84.0
-401921873,2026-12-01,Rutgers Scarlet Knights,Indiana Hoosiers,164,84,Home,Final,61.0,77.0
-401920383,2026-12-01,Ole Miss Rebels,Virginia Tech Hokies,145,259,Home,Final,72.0,66.0
-401909710,2026-12-01,Pittsburgh Panthers,Missouri Tigers,221,142,Home,Final,74.0,61.0
-401917906,2026-12-01,Southern Indiana Screaming Eagles,West Georgia Wolves,88,2698,Home,Final,68.0,84.0
-401928361,2026-12-01,Champion Christian Tigers,Southern Jaguars,3134,2582,Home,Final,57.0,109.0
-401921159,2026-12-01,Washington Adventist Shock,North Carolina A&T Aggies,50024,2448,Home,Final,67.0,90.0
-401906785,2026-12-01,Boston College Eagles,Georgia Bulldogs,103,61,Home,Final,61.0,68.0
-401929615,2026-12-01,Vassar Brewers,Bryant Bulldogs,185,2803,Home,Final,55.0,88.0
-401923307,2026-12-01,Maine Augusta Moose,Maine Black Bears,126890,311,Home,Final,60.0,97.0
-401911819,2026-12-01,UNC Greensboro Spartans,VMI Keydets,2430,2678,Home,Final,80.0,83.0
-401929440,2026-12-01,Carolina University Bruins,App State Mountaineers,108942,2026,Home,Final,47.0,98.0
-401921778,2026-12-01,Villanova Wildcats,Temple Owls,222,218,Home,Final,82.0,76.0
-401929390,2026-12-01,Mercer Bears,Georgia State Panthers,2382,2247,Home,Final,87.0,86.0
-401926822,2026-12-01,Drexel Dragons,Old Dominion Monarchs,2182,295,Home,Final,55.0,65.0
-401926784,2026-12-01,Little Rock Trojans,Jacksonville State Gamecocks,2031,55,Home,Final,59.0,73.0
-401926114,2026-12-01,Furman Paladins,Troy Trojans,231,2653,Home,Final,70.0,76.0
-401926107,2026-12-01,Virginia Lynchburg Dragons,East Tennessee State Buccaneers,3229,2193,Home,Final,66.0,108.0
-401925814,2026-12-01,Wofford Terriers,La Salle Explorers,2747,2325,Home,Final,86.0,93.0
-401925734,2026-12-01,Mississippi Valley State Delta Devils,Michigan Wolverines,2400,130,Home,Final,67.0,90.0
-401921874,2026-12-01,Iowa Hawkeyes,Purdue Boilermakers,2294,2509,Home,Final,67.0,66.0
-401921187,2026-12-01,Kutztown Golden Bears,Pennsylvania Quakers,2315,219,Home,Final,67.0,107.0
-401920978,2026-12-01,Alabama A&M Bulldogs,Chattanooga Mocs,2010,236,Home,Final,85.0,74.0
-401920880,2026-12-01,Jacksonville Dolphins,UCF Knights,294,2116,Home,Final,72.0,97.0
-401919830,2026-12-01,Mercyhurst Lakers,West Virginia Mountaineers,2385,277,Home,Final,46.0,87.0
-401918962,2026-12-01,South Carolina Gamecocks,NC State Wolfpack,2579,152,Home,Final,72.0,68.0
-401918457,2026-12-01,Winston-Salem State Rams,William & Mary Tribe,2736,2729,Home,Final,69.0,91.0
-401918077,2026-12-01,Auburn Tigers,Clemson Tigers,2,228,Home,Final,76.0,51.0
-401917178,2026-12-01,UAlbany Great Danes,Penn State Nittany Lions,399,213,Home,Final,64.0,97.0
-401911382,2026-12-01,The Citadel Bulldogs,Charleston Southern Buccaneers,2643,2127,Home,Final,75.0,83.0
-401911313,2026-12-01,Brown Bears,Rhode Island Rams,225,227,Home,Final,63.0,78.0
-401911243,2026-12-01,Richmond Spiders,East Carolina Pirates,257,151,Home,Final,87.0,79.0
-401911213,2026-12-01,SE Louisiana Lions,George Washington Revolutionaries,2545,45,Home,Final,61.0,78.0
-401911203,2026-12-01,Boston University Terriers,Fordham Rams,104,2230,Home,Final,55.0,65.0
-401909537,2026-12-01,Stonehill Skyhawks,Providence Friars,284,2507,Home,Final,52.0,61.0
-401927354,2026-12-01,Toccoa Falls Eagles,North Carolina Central Eagles,2648,2428,Home,Final,39.0,85.0
-401927343,2026-12-01,New Haven Chargers,Delaware State Hornets,2441,2169,Home,Final,68.0,72.0
-401926219,2026-12-01,Tennessee Tech Golden Eagles,Middle Tennessee Blue Raiders,2635,2393,Home,Final,81.0,73.0
-401925081,2026-12-01,Ecclesia Royals,Northwestern State Demons,3120,2466,Home,Final,54.0,126.0
-401920762,2026-12-01,Belmont Bruins,Western Kentucky Hilltoppers,2057,98,Home,Final,62.0,74.0
-401912712,2026-12-01,Arkansas Razorbacks,North Carolina Tar Heels,8,153,Home,Final,83.0,82.0
-401909528,2026-12-01,Wagner Seahawks,Marquette Golden Eagles,2681,269,Home,Final,47.0,73.0
-401929412,2026-12-01,Waldorf Warriors,North Dakota Fighting Hawks,3080,155,Home,Final,73.0,106.0
-401929396,2026-12-01,Mount Marty Lancers,Omaha Mavericks,573,2437,Home,Final,50.0,87.0
-401927358,2026-12-01,Loras Duhawks,Bradley Braves,263,71,Home,Final,40.0,90.0
-401925689,2026-12-01,Alcorn State Braves,Iowa State Cyclones,2016,66,Home,Final,50.0,96.0
-401918973,2026-12-01,Stephen F. Austin Lumberjacks,SMU Mustangs,2617,2567,Home,Final,92.0,98.0
-401917969,2026-12-01,Pepperdine Waves,Abilene Christian Wildcats,2492,2000,Home,Final,62.0,71.0
-401909507,2026-12-01,North Alabama Lions,DePaul Blue Demons,2453,305,Home,Final,75.0,102.0
-401929177,2026-12-01,UT Arlington Mavericks,Colorado State Rams,250,36,Home,Final,74.0,95.0
-401921876,2026-12-01,Wisconsin Badgers,Northwestern Wildcats,275,77,Home,Final,82.0,73.0
-401911525,2026-12-01,Portland Pilots,UC Davis Aggies,2501,302,Home,Final,66.0,60.0
-401911339,2026-12-01,Denver Pioneers,Air Force Falcons,2172,2005,Home,Final,87.0,75.0
-401909764,2026-12-01,UTEP Miners,Colorado Buffaloes,2638,38,Home,Final,56.0,88.0
-401906808,2026-12-01,Syracuse Orange,Oklahoma Sooners,183,201,Home,Final,66.0,62.0
-401917555,2026-12-01,Hawai'i Rainbow Warriors,San Diego Toreros,62,301,Home,Final,68.0,69.0
-401917554,2026-12-01,Hofstra Pride,Saint Mary's Gaels,2275,2608,Home,Final,71.0,81.0
-401917553,2026-12-01,Norfolk State Spartans,Seattle U Redhawks,2450,2547,Home,Final,38.0,89.0
+401916292,2026-12-03,Western Illinois Leathernecks,Indiana Hoosiers,2710,84,Home,Final,57.0,88.0
+401920696,2026-12-03,Princeton Tigers,Vermont Catamounts,163,261,Home,Final,78.0,73.0
+401925752,2026-12-03,Mitchell Mariners,Central Connecticut Blue Devils,108838,2115,Home,Final,47.0,91.0
+401922225,2026-12-03,South Dakota Coyotes,North Florida Ospreys,233,2454,Home,Final,78.0,67.0
+401922056,2026-12-03,Virginia Lynchburg Dragons,Radford Highlanders,3229,2515,Home,Final,59.0,147.0
+401921143,2026-12-03,James Madison Dukes,Elon Phoenix,256,2210,Home,Final,70.0,78.0
+401920203,2026-12-03,Coppin State Eagles,VCU Rams,2154,2670,Home,Final,55.0,93.0
+401911281,2026-12-03,Binghamton Bearcats,Le Moyne Dolphins,2066,2330,Home,Final,60.0,59.0
+401911204,2026-12-03,St. Francis (IL) Fighting Saints,Fordham Rams,2595,2230,Home,Final,43.0,92.0
+401926155,2026-12-03,Mission Patriots,Southeast Missouri State Redhawks,405,2546,Home,Final,70.0,97.0
+401919206,2026-12-03,Northern Illinois Huskies,Green Bay Phoenix,2459,2739,Home,Final,74.0,71.0
+401928626,2026-12-03,Missouri State Bears,Arkansas State Red Wolves,2623,2032,Home,Final,69.0,89.0
+401928391,2026-12-03,Grambling Tigers,Howard Bison,2755,47,Home,Final,71.0,81.0
+401925068,2026-12-03,UT Rio Grande Valley Vaqueros,Nicholls Colonels,292,2447,Home,Final,77.0,72.0
+401920955,2026-12-03,Washington State Cougars,Southern Illinois Salukis,265,79,Home,Final,69.0,84.0
+401920850,2026-12-03,North Central (MN) Rams,St. Thomas Tommies,121894,2900,Home,Final,44.0,106.0
+401919207,2026-12-03,Wright State Raiders,Milwaukee Panthers,2750,270,Home,Final,86.0,67.0
+401913419,2026-12-03,Montana Grizzlies,Northern Arizona Lumberjacks,149,2464,Home,Final,80.0,62.0
+401913417,2026-12-03,Idaho Vandals,Northern Colorado Bears,70,2458,Home,Final,74.0,76.0
+401911526,2026-12-03,UC Davis Aggies,North Dakota State Bison,302,2449,Home,Final,98.0,95.0
+401913418,2026-12-03,Idaho State Bengals,Southern Utah Thunderbirds,304,253,Home,Final,86.0,70.0
+401913420,2026-12-03,Weber State Wildcats,Utah Tech Trailblazers,2692,3101,Home,Final,77.0,82.0
+401917378,2026-12-03,UC Santa Barbara Gauchos,Cal State Bakersfield Roadrunners,2540,2934,Home,Final,67.0,72.0
+401917379,2026-12-03,Cal Poly Mustangs,Cal State Northridge Matadors,13,2463,Home,Final,92.0,96.0
+401917376,2026-12-03,UC Riverside Highlanders,UC Irvine Anteaters,27,300,Home,Final,78.0,87.0
+401917375,2026-12-03,Utah Valley Wolverines,Long Beach State Beach,3084,299,Home,Final,68.0,80.0
+401917374,2026-12-03,Sacramento State Hornets,Cal State Fullerton Titans,16,2239,Home,Final,84.0,94.0
+401913416,2026-12-03,Eastern Washington Eagles,Portland State Vikings,331,2502,Home,Final,71.0,86.0
+401917377,2026-12-03,California Baptist Lancers,UC San Diego Tritons,2856,28,Home,Final,83.0,77.0
 401917921,2026-12-02,Central Arkansas Bears,Houston Cougars,2110,248,Home,Final,38.0,77.0
 401920430,2026-12-02,Kentucky Wildcats,Virginia Cavaliers,96,258,Home,Final,76.0,73.0
 401921877,2026-12-02,Minnesota Golden Gophers,Michigan State Spartans,135,127,Home,Final,67.0,81.0
@@ -421,47 +99,6 @@ Game ID,Date,Away,Home,Away ID,Home ID,Venue,Status,Away score,Home score
 401921066,2026-12-02,UNLV Rebels,San Francisco Dons,2439,2539,Home,Final,75.0,58.0
 401917556,2026-12-02,Fresno State Bulldogs,Santa Clara Broncos,278,2541,Home,Final,76.0,101.0
 401911460,2026-12-02,Pacific Tigers,Nevada Wolf Pack,279,2440,Home,Final,64.0,79.0
-401906776,2026-12-06,Vermont Catamounts,Florida Gators,261,57,Home,Final,47.0,87.0
-401909791,2026-12-06,Kansas Jayhawks,Missouri Tigers,2305,142,Neutral,Final,97.0,64.0
-401906855,2026-12-06,NC State Wolfpack,Tennessee Volunteers,152,2633,Neutral,Final,79.0,78.0
-401918059,2026-12-06,Vanderbilt Commodores,California Golden Bears,238,25,Home,Final,87.0,70.0
-401921881,2026-12-06,Maryland Terrapins,Ohio State Buckeyes,120,194,Home,Final,66.0,65.0
-401921822,2026-12-06,UT Martin Skyhawks,South Carolina Gamecocks,2630,2579,Home,Final,57.0,64.0
-401924766,2026-12-06,Fairfield Stags,Merrimack Warriors,2217,2771,Home,Final,60.0,67.0
-401923396,2026-12-06,Southern Indiana Screaming Eagles,Indiana State Sycamores,88,282,Home,Final,65.0,64.0
-401921194,2026-12-06,Marist Red Foxes,Iona Gaels,2368,314,Home,Final,55.0,57.0
-401920749,2026-12-06,Princeton Tigers,Northeastern Huskies,163,111,Home,Final,72.0,77.0
-401920282,2026-12-06,Mount St. Mary's Mountaineers,Canisius Golden Griffins,116,2099,Home,Final,68.0,65.0
-401918078,2026-12-06,Le Moyne Dolphins,Clemson Tigers,2330,228,Home,Final,40.0,64.0
-401912217,2026-12-06,American University Eagles,UCF Knights,44,2116,Home,Final,58.0,86.0
-401909732,2026-12-06,Wake Forest Demon Deacons,Massachusetts Minutemen,154,113,Neutral,Final,88.0,59.0
-401925823,2026-12-06,North Alabama Lions,Charlotte 49ers,2453,2429,Home,Final,78.0,89.0
-401925776,2026-12-06,Davidson Wildcats,Charleston Cougars,2166,232,Home,Final,98.0,79.0
-401924878,2026-12-06,Sacred Heart Pioneers,Saint Peter's Peacocks,2529,2612,Home,Final,64.0,79.0
-401924860,2026-12-06,Siena Saints,Quinnipiac Bobcats,2561,2514,Home,Final,99.0,78.0
-401924846,2026-12-06,Rider Broncs,Niagara Purple Eagles,2520,315,Home,Final,75.0,80.0
-401922294,2026-12-06,Alice Lloyd Eagles,UNC Asheville Bulldogs,484,2427,Home,Final,59.0,109.0
-401921144,2026-12-06,North Carolina Wesleyan Battling Bishops,Elon Phoenix,286,2210,Home,Final,68.0,102.0
-401920417,2026-12-06,William Peace Pacers,High Point Panthers,108807,2272,Home,Final,61.0,127.0
-401920240,2026-12-06,Maine Maritime Mariners,Dartmouth Big Green,274,159,Home,Final,61.0,98.0
-401919009,2026-12-06,Louisiana Ragin' Cajuns,Tulane Green Wave,309,2655,Home,Final,78.0,73.0
-401911340,2026-12-06,Navy Midshipmen,Air Force Falcons,2426,2005,Home,Final,74.0,88.0
-401911257,2026-12-06,Southeast Missouri State Redhawks,Saint Louis Billikens,2546,139,Home,Final,73.0,98.0
-401929382,2026-12-06,Little Rock Trojans,Arkansas State Red Wolves,2031,2032,Home,Final,77.0,88.0
-401928860,2026-12-06,Calumet St. Joseph Crimson Wave,UIC Flames,502,82,Home,Final,47.0,131.0
-401902284,2026-12-06,Butler Bulldogs,North Carolina Tar Heels,2086,153,Home,Final,80.0,84.0
-401911315,2026-12-06,Brown Bears,Central Connecticut Blue Devils,225,2115,Neutral,Final,65.0,76.0
-401929364,2026-12-06,North Dakota State Bison,Washington State Cougars,2449,265,Home,Final,95.0,86.0
-401926785,2026-12-06,Louisiana Tech Bulldogs,Jacksonville State Gamecocks,2348,55,Home,Final,74.0,55.0
-401925833,2026-12-06,Mississippi Valley State Delta Devils,North Texas Mean Green,2400,249,Home,Final,60.0,67.0
-401922050,2026-12-06,Longwood Lancers,James Madison Dukes,2344,256,Home,Final,81.0,79.0
-401920812,2026-12-06,Arkansas-Pine Bluff Golden Lions,Texas A&M Aggies,2029,245,Home,Final,42.0,120.0
-401920800,2026-12-06,Eastern Kentucky Colonels,Auburn Tigers,2198,2,Home,Final,60.0,95.0
-401920311,2026-12-06,Murray State Racers,Georgia Tech Yellow Jackets,93,59,Neutral,Final,88.0,77.0
-401917561,2026-12-06,Pacific Tigers,Stanford Cardinal,279,24,Home,Final,49.0,62.0
-401929037,2026-12-06,Medgar Evers Cougars,New Haven Chargers,2380,2441,Home,Final,45.0,88.0
-401917907,2026-12-06,Life University Running Eagles,West Georgia Wolves,124721,2698,Home,Final,56.0,92.0
-401925868,2026-12-06,Tulsa Golden Hurricane,Missouri State Bears,202,2623,Home,Final,75.0,50.0
 401913532,2026-12-04,UConn Huskies,Illinois Fighting Illini,41,356,Neutral,Final,68.0,90.0
 401909569,2026-12-04,Harvard Crimson,Duke Blue Devils,108,150,Home,Final,46.0,78.0
 401926079,2026-12-04,Jarvis Christian Bulldogs,Prairie View A&M Panthers,2299,2504,Home,Final,38.0,87.0
@@ -504,7 +141,7 @@ Game ID,Date,Away,Home,Away ID,Home ID,Venue,Status,Away score,Home score
 401921805,2026-12-05,App State Mountaineers,Kentucky Wildcats,2026,96,Home,Final,65.0,76.0
 401921033,2026-12-05,Johnson C. Smith Golden Bulls,Georgia Southern Eagles,2304,290,Home,Final,62.0,103.0
 401919852,2026-12-05,Holy Cross Crusaders,Stonehill Skyhawks,107,284,Home,Final,68.0,70.0
-401919213,2026-12-05,Youngstown State Penguins,Robert Morris Colonials,2754,2523,Home,Final,69.0,59.0
+401919213,2026-12-05,Youngstown State Penguins,Robert Morris Colonials,2754,2523,Home,Final,69.0,57.0
 401919210,2026-12-05,Northern Kentucky Norse,Detroit Mercy Titans,94,2174,Home,Final,69.0,63.0
 401911821,2026-12-05,East Tennessee State Buccaneers,VMI Keydets,2193,2678,Home,Final,70.0,68.0
 401911820,2026-12-05,The Citadel Bulldogs,Western Carolina Catamounts,2643,2717,Home,Final,48.0,69.0
@@ -604,35 +241,47 @@ Game ID,Date,Away,Home,Away ID,Home ID,Venue,Status,Away score,Home score
 401911474,2026-12-05,Seattle U Redhawks,San José State Spartans,2547,23,Home,Final,73.0,62.0
 401917384,2026-12-05,UC San Diego Tritons,UC Irvine Anteaters,28,300,Home,Final,57.0,77.0
 401909765,2026-12-05,Colorado State Rams,Colorado Buffaloes,36,38,Home,Final,60.0,75.0
-401916292,2026-12-03,Western Illinois Leathernecks,Indiana Hoosiers,2710,84,Home,Final,57.0,88.0
-401920696,2026-12-03,Princeton Tigers,Vermont Catamounts,163,261,Home,Final,78.0,73.0
-401925752,2026-12-03,Mitchell Mariners,Central Connecticut Blue Devils,108838,2115,Home,Final,47.0,91.0
-401922225,2026-12-03,South Dakota Coyotes,North Florida Ospreys,233,2454,Home,Final,78.0,67.0
-401922056,2026-12-03,Virginia Lynchburg Dragons,Radford Highlanders,3229,2515,Home,Final,59.0,147.0
-401921143,2026-12-03,James Madison Dukes,Elon Phoenix,256,2210,Home,Final,70.0,78.0
-401920203,2026-12-03,Coppin State Eagles,VCU Rams,2154,2670,Home,Final,55.0,93.0
-401911281,2026-12-03,Binghamton Bearcats,Le Moyne Dolphins,2066,2330,Home,Final,60.0,59.0
-401911204,2026-12-03,St. Francis (IL) Fighting Saints,Fordham Rams,2595,2230,Home,Final,43.0,92.0
-401926155,2026-12-03,Mission Patriots,Southeast Missouri State Redhawks,405,2546,Home,Final,70.0,97.0
-401919206,2026-12-03,Northern Illinois Huskies,Green Bay Phoenix,2459,2739,Home,Final,74.0,71.0
-401928626,2026-12-03,Missouri State Bears,Arkansas State Red Wolves,2623,2032,Home,Final,69.0,89.0
-401928391,2026-12-03,Grambling Tigers,Howard Bison,2755,47,Home,Final,71.0,81.0
-401925068,2026-12-03,UT Rio Grande Valley Vaqueros,Nicholls Colonels,292,2447,Home,Final,77.0,72.0
-401920955,2026-12-03,Washington State Cougars,Southern Illinois Salukis,265,79,Home,Final,69.0,84.0
-401920850,2026-12-03,North Central (MN) Rams,St. Thomas Tommies,121894,2900,Home,Final,44.0,106.0
-401919207,2026-12-03,Wright State Raiders,Milwaukee Panthers,2750,270,Home,Final,86.0,67.0
-401913419,2026-12-03,Montana Grizzlies,Northern Arizona Lumberjacks,149,2464,Home,Final,80.0,62.0
-401913417,2026-12-03,Idaho Vandals,Northern Colorado Bears,70,2458,Home,Final,74.0,76.0
-401911526,2026-12-03,UC Davis Aggies,North Dakota State Bison,302,2449,Home,Final,98.0,95.0
-401913418,2026-12-03,Idaho State Bengals,Southern Utah Thunderbirds,304,253,Home,Final,86.0,70.0
-401913420,2026-12-03,Weber State Wildcats,Utah Tech Trailblazers,2692,3101,Home,Final,77.0,82.0
-401917378,2026-12-03,UC Santa Barbara Gauchos,Cal State Bakersfield Roadrunners,2540,2934,Home,Final,67.0,72.0
-401917379,2026-12-03,Cal Poly Mustangs,Cal State Northridge Matadors,13,2463,Home,Final,92.0,96.0
-401917376,2026-12-03,UC Riverside Highlanders,UC Irvine Anteaters,27,300,Home,Final,78.0,87.0
-401917375,2026-12-03,Utah Valley Wolverines,Long Beach State Beach,3084,299,Home,Final,68.0,80.0
-401917374,2026-12-03,Sacramento State Hornets,Cal State Fullerton Titans,16,2239,Home,Final,84.0,94.0
-401913416,2026-12-03,Eastern Washington Eagles,Portland State Vikings,331,2502,Home,Final,71.0,86.0
-401917377,2026-12-03,California Baptist Lancers,UC San Diego Tritons,2856,28,Home,Final,83.0,77.0
+401906776,2026-12-06,Vermont Catamounts,Florida Gators,261,57,Home,Final,47.0,87.0
+401909791,2026-12-06,Kansas Jayhawks,Missouri Tigers,2305,142,Neutral,Final,97.0,64.0
+401906855,2026-12-06,NC State Wolfpack,Tennessee Volunteers,152,2633,Neutral,Final,79.0,78.0
+401918059,2026-12-06,Vanderbilt Commodores,California Golden Bears,238,25,Home,Final,87.0,70.0
+401921881,2026-12-06,Maryland Terrapins,Ohio State Buckeyes,120,194,Home,Final,66.0,65.0
+401921822,2026-12-06,UT Martin Skyhawks,South Carolina Gamecocks,2630,2579,Home,Final,57.0,64.0
+401924766,2026-12-06,Fairfield Stags,Merrimack Warriors,2217,2771,Home,Final,60.0,67.0
+401923396,2026-12-06,Southern Indiana Screaming Eagles,Indiana State Sycamores,88,282,Home,Final,65.0,64.0
+401921194,2026-12-06,Marist Red Foxes,Iona Gaels,2368,314,Home,Final,55.0,57.0
+401920749,2026-12-06,Princeton Tigers,Northeastern Huskies,163,111,Home,Final,72.0,77.0
+401920282,2026-12-06,Mount St. Mary's Mountaineers,Canisius Golden Griffins,116,2099,Home,Final,68.0,65.0
+401918078,2026-12-06,Le Moyne Dolphins,Clemson Tigers,2330,228,Home,Final,40.0,64.0
+401912217,2026-12-06,American University Eagles,UCF Knights,44,2116,Home,Final,58.0,86.0
+401909732,2026-12-06,Wake Forest Demon Deacons,Massachusetts Minutemen,154,113,Neutral,Final,88.0,59.0
+401925823,2026-12-06,North Alabama Lions,Charlotte 49ers,2453,2429,Home,Final,78.0,89.0
+401925776,2026-12-06,Davidson Wildcats,Charleston Cougars,2166,232,Home,Final,98.0,79.0
+401924878,2026-12-06,Sacred Heart Pioneers,Saint Peter's Peacocks,2529,2612,Home,Final,64.0,79.0
+401924860,2026-12-06,Siena Saints,Quinnipiac Bobcats,2561,2514,Home,Final,99.0,78.0
+401924846,2026-12-06,Rider Broncs,Niagara Purple Eagles,2520,315,Home,Final,75.0,80.0
+401922294,2026-12-06,Alice Lloyd Eagles,UNC Asheville Bulldogs,484,2427,Home,Final,59.0,109.0
+401921144,2026-12-06,North Carolina Wesleyan Battling Bishops,Elon Phoenix,286,2210,Home,Final,68.0,102.0
+401920417,2026-12-06,William Peace Pacers,High Point Panthers,108807,2272,Home,Final,61.0,127.0
+401920240,2026-12-06,Maine Maritime Mariners,Dartmouth Big Green,274,159,Home,Final,61.0,98.0
+401919009,2026-12-06,Louisiana Ragin' Cajuns,Tulane Green Wave,309,2655,Home,Final,78.0,73.0
+401911340,2026-12-06,Navy Midshipmen,Air Force Falcons,2426,2005,Home,Final,74.0,88.0
+401911257,2026-12-06,Southeast Missouri State Redhawks,Saint Louis Billikens,2546,139,Home,Final,73.0,98.0
+401929382,2026-12-06,Little Rock Trojans,Arkansas State Red Wolves,2031,2032,Home,Final,77.0,88.0
+401928860,2026-12-06,Calumet St. Joseph Crimson Wave,UIC Flames,502,82,Home,Final,47.0,131.0
+401902284,2026-12-06,Butler Bulldogs,North Carolina Tar Heels,2086,153,Home,Final,80.0,84.0
+401911315,2026-12-06,Brown Bears,Central Connecticut Blue Devils,225,2115,Neutral,Final,65.0,76.0
+401929364,2026-12-06,North Dakota State Bison,Washington State Cougars,2449,265,Home,Final,95.0,86.0
+401926785,2026-12-06,Louisiana Tech Bulldogs,Jacksonville State Gamecocks,2348,55,Home,Final,74.0,55.0
+401925833,2026-12-06,Mississippi Valley State Delta Devils,North Texas Mean Green,2400,249,Home,Final,60.0,67.0
+401922050,2026-12-06,Longwood Lancers,James Madison Dukes,2344,256,Home,Final,81.0,79.0
+401920812,2026-12-06,Arkansas-Pine Bluff Golden Lions,Texas A&M Aggies,2029,245,Home,Final,42.0,120.0
+401920800,2026-12-06,Eastern Kentucky Colonels,Auburn Tigers,2198,2,Home,Final,60.0,95.0
+401920311,2026-12-06,Murray State Racers,Georgia Tech Yellow Jackets,93,59,Neutral,Final,88.0,77.0
+401917561,2026-12-06,Pacific Tigers,Stanford Cardinal,279,24,Home,Final,49.0,62.0
+401929037,2026-12-06,Medgar Evers Cougars,New Haven Chargers,2380,2441,Home,Final,45.0,88.0
+401917907,2026-12-06,Life University Running Eagles,West Georgia Wolves,124721,2698,Home,Final,56.0,92.0
+401925868,2026-12-06,Tulsa Golden Hurricane,Missouri State Bears,202,2623,Home,Final,75.0,50.0
 401921882,2026-12-07,Indiana Hoosiers,Iowa Hawkeyes,84,2294,Home,Final,91.0,71.0
 401918458,2026-12-07,William & Mary Tribe,Ole Miss Rebels,2729,145,Home,Final,72.0,93.0
 401926209,2026-12-07,Southern Virginia Knights,Western Carolina Catamounts,2896,2717,Home,Final,45.0,87.0
@@ -653,3 +302,303 @@ Game ID,Date,Away,Home,Away ID,Home ID,Venue,Status,Away score,Home score
 401917562,2026-12-07,Florida Gulf Coast Eagles,Loyola Marymount Lions,526,2351,Home,Final,69.0,73.0
 401925882,2026-12-07,West Coast Baptist Eagles,Montana State Bobcats,110418,147,Home,Final,49.0,121.0
 401906810,2026-12-07,Alabama State Hornets,Oklahoma Sooners,2011,201,Home,Final,45.0,86.0
+401906764,2026-12-08,Alabama Crimson Tide,Houston Cougars,333,248,Neutral,Final,78.0,84.0
+401921883,2026-12-08,Illinois Fighting Illini,Minnesota Golden Gophers,356,135,Home,Final,91.0,77.0
+401906871,2026-12-08,Jackson State Tigers,Texas Longhorns,2296,251,Home,Final,41.0,83.0
+401906786,2026-12-08,Georgia Bulldogs,Duke Blue Devils,61,150,Neutral,Final,63.0,74.0
+401920684,2026-12-08,Wagner Seahawks,St. John's Red Storm,2681,2599,Home,Final,55.0,85.0
+401921135,2026-12-08,Omaha Mavericks,Texas Tech Red Raiders,2437,2641,Home,Final,38.0,79.0
+401920431,2026-12-08,Bethune-Cookman Wildcats,Virginia Cavaliers,2065,258,Home,Final,42.0,70.0
+401920688,2026-12-08,Mississippi Valley State Delta Devils,UConn Huskies,2400,41,Home,Final,50.0,86.0
+401917563,2026-12-08,USC Trojans,San Diego Toreros,30,301,Home,Final,66.0,59.0
+401921884,2026-12-08,Nebraska Cornhuskers,Penn State Nittany Lions,158,213,Home,Final,98.0,69.0
+401921090,2026-12-08,Bucknell Bison,UMBC Retrievers,2083,2378,Home,Final,51.0,49.0
+401926836,2026-12-08,SUNY Canton Roos,Stony Brook Seawolves,111947,2619,Home,Final,45.0,95.0
+401925713,2026-12-08,Bob Jones Bruins,Winthrop Eagles,3243,2737,Home,Final,66.0,118.0
+401921012,2026-12-08,Denver Pioneers,Kansas City Roos,2172,140,Home,Final,77.0,74.0
+401929050,2026-12-08,St. Ambrose Fighting Bees,Western Illinois Leathernecks,2591,2710,Home,Final,61.0,96.0
+401929042,2026-12-08,Mission Patriots,Lindenwood Lions,405,2815,Home,Final,60.0,109.0
+401928813,2026-12-08,Defiance Yellow Jackets,Northern Kentucky Norse,190,94,Home,Final,54.0,97.0
+401927371,2026-12-08,Evansville Purple Aces,Ball State Cardinals,339,2050,Home,Final,76.0,67.0
+401926108,2026-12-08,Presbyterian Blue Hose,East Tennessee State Buccaneers,2506,2193,Home,Final,82.0,88.0
+401925815,2026-12-08,La Salle Explorers,Monmouth Hawks,2325,2405,Home,Final,73.0,68.0
+401924739,2026-12-08,Bryant & Stratton-Albany Bobcats,Princeton Tigers,131603,163,Home,Final,66.0,103.0
+401924707,2026-12-08,Hofstra Pride,Columbia Lions,2275,171,Home,Final,69.0,59.0
+401923318,2026-12-08,UAlbany Great Danes,Cornell Big Red,399,172,Home,Final,70.0,89.0
+401921289,2026-12-08,Johnson & Wales Griffins,Holy Cross Crusaders,353,107,Home,Final,67.0,89.0
+401921269,2026-12-08,Loyola Maryland Greyhounds,Manhattan Jaspers,2352,2363,Home,Final,63.0,74.0
+401920980,2026-12-08,Point Skyhawks,Chattanooga Mocs,2932,236,Home,Final,53.0,108.0
+401920198,2026-12-08,Boston University Terriers,Saint Joseph's Hawks,104,2603,Home,Final,63.0,74.0
+401920079,2026-12-08,Morgan State Bears,George Mason Patriots,2415,2244,Home,Final,64.0,93.0
+401919812,2026-12-08,Long Island University Sharks,Notre Dame Fighting Irish,112358,87,Home,Final,46.0,80.0
+401919024,2026-12-08,Belmont Bruins,UAB Blazers,2057,5,Home,Final,68.0,62.0
+401909733,2026-12-08,Hampton Pirates,Wake Forest Demon Deacons,2261,154,Home,Final,64.0,106.0
+401909721,2026-12-08,Colgate Raiders,Syracuse Orange,2142,183,Home,Final,57.0,81.0
+401909539,2026-12-08,Fairfield Stags,Providence Friars,2217,2507,Home,Final,56.0,93.0
+401921806,2026-12-08,Bryant Bulldogs,Kentucky Wildcats,2803,96,Home,Final,42.0,75.0
+401911283,2026-12-08,Binghamton Bearcats,Delaware State Hornets,2066,2169,Home,Final,57.0,74.0
+401929369,2026-12-08,UNT Dallas Trailblazers,Tarleton State Texans,126794,2627,Home,Final,64.0,81.0
+401929000,2026-12-08,Saint Xavier Cougars,Valparaiso Beacons,2615,2674,Home,Final,53.0,96.0
+401927359,2026-12-08,Green Bay Phoenix,Bradley Braves,2739,71,Home,Final,70.0,60.0
+401926870,2026-12-08,Milwaukee Panthers,South Dakota State Jackrabbits,270,2571,Home,Final,76.0,84.0
+401925110,2026-12-08,UT Rio Grande Valley Vaqueros,Texas State Bobcats,292,326,Home,Final,51.0,57.0
+401919052,2026-12-08,Alabama State Hornets,TCU Horned Frogs,2011,2628,Home,Final,51.0,88.0
+401918974,2026-12-08,UTSA Roadrunners,SMU Mustangs,2636,2567,Home,Final,46.0,103.0
+401928815,2026-12-08,Oakland Golden Grizzlies,Arkansas Razorbacks,2473,8,Home,Final,64.0,91.0
+401922265,2026-12-08,North Dakota State Bison,Idaho Vandals,2449,70,Home,Final,68.0,93.0
+401922234,2026-12-08,Queens University Royals,Colorado State Rams,2511,36,Home,Final,85.0,88.0
+401922034,2026-12-08,South Dakota Coyotes,Montana Grizzlies,233,149,Home,Final,65.0,58.0
+401921885,2026-12-08,Purdue Boilermakers,Wisconsin Badgers,2509,275,Home,Final,65.0,62.0
+401920723,2026-12-08,Northwest University Eagles,Eastern Washington Eagles,2465,331,Home,Final,84.0,111.0
+401911351,2026-12-08,Northwestern State Demons,Grand Canyon Lopes,2466,2253,Home,Final,54.0,70.0
+401909802,2026-12-08,IU Indianapolis Jaguars,Kansas State Wildcats,85,2306,Home,Final,66.0,81.0
+401909509,2026-12-08,Maine Black Bears,DePaul Blue Demons,311,305,Home,Final,52.0,74.0
+401929457,2026-12-08,Grace (CA) Talons,San Francisco Dons,134743,2539,Home,Final,50.0,111.0
+401925924,2026-12-08,Southern Utah Thunderbirds,Washington Huskies,253,264,Home,Final,63.0,87.0
+401925918,2026-12-08,Evergreen State Geoducks,Portland State Vikings,2866,2502,Home,Final,48.0,102.0
+401921736,2026-12-08,Mercer Bears,Arizona State Sun Devils,2382,9,Home,Final,63.0,88.0
+401911475,2026-12-08,Long Beach State Beach,San José State Spartans,299,23,Home,Final,71.0,80.0
+401917565,2026-12-10,Lamar Cardinals,Portland Pilots,2320,2501,Home,Final,79.0,88.0
+401926205,2026-12-10,Bluefield Ramblin' Rams,VMI Keydets,495,2678,Home,Final,46.0,89.0
+401924269,2026-12-10,Long Beach State Beach,Illinois State Redbirds,299,2287,Home,Final,54.0,78.0
+401921110,2026-12-10,Spalding Pelicans,Bellarmine Knights,2589,91,Home,Final,44.0,80.0
+401920926,2026-12-10,Mount St. Mary's Mountaineers,Coppin State Eagles,116,2154,Home,Final,60.0,63.0
+401920697,2026-12-10,Vermont Catamounts,Merrimack Warriors,261,2771,Home,Final,84.0,74.0
+401920385,2026-12-10,Maryland Eastern Shore Hawks,Virginia Tech Hokies,2379,259,Home,Final,51.0,83.0
+401918459,2026-12-10,William & Mary Tribe,Delaware Blue Hens,2729,48,Home,Final,69.0,84.0
+401911206,2026-12-10,Bryant Bulldogs,Fordham Rams,2803,2230,Home,Final,60.0,77.0
+401909778,2026-12-10,Iowa State Cyclones,Iowa Hawkeyes,66,2294,Home,Final,73.0,61.0
+401925034,2026-12-10,Southern Miss Golden Eagles,McNeese Cowboys,2572,2377,Home,Final,68.0,83.0
+401927868,2026-12-10,Nelson American Indian Warriors,Northern Arizona Lumberjacks,131646,2464,Home,Final,68.0,82.0
+401927394,2026-12-10,Loyola Chicago Ramblers,Howard Bison,2350,47,Home,Final,71.0,61.0
+401921100,2026-12-10,Nicholls Colonels,Rice Owls,2447,242,Home,Final,59.0,88.0
+401920852,2026-12-10,UNC Asheville Bulldogs,St. Thomas Tommies,2427,2900,Home,Final,75.0,82.0
+401911341,2026-12-10,Air Force Falcons,Austin Peay Governors,2005,2046,Home,Final,68.0,76.0
+401925944,2026-12-10,Justice Lions,Utah Tech Trailblazers,130183,3101,Home,Final,79.0,110.0
+401920161,2026-12-10,Cal State Fullerton Titans,Idaho State Bengals,2239,304,Home,Final,81.0,51.0
+401918060,2026-12-10,SE Louisiana Lions,California Golden Bears,2545,25,Home,Final,62.0,77.0
+401921886,2026-12-09,Michigan State Spartans,Maryland Terrapins,127,120,Home,Final,76.0,66.0
+401921743,2026-12-09,Utah State Aggies,BYU Cougars,328,252,Home,Final,95.0,82.0
+401909712,2026-12-09,West Virginia Mountaineers,Pittsburgh Panthers,277,221,Neutral,Final,93.0,59.0
+401923326,2026-12-09,UMass Lowell River Hawks,Sacred Heart Pioneers,2349,2529,Home,Final,63.0,62.0
+401925951,2026-12-09,Washington State Cougars,Weber State Wildcats,265,2692,Home,Final,75.0,76.0
+401926230,2026-12-09,Sam Houston Bearkats,Denver Pioneers,2534,2172,Neutral,Final,77.0,64.0
+401919010,2026-12-09,Dillard Blue Devils,Tulane Green Wave,2176,2655,Home,Final,46.0,78.0
+401921034,2026-12-09,Georgia Southern Eagles,Wofford Terriers,290,2747,Home,Final,76.0,71.0
+401911316,2026-12-09,Wheaton (MA) WHEATON (MA),Brown Bears,111242,225,Home,Final,59.0,91.0
+401925859,2026-12-09,Cheyney (PA) Wolves,Temple Owls,2129,218,Home,Final,54.0,142.0
+401921887,2026-12-09,Michigan Wolverines,Rutgers Scarlet Knights,130,164,Home,Final,73.0,83.0
+401921013,2026-12-09,Eastern Illinois Panthers,Kansas City Roos,2197,140,Home,Final,69.0,82.0
+401909519,2026-12-09,Rider Broncs,Georgetown Hoyas,2520,46,Home,Final,87.0,119.0
+401937694,2026-12-09,Bryant & Stratton-Syracuse Bobcats,Cornell Big Red,131614,172,Home,Final,82.0,99.0
+401931656,2026-12-09,Voorhees Tigers,Charleston Cougars,2679,232,Home,Final,65.0,126.0
+401928832,2026-12-09,Cornerstone CORNERSTNE,Wright State Raiders,508,2750,Home,Final,53.0,121.0
+401926790,2026-12-09,Kennesaw State Owls,Georgia State Panthers,338,2247,Home,Final,75.0,73.0
+401926148,2026-12-09,North Dakota Fighting Hawks,SIU Edwardsville Cougars,155,2565,Home,Final,62.0,72.0
+401925900,2026-12-09,Apprentice School Builders,Norfolk State Spartans,3111,2450,Home,Final,47.0,92.0
+401924746,2026-12-09,Rhode Island College Anchormen,Yale Bulldogs,226,43,Home,Final,47.0,98.0
+401923265,2026-12-09,Barry Buccaneers,Florida Atlantic Owls,2053,2226,Home,Final,61.0,88.0
+401921161,2026-12-09,James Madison Dukes,North Carolina A&T Aggies,256,2448,Home,Final,78.0,65.0
+401920872,2026-12-09,NJIT Highlanders,New Haven Chargers,2885,2441,Home,Final,63.0,60.0
+401920312,2026-12-09,The Citadel Bulldogs,Georgia Tech Yellow Jackets,2643,59,Home,Final,62.0,71.0
+401918998,2026-12-09,Jacksonville Dolphins,South Florida Bulls,294,58,Home,Final,82.0,85.0
+401918982,2026-12-09,Coastal Carolina Chanticleers,East Carolina Pirates,324,151,Home,Final,59.0,53.0
+401911266,2026-12-09,St. Bonaventure Bonnies,Siena Saints,179,2561,Home,Final,90.0,92.0
+401911214,2026-12-09,American University Eagles,George Washington Revolutionaries,44,45,Home,Final,67.0,88.0
+401911047,2026-12-09,Kent State Golden Flashes,Central Michigan Chippewas,2309,2117,Home,Final,86.0,71.0
+401911045,2026-12-09,Eastern Michigan Eagles,Toledo Rockets,2199,2649,Home,Final,67.0,80.0
+401911044,2026-12-09,Western Michigan Broncos,Massachusetts Minutemen,2711,113,Home,Final,74.0,77.0
+401909548,2026-12-09,Purdue Fort Wayne Mastodons,Xavier Musketeers,2870,2752,Home,Final,55.0,95.0
+401928470,2026-12-09,Arkansas Baptist Buffaloes,Louisiana Tech Bulldogs,2027,2348,Home,Final,63.0,81.0
+401926736,2026-12-09,UT Martin Skyhawks,North Alabama Lions,2630,2453,Home,Final,83.0,67.0
+401925090,2026-12-09,UT Arlington Mavericks,Stephen F. Austin Lumberjacks,250,2617,Home,Final,79.0,90.0
+401920745,2026-12-09,Campbell Fighting Camels,Davidson Wildcats,2097,2166,Home,Final,70.0,80.0
+401909530,2026-12-09,New Hampshire Wildcats,Marquette Golden Eagles,160,269,Home,Final,45.0,96.0
+401932955,2026-12-09,Jarvis Christian Bulldogs,Grambling Tigers,2299,2755,Home,Final,51.0,78.0
+401927384,2026-12-09,Arkansas-Pine Bluff Golden Lions,Murray State Racers,2029,93,Home,Final,67.0,103.0
+401920956,2026-12-09,Southeast Missouri State Redhawks,Southern Illinois Salukis,2546,79,Home,Final,55.0,77.0
+401920767,2026-12-09,Oakwood Ambassadors,Tennessee State Tigers,3083,2634,Home,Final,60.0,114.0
+401917971,2026-12-09,Hardin Simmons Cowboys,Abilene Christian Wildcats,2810,2000,Home,Final,61.0,85.0
+401909755,2026-12-09,Queens University Royals,Baylor Bears,2511,239,Home,Final,60.0,85.0
+401921688,2026-12-09,Robert Morris Colonials,Duquesne Dukes,2523,2184,Neutral,Final,43.0,66.0
+401937682,2026-12-09,Western Oregon Wolves,Oregon Ducks,2848,2483,Home,Final,59.0,92.0
+401929188,2026-12-09,Incarnate Word Cardinals,Gonzaga Bulldogs,2916,2250,Home,Final,55.0,88.0
+401920346,2026-12-09,California Baptist Lancers,Utah Utes,2856,254,Home,Final,80.0,77.0
+401920300,2026-12-09,Cal State Northridge Matadors,Fresno State Bulldogs,2463,278,Home,Final,75.0,89.0
+401909558,2026-12-09,Northeastern Huskies,Boston College Eagles,111,103,Home,Final,58.0,80.0
+401926120,2026-12-09,Prairie View A&M Panthers,Pepperdine Waves,2504,2492,Home,Final,68.0,75.0
+401920351,2026-12-09,Bethesda Flames,Sacramento State Hornets,3246,16,Home,Final,55.0,116.0
+401917564,2026-12-09,New Mexico State Aggies,Saint Mary's Gaels,166,2608,Home,Final,73.0,77.0
+401911461,2026-12-09,Loyola Marymount Lions,Nevada Wolf Pack,2351,2440,Home,Final,68.0,78.0
+401929006,2026-12-09,Hawaiʻi Hilo Vulcans,Hawai'i Rainbow Warriors,2267,62,Home,Final,70.0,92.0
+401921705,2026-12-13,LSU Tigers,Houston Cougars,99,248,Neutral,Final,76.0,63.0
+401921136,2026-12-13,USC Trojans,Texas Tech Red Raiders,30,2641,Neutral,Final,69.0,63.0
+401920432,2026-12-13,Western Carolina Catamounts,Virginia Cavaliers,2717,258,Home,Final,54.0,92.0
+401921890,2026-12-13,UCLA Bruins,Washington Huskies,26,264,Home,Final,91.0,78.0
+401922214,2026-12-13,Alcorn State Braves,Florida Gulf Coast Eagles,2016,526,Home,Final,76.0,87.0
+401921246,2026-12-13,Navy Midshipmen,West Florida Argonauts,2426,2697,Home,Final,76.0,73.0
+401920386,2026-12-13,Radford Highlanders,Virginia Tech Hokies,2515,259,Home,Final,48.0,86.0
+401918983,2026-12-13,East Carolina Pirates,App State Mountaineers,151,2026,Home,Final,62.0,89.0
+401928837,2026-12-13,Frostburg State Bobcats,Akron Zips,341,2006,Home,Final,54.0,124.0
+401926832,2026-12-13,Monmouth Hawks,Robert Morris Colonials,2405,2523,Home,Final,57.0,76.0
+401924847,2026-12-13,Mansfield Mountaineers,Niagara Purple Eagles,2365,315,Home,Final,70.0,96.0
+401921171,2026-12-13,Penn State Altoona Nittany Lions,Cleveland State Vikings,478,325,Home,Final,56.0,89.0
+401912218,2026-12-13,American University Eagles,Maryland Eastern Shore Hawks,44,2379,Home,Final,75.0,42.0
+401906787,2026-12-13,Alabama A&M Bulldogs,Georgia Bulldogs,2010,61,Home,Final,56.0,92.0
+401929448,2026-12-13,Carolina University Bruins,Coastal Carolina Chanticleers,108942,324,Home,Final,49.0,91.0
+401925824,2026-12-13,Johnson C. Smith Golden Bulls,Charlotte 49ers,2304,2429,Home,Final,51.0,102.0
+401925053,2026-12-13,LSU New Orleans Privateers,Grambling Tigers,2443,2755,Home,Final,80.0,81.0
+401921769,2026-12-13,Coppin State Eagles,West Virginia Mountaineers,2154,277,Home,Final,47.0,89.0
+401917972,2026-12-13,Abilene Christian Wildcats,Utah Utes,2000,254,Home,Final,96.0,100.0
+401928846,2026-12-13,Kent State Tuscarawas Golden Eagles,Ohio Bobcats,134939,195,Home,Final,51.0,113.0
+401928805,2026-12-13,Cleary University Cougars,Detroit Mercy Titans,128438,2174,Home,Final,66.0,90.0
+401926149,2026-12-13,Missouri Baptist Spartans,SIU Edwardsville Cougars,2880,2565,Home,Final,38.0,109.0
+401920873,2026-12-13,Drexel Dragons,NJIT Highlanders,2182,2885,Home,Final,62.0,50.0
+401920801,2026-12-13,Alabama State Hornets,Auburn Tigers,2011,2,Home,Final,44.0,88.0
+401920712,2026-12-13,Lipscomb Bisons,Eastern Kentucky Colonels,288,2198,Home,Final,103.0,105.0
+401920698,2026-12-13,Northeastern Huskies,Vermont Catamounts,111,261,Home,Final,76.0,69.0
+401917572,2026-12-13,Eastern Washington Eagles,Portland Pilots,331,2501,Home,Final,89.0,72.0
+401921421,2026-12-13,Texas State Bobcats,North Texas Mean Green,326,249,Neutral,Final,83.0,73.0
+401929360,2026-12-13,UT Arlington Mavericks,Arkansas Razorbacks,250,8,Home,Final,71.0,101.0
+401927376,2026-12-13,North Dakota State Bison,Illinois State Redbirds,2449,2287,Home,Final,73.0,94.0
+401921270,2026-12-13,Central Connecticut Blue Devils,Loyola Maryland Greyhounds,2115,2352,Home,Final,53.0,69.0
+401920352,2026-12-13,Pepperdine Waves,Sacramento State Hornets,2492,16,Home,Final,76.0,63.0
+401919789,2026-12-13,Le Moyne Dolphins,Fairfield Stags,2330,2217,Home,Final,63.0,75.0
+401920729,2026-12-13,Western Illinois Leathernecks,Iowa Hawkeyes,2710,2294,Home,Final,49.0,76.0
+401909779,2026-12-13,North Carolina Central Eagles,Iowa State Cyclones,2428,66,Home,Final,42.0,93.0
+401917571,2026-12-13,McNeese Cowboys,Loyola Marymount Lions,2377,2351,Neutral,Final,75.0,56.0
+401921888,2026-12-12,Penn State Nittany Lions,Illinois Fighting Illini,213,356,Home,Final,63.0,115.0
+401906872,2026-12-12,Miami Hurricanes,Texas Longhorns,2390,251,Neutral,Final,80.0,85.0
+401924813,2026-12-12,Merrimack Warriors,Michigan State Spartans,2771,127,Home,Final,55.0,83.0
+401909792,2026-12-12,Kansas Jayhawks,UConn Huskies,2305,41,Home,Final,77.0,84.0
+401906765,2026-12-12,St. John's Red Storm,Alabama Crimson Tide,2599,333,Neutral,Final,83.0,90.0
+401920313,2026-12-12,Georgia Tech Yellow Jackets,Florida Gators,59,57,Neutral,Final,77.0,92.0
+401917908,2026-12-12,West Georgia Wolves,Vanderbilt Commodores,2698,238,Home,Final,59.0,109.0
+401909746,2026-12-12,Tennessee Tech Golden Eagles,Arizona Wildcats,2635,12,Home,Final,101.0,132.0
+401916293,2026-12-12,UCF Knights,Indiana Hoosiers,2116,84,Home,Final,80.0,82.0
+401918952,2026-12-12,Louisville Cardinals,Kentucky Wildcats,97,96,Home,Final,66.0,68.0
+401920162,2026-12-12,Cal State Fullerton Titans,BYU Cougars,2239,252,Home,Final,57.0,98.0
+401917986,2026-12-12,UL Monroe Warhawks,Ole Miss Rebels,2433,145,Neutral,Final,58.0,85.0
+401921690,2026-12-12,Missouri Tigers,Nebraska Cornhuskers,142,158,Neutral,Final,75.0,83.0
+401925714,2026-12-12,Winthrop Eagles,Utah State Aggies,2737,328,Home,Final,72.0,127.0
+401920897,2026-12-12,Wisconsin Badgers,Villanova Wildcats,275,222,Neutral,Final,52.0,60.0
+401909559,2026-12-12,George Washington Revolutionaries,Boston College Eagles,45,103,Home,Final,77.0,74.0
+401909520,2026-12-12,North Carolina Tar Heels,Georgetown Hoyas,153,46,Home,Final,79.0,71.0
+401920080,2026-12-12,Old Dominion Monarchs,George Mason Patriots,295,2244,Home,Final,70.0,79.0
+401928627,2026-12-12,Missouri State Bears,Tarleton State Texans,2623,2627,Home,Final,58.0,66.0
+401926213,2026-12-12,Virginia Lynchburg Dragons,Wofford Terriers,3229,2747,Home,Final,41.0,128.0
+401923309,2026-12-12,Boston University Terriers,Maine Black Bears,104,311,Home,Final,75.0,49.0
+401921091,2026-12-12,UMBC Retrievers,Wagner Seahawks,2378,2681,Home,Final,51.0,62.0
+401920241,2026-12-12,Dartmouth Big Green,New Hampshire Wildcats,159,160,Home,Final,87.0,75.0
+401919813,2026-12-12,Princeton Tigers,Long Island University Sharks,163,112358,Home,Final,83.0,84.0
+401911398,2026-12-12,Campbell Fighting Camels,Gardner-Webb Runnin' Bulldogs,2097,2241,Home,Final,75.0,71.0
+401911052,2026-12-12,Miami (OH) RedHawks,High Point Panthers,193,2272,Neutral,Final,69.0,92.0
+401916309,2026-12-12,Minnesota Golden Gophers,SMU Mustangs,135,2567,Neutral,Final,84.0,85.0
+401925860,2026-12-12,St. Bonaventure Bonnies,Temple Owls,179,218,Neutral,Final,68.0,72.0
+401925816,2026-12-12,La Salle Explorers,Stony Brook Seawolves,2325,2619,Home,Final,51.0,77.0
+401924861,2026-12-12,Hofstra Pride,Quinnipiac Bobcats,2275,2514,Home,Final,63.0,66.0
+401924781,2026-12-12,City College NY Beavers,Manhattan Jaspers,170,2363,Home,Final,68.0,102.0
+401922227,2026-12-12,North Florida Ospreys,South Dakota Coyotes,2454,233,Home,Final,89.0,82.0
+401922051,2026-12-12,Longwood Lancers,Delaware State Hornets,2344,2169,Home,Final,80.0,91.0
+401920918,2026-12-12,Northern Illinois Huskies,Lindenwood Lions,2459,2815,Home,Final,61.0,67.0
+401920465,2026-12-12,Butler Bulldogs,Providence Friars,2086,2507,Home,Final,67.0,97.0
+401919853,2026-12-12,Stonehill Skyhawks,UMass Lowell River Hawks,284,2349,Home,Final,72.0,66.0
+401919011,2026-12-12,Rhode Island Rams,Tulane Green Wave,227,2655,Home,Final,65.0,79.0
+401911050,2026-12-12,Toledo Rockets,Western Michigan Broncos,2649,2711,Home,Final,66.0,75.0
+401911049,2026-12-12,Central Michigan Chippewas,Eastern Michigan Eagles,2117,2199,Home,Final,44.0,67.0
+401911048,2026-12-12,Purdue Fort Wayne Mastodons,Buffalo Bulls,2870,2084,Home,Final,45.0,73.0
+401925101,2026-12-12,Texas A&M-Corpus Christi Islanders,Boise State Broncos,357,68,Home,Final,62.0,94.0
+401920205,2026-12-12,VCU Rams,Florida Atlantic Owls,2670,2226,Neutral,Final,82.0,71.0
+401916321,2026-12-12,Ohio State Buckeyes,Notre Dame Fighting Irish,194,87,Home,Final,85.0,88.0
+401906811,2026-12-12,Oklahoma State Cowboys,Oklahoma Sooners,197,201,Neutral,Final,75.0,79.0
+401929401,2026-12-12,Louisiana Ragin' Cajuns,Oral Roberts Golden Eagles,309,198,Home,Final,67.0,68.0
+401926871,2026-12-12,UIC Flames,Milwaukee Panthers,82,270,Home,Final,74.0,68.0
+401926071,2026-12-12,Arkansas-Pine Bluff Golden Lions,Eastern Illinois Panthers,2029,2197,Home,Final,47.0,68.0
+401925869,2026-12-12,Florida A&M Rattlers,Tulsa Golden Hurricane,50,202,Home,Final,64.0,85.0
+401920882,2026-12-12,Baptist (Fl) Eagles,Jacksonville Dolphins,132013,294,Home,Final,43.0,104.0
+401920853,2026-12-12,Arkansas State Red Wolves,St. Thomas Tommies,2032,2900,Home,Final,84.0,96.0
+401919740,2026-12-12,Chicago State Cougars,Valparaiso Beacons,2130,2674,Home,Final,57.0,87.0
+401918061,2026-12-12,UC Riverside Highlanders,California Golden Bears,27,25,Home,Final,72.0,90.0
+401909701,2026-12-12,Florida State Seminoles,Texas A&M Aggies,52,245,Neutral,Final,90.0,95.0
+401929415,2026-12-12,Texas Southern Tigers,Georgia State Panthers,2640,2247,Home,Final,80.0,85.0
+401924915,2026-12-12,Washington State Cougars,UNLV Rebels,265,2439,Neutral,Final,72.0,66.0
+401926074,2026-12-12,Indiana State Sycamores,Oregon Ducks,282,2483,Home,Final,65.0,79.0
+401925901,2026-12-12,Norfolk State Spartans,Hampton Pirates,2450,2261,Home,Final,73.0,86.0
+401925091,2026-12-12,Stephen F. Austin Lumberjacks,Louisiana Tech Bulldogs,2617,2348,Home,Final,61.0,64.0
+401922287,2026-12-12,South Carolina Upstate Spartans,Davidson Wildcats,2908,2166,Home,Final,62.0,69.0
+401921162,2026-12-12,North Carolina A&T Aggies,Furman Paladins,2448,231,Home,Final,76.0,91.0
+401920757,2026-12-12,Youngstown State Penguins,South Carolina Gamecocks,2754,2579,Home,Final,67.0,76.0
+401929437,2026-12-12,Mississippi U for Women Owls,Troy Trojans,126826,2653,Home,Final,74.0,84.0
+401921889,2026-12-12,Northwestern Wildcats,Michigan Wolverines,77,130,Home,Final,74.0,90.0
+401921068,2026-12-12,San Francisco Dons,Fresno State Bulldogs,2539,278,Home,Final,64.0,52.0
+401921014,2026-12-12,Kansas City Roos,Southeast Missouri State Redhawks,140,2546,Home,Final,66.0,67.0
+401920891,2026-12-12,Seton Hall Pirates,Rutgers Scarlet Knights,2550,164,Home,Final,67.0,64.0
+401918079,2026-12-12,Clemson Tigers,TCU Horned Frogs,228,2628,Home,Final,53.0,69.0
+401926109,2026-12-12,East Tennessee State Buccaneers,Jacksonville State Gamecocks,2193,55,Home,Final,72.0,75.0
+401925919,2026-12-12,George Fox Bruins,Portland State Vikings,415,2502,Home,Final,53.0,104.0
+401921035,2026-12-12,UNC Wilmington Seahawks,Georgia Southern Eagles,350,290,Home,Final,78.0,68.0
+401917569,2026-12-12,Utah Valley Wolverines,Pacific Tigers,3084,279,Home,Final,57.0,77.0
+401909722,2026-12-12,Mercyhurst Lakers,Syracuse Orange,2385,183,Home,Final,51.0,91.0
+401922266,2026-12-12,Idaho Vandals,South Dakota State Jackrabbits,70,2571,Home,Final,87.0,94.0
+401920126,2026-12-12,Montana Grizzlies,Cal Poly Mustangs,149,13,Home,Final,61.0,60.0
+401922025,2026-12-12,Justice Lions,Idaho State Bengals,130183,304,Home,Final,81.0,97.0
+401911245,2026-12-12,Elon Phoenix,Richmond Spiders,2210,257,Home,Final,68.0,87.0
+401909549,2026-12-12,Florida International Panthers,Xavier Musketeers,2229,2752,Home,Final,73.0,92.0
+401917568,2026-12-12,Saint Mary's Gaels,New Mexico Lobos,2608,167,Home,Final,91.0,92.0
+401909510,2026-12-12,DePaul Blue Demons,Saint Louis Billikens,305,139,Home,Final,84.0,86.0
+401906797,2026-12-12,Mississippi State Bulldogs,Marquette Golden Eagles,344,269,Home,Final,59.0,73.0
+401926118,2026-12-12,Samford Bulldogs,Presbyterian Blue Hose,2535,2506,Home,Final,57.0,73.0
+401924798,2026-12-12,SUNY Oneonta Red Dragons,Marist Red Foxes,355,2368,Home,Final,49.0,77.0
+401923319,2026-12-12,Siena Saints,UAlbany Great Danes,2561,399,Home,Final,104.0,72.0
+401920862,2026-12-12,Kentucky Christian Knights,Marshall Thundering Herd,3077,276,Home,Final,70.0,115.0
+401920778,2026-12-12,Colgate Raiders,Iona Gaels,2142,314,Home,Final,48.0,69.0
+401919025,2026-12-12,UAB Blazers,Western Kentucky Hilltoppers,5,98,Home,Final,68.0,89.0
+401911191,2026-12-12,South Florida Bulls,Dayton Flyers,58,2168,Home,Final,81.0,77.0
+401911051,2026-12-12,Massachusetts Minutemen,Kent State Golden Flashes,113,2309,Home,Final,71.0,75.0
+401920283,2026-12-12,Canisius Golden Griffins,Duquesne Dukes,2099,2184,Home,Final,67.0,85.0
+401924747,2026-12-12,Yale Bulldogs,UC Santa Barbara Gauchos,43,2540,Neutral,Final,51.0,60.0
+401921178,2026-12-12,IU Indianapolis Jaguars,Loyola Chicago Ramblers,85,2350,Home,Final,66.0,69.0
+401920957,2026-12-12,Southern Illinois Salukis,Little Rock Trojans,79,2031,Home,Final,99.0,93.0
+401917567,2026-12-12,Puget Sound Loggers,Seattle U Redhawks,2508,2547,Home,Final,48.0,85.0
+401920374,2026-12-12,Stanton Elks,UC San Diego Tritons,128501,28,Home,Final,57.0,91.0
+401911476,2026-12-12,Southern Utah Thunderbirds,San José State Spartans,253,23,Home,Final,71.0,82.0
+401909766,2026-12-12,Central Arkansas Bears,Colorado Buffaloes,2110,38,Home,Final,72.0,70.0
+401920140,2026-12-12,Whittier Poets,Cal State Bakersfield Roadrunners,2850,2934,Home,Final,70.0,101.0
+401920301,2026-12-12,North Dakota Fighting Hawks,Cal State Northridge Matadors,155,2463,Home,Final,72.0,82.0
+401911462,2026-12-12,Sam Houston Bearkats,Nevada Wolf Pack,2534,2440,Home,Final,64.0,79.0
+401909498,2026-12-12,Gonzaga Bulldogs,Creighton Bluejays,2250,156,Home,Final,69.0,73.0
+401929007,2026-12-12,SE Louisiana Lions,Hawai'i Rainbow Warriors,2545,62,Home,Final,55.0,81.0
+401917570,2026-12-12,Santa Clara Broncos,Murray State Racers,2541,93,Neutral,Final,65.0,83.0
+401922235,2026-12-14,Queens University Royals,Sacred Heart Pioneers,2511,2529,Home,Final,89.0,85.0
+401927869,2026-12-14,Justice Lions,Northern Arizona Lumberjacks,130183,2464,Home,Final,65.0,93.0
+401919833,2026-12-14,Mount Aloysius Mounties,Mercyhurst Lakers,111943,2385,Home,Final,51.0,87.0
+401926860,2026-12-14,Towson Tigers,Howard Bison,119,47,Home,Final,78.0,49.0
+401926737,2026-12-14,Northwestern State Demons,UT Martin Skyhawks,2466,2630,Home,Final,72.0,65.0
+401921750,2026-12-14,Stetson Hatters,Cincinnati Bearcats,56,2132,Home,Final,64.0,89.0
+401920764,2026-12-14,Charleston Cougars,Belmont Bruins,232,2057,Home,Final,74.0,81.0
+401919036,2026-12-14,Cameron Aggies,Wichita State Shockers,2096,2724,Home,Final,65.0,102.0
+401929443,2026-12-14,Tuskegee Golden Tigers,Southern Miss Golden Eagles,2657,2572,Home,Final,43.0,70.0
+401929435,2026-12-14,Buena Vista Beavers,South Dakota State Jackrabbits,63,2571,Home,Final,39.0,93.0
+401924924,2026-12-14,Winthrop Eagles,Wyoming Cowboys,2737,2751,Home,Final,79.0,88.0
+401925945,2026-12-14,Denver Pioneers,Utah Tech Trailblazers,2172,3101,Home,Final,78.0,89.0
+401917573,2026-12-14,Santa Clara Broncos,McNeese Cowboys,2541,2377,Neutral,Final,84.0,86.0
+401911527,2026-12-14,California Baptist Lancers,UC Davis Aggies,2856,302,Home,Final,53.0,71.0
+401921737,2026-12-14,Arizona State Sun Devils,Oregon State Beavers,9,204,Home,Final,81.0,83.0
+401921730,2026-12-14,Northern Colorado Bears,Stanford Cardinal,2458,24,Home,Final,80.0,92.0
+401906856,2026-12-11,Tennessee Volunteers,Purdue Boilermakers,2633,2509,Home,Final,63.0,90.0
+401927372,2026-12-11,Brescia Bearcats,Evansville Purple Aces,2855,339,Home,Final,62.0,105.0
+401926231,2026-12-11,Denver Pioneers,UTSA Roadrunners,2172,2636,Home,Final,81.0,73.0
+401929375,2026-12-11,Cumberland Phoenix,North Alabama Lions,2161,2453,Home,Final,71.0,118.0
+401926798,2026-12-11,Kentucky Christian Knights,Liberty Flames,3077,2335,Home,Final,47.0,118.0
+401925928,2026-12-11,South Carolina State Bulldogs,Northern Kentucky Norse,2569,94,Home,Final,76.0,82.0
+401918963,2026-12-11,UNC Greensboro Spartans,NC State Wolfpack,2430,152,Home,Final,49.0,80.0
+401912236,2026-12-11,Army Black Knights,Columbia Lions,349,171,Home,Final,82.0,88.0
+401911710,2026-12-11,Tennessee State Tigers,Western Illinois Leathernecks,2634,2710,Home,Final,70.0,56.0
+401927355,2026-12-11,North Carolina Central Eagles,Drake Bulldogs,2428,2181,Home,Final,67.0,85.0
+401924923,2026-12-11,Wyoming Cowboys,Colorado State Rams,2751,36,Home,Final,84.0,88.0
+401911402,2026-12-11,Grand Canyon Lopes,Memphis Tigers,2253,235,Home,Final,84.0,78.0
+401909803,2026-12-11,Wichita State Shockers,Kansas State Wildcats,2724,2306,Neutral,Final,69.0,75.0
+401925016,2026-12-11,Lamar Cardinals,Oregon State Beavers,2320,204,Home,Final,90.0,117.0
+401917566,2026-12-11,Prairie View A&M Panthers,San Diego Toreros,2504,301,Home,Final,66.0,87.0
+401927391,2026-12-11,Northern Iowa Panthers,UC Irvine Anteaters,2460,300,Home,Final,79.0,89.0
+401925883,2026-12-11,Montana State Bobcats,San Diego State Aztecs,147,21,Home,Final,60.0,81.0
