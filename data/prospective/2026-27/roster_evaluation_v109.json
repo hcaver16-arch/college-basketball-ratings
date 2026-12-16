@@ -1,7 +1,7 @@
 {
   "version": 109,
   "season": "2026-27",
-  "generated_at_utc": "2026-12-16T05:59:56.403115Z",
+  "generated_at_utc": "2026-12-16T21:13:57.636080Z",
   "status": "PROSPECTIVE_PAIRED_RESEARCH_ONLY",
   "production_modified": false,
   "baseline_source": "V97 official_saved_v97 pregame forecast archive",
@@ -15,12 +15,11 @@
   ],
   "roster_errors": {},
   "skipped_new_pairs": {
-    "invalid_or_late_forecast": 1894,
-    "not_contemporaneous_or_roster_postdates_forecast": 98,
-    "missing_roster_signal": 4
+    "invalid_or_late_forecast": 1906,
+    "not_contemporaneous_or_roster_postdates_forecast": 120
   },
-  "new_pairs": 8,
-  "total_pairs": 2483,
+  "new_pairs": 2,
+  "total_pairs": 2485,
   "paired_results": {
     "mens": {
       "paired_completed_games": 1218,
