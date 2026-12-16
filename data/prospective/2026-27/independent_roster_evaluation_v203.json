@@ -1,7 +1,7 @@
 {
   "version": 203,
   "season": "2026-27",
-  "as_of_utc": "2026-12-16T06:07:41.611005Z",
+  "as_of_utc": "2026-12-16T21:24:33.182085Z",
   "status": "PROSPECTIVE_RESEARCH_ONLY_NOT_DEPLOYED",
   "production_model_modified": false,
   "published_pregame_forecasts_unchanged": true,
@@ -462,9 +462,8 @@
   "new_pairs": 0,
   "total_pairs": 2,
   "skipped": {
-    "invalid_evidence_or_pregame_timing": 2219,
-    "baseline_prediction_not_fresh_no_backfill": 52,
-    "one_or_both_teams_lack_verified_evidence": 1
+    "invalid_evidence_or_pregame_timing": 2222,
+    "baseline_prediction_not_fresh_no_backfill": 65
   },
   "paired_results": {
     "mens": {
@@ -486,8 +485,8 @@
   "matchup_readiness": {
     "source": "V97 first official pregame forecast journal, future start times only",
     "counts": {
-      "upcoming_locked_mens_baselines": 53,
-      "neither_team_qualified": 50,
+      "upcoming_locked_mens_baselines": 65,
+      "neither_team_qualified": 62,
       "exactly_one_team_qualified": 3,
       "upcoming_opponents_missing_qualification": 3
     },
