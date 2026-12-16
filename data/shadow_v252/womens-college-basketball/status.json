@@ -1,97 +1,97 @@
 {
   "version": 252,
   "division": "womens-college-basketball",
-  "updated_utc": "2026-12-16T06:02:45.179877+00:00",
+  "updated_utc": "2026-12-16T21:18:42.009694+00:00",
   "status": "RESEARCH_ONLY_NOT_DEPLOYED",
   "locked_first_shadow_forecasts": 944,
-  "new_pre_tip_shadow_forecasts": 57,
+  "new_pre_tip_shadow_forecasts": 0,
   "new_capture_diagnostics": {
-    "already_shadow_locked": 887,
+    "already_shadow_locked": 944,
     "official_lock_too_old": 0,
     "not_pre_tip": 1661,
     "rating_snapshot_mismatch": 0,
     "unrated_matchup": 0,
     "invalid_official_forecast": 0,
     "stale_rating_snapshot": false,
-    "fresh_eligible_official_locks": 57,
-    "captured": 57
+    "fresh_eligible_official_locks": 0,
+    "captured": 0
   },
-  "evaluated_games": 456,
-  "primary_d1_evaluated_games": 423,
+  "evaluated_games": 465,
+  "primary_d1_evaluated_games": 430,
   "research_accuracy": {
     "all_eligible_games": {
-      "paired_games": 456,
+      "paired_games": 465,
       "models": {
         "Baseline home margin": {
-          "games": 456,
-          "mae": 16.27857,
-          "signed_bias": 7.19831,
-          "winner_accuracy": 0.76974
+          "games": 465,
+          "mae": 16.37671,
+          "signed_bias": 7.28432,
+          "winner_accuracy": 0.77419
         },
         "Prior-only home margin": {
-          "games": 456,
-          "mae": 16.25399,
-          "signed_bias": 6.76711,
-          "winner_accuracy": 0.76754,
-          "mae_delta_vs_baseline": -0.02458,
-          "candidate_better_games": 234,
-          "baseline_better_games": 222
+          "games": 465,
+          "mae": 16.32159,
+          "signed_bias": 6.81849,
+          "winner_accuracy": 0.76774,
+          "mae_delta_vs_baseline": -0.05512,
+          "candidate_better_games": 241,
+          "baseline_better_games": 224
         },
         "Anchored ridge8 home margin": {
-          "games": 456,
-          "mae": 14.33943,
-          "signed_bias": 5.70119,
-          "winner_accuracy": 0.80263,
-          "mae_delta_vs_baseline": -1.93914,
-          "candidate_better_games": 313,
+          "games": 465,
+          "mae": 14.40533,
+          "signed_bias": 5.76815,
+          "winner_accuracy": 0.80645,
+          "mae_delta_vs_baseline": -1.97138,
+          "candidate_better_games": 322,
           "baseline_better_games": 143
         },
         "Anchored ridge16 home margin": {
-          "games": 456,
-          "mae": 14.93636,
-          "signed_bias": 6.11698,
-          "winner_accuracy": 0.77193,
-          "mae_delta_vs_baseline": -1.34222,
-          "candidate_better_games": 314,
-          "baseline_better_games": 142
+          "games": 465,
+          "mae": 15.00612,
+          "signed_bias": 6.17808,
+          "winner_accuracy": 0.77634,
+          "mae_delta_vs_baseline": -1.37059,
+          "candidate_better_games": 322,
+          "baseline_better_games": 143
         }
       }
     },
     "d1_vs_d1_primary": {
-      "paired_games": 423,
+      "paired_games": 430,
       "models": {
         "Baseline home margin": {
-          "games": 423,
-          "mae": 14.26586,
-          "signed_bias": 4.47721,
-          "winner_accuracy": 0.76123
+          "games": 430,
+          "mae": 14.30763,
+          "signed_bias": 4.47516,
+          "winner_accuracy": 0.76512
         },
         "Prior-only home margin": {
-          "games": 423,
-          "mae": 14.29766,
-          "signed_bias": 4.07066,
-          "winner_accuracy": 0.75887,
-          "mae_delta_vs_baseline": 0.0318,
-          "candidate_better_games": 216,
-          "baseline_better_games": 207
+          "games": 430,
+          "mae": 14.30947,
+          "signed_bias": 4.03286,
+          "winner_accuracy": 0.75814,
+          "mae_delta_vs_baseline": 0.00184,
+          "candidate_better_games": 221,
+          "baseline_better_games": 209
         },
         "Anchored ridge8 home margin": {
-          "games": 423,
-          "mae": 12.43537,
-          "signed_bias": 3.12323,
-          "winner_accuracy": 0.79433,
-          "mae_delta_vs_baseline": -1.83049,
-          "candidate_better_games": 283,
+          "games": 430,
+          "mae": 12.44712,
+          "signed_bias": 3.10691,
+          "winner_accuracy": 0.79767,
+          "mae_delta_vs_baseline": -1.86051,
+          "candidate_better_games": 290,
           "baseline_better_games": 140
         },
         "Anchored ridge16 home margin": {
-          "games": 423,
-          "mae": 12.97862,
-          "signed_bias": 3.47121,
-          "winner_accuracy": 0.76596,
-          "mae_delta_vs_baseline": -1.28724,
-          "candidate_better_games": 285,
-          "baseline_better_games": 138
+          "games": 430,
+          "mae": 12.99291,
+          "signed_bias": 3.44631,
+          "winner_accuracy": 0.76977,
+          "mae_delta_vs_baseline": -1.31472,
+          "candidate_better_games": 291,
+          "baseline_better_games": 139
         }
       }
     },
