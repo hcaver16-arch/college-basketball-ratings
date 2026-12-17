@@ -1,61 +1,61 @@
 {
   "version": 97,
   "season": "2026-27",
-  "as_of_utc": "2026-12-17T02:46:21Z",
+  "as_of_utc": "2026-12-17T09:39:05Z",
   "counts": {
-    "immutable_forecasts": 8269,
-    "final_results": 4422
+    "immutable_forecasts": 8374,
+    "final_results": 4445
   },
   "today": {
     "mens": {
-      "games_seen": 173,
-      "forecasts_created": 8,
-      "results_added": 32,
+      "games_seen": 246,
+      "forecasts_created": 65,
+      "results_added": 17,
       "official_ratings": "available",
       "experimental_ratings": "available"
     },
     "womens": {
-      "games_seen": 162,
-      "forecasts_created": 4,
-      "results_added": 32,
+      "games_seen": 221,
+      "forecasts_created": 40,
+      "results_added": 6,
       "official_ratings": "available",
       "experimental_ratings": "available"
     }
   },
   "evaluation": {
     "mens/experimental_anchored_ridge8_v233": {
-      "graded_games": 1862,
-      "margin_mae": 13.0958,
-      "winner_accuracy_non_ties": 0.7632,
-      "winner_sample": 1862,
-      "bias_actual_minus_prediction": 5.7717,
+      "graded_games": 1879,
+      "margin_mae": 13.0643,
+      "winner_accuracy_non_ties": 0.7637,
+      "winner_sample": 1879,
+      "bias_actual_minus_prediction": 5.7531,
       "brier_score": null,
       "brier_reason": "No saved pregame win probabilities"
     },
     "mens/official_saved_v97": {
-      "graded_games": 2251,
-      "margin_mae": 14.9825,
-      "winner_accuracy_non_ties": 0.7703,
-      "winner_sample": 2251,
-      "bias_actual_minus_prediction": 8.5859,
+      "graded_games": 2268,
+      "margin_mae": 14.946,
+      "winner_accuracy_non_ties": 0.7707,
+      "winner_sample": 2268,
+      "bias_actual_minus_prediction": 8.5687,
       "brier_score": null,
       "brier_reason": "No saved pregame win probabilities"
     },
     "womens/experimental_anchored_ridge8_v233": {
-      "graded_games": 1790,
-      "margin_mae": 14.7254,
-      "winner_accuracy_non_ties": 0.7743,
-      "winner_sample": 1790,
-      "bias_actual_minus_prediction": 6.1659,
+      "graded_games": 1796,
+      "margin_mae": 14.7179,
+      "winner_accuracy_non_ties": 0.7751,
+      "winner_sample": 1796,
+      "bias_actual_minus_prediction": 6.1672,
       "brier_score": null,
       "brier_reason": "No saved pregame win probabilities"
     },
     "womens/official_saved_v97": {
-      "graded_games": 2171,
-      "margin_mae": 17.0312,
-      "winner_accuracy_non_ties": 0.7784,
-      "winner_sample": 2171,
-      "bias_actual_minus_prediction": 8.7243,
+      "graded_games": 2177,
+      "margin_mae": 17.0228,
+      "winner_accuracy_non_ties": 0.7786,
+      "winner_sample": 2177,
+      "bias_actual_minus_prediction": 8.7256,
       "brier_score": null,
       "brier_reason": "No saved pregame win probabilities"
     }
