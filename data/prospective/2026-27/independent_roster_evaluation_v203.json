@@ -1,14 +1,14 @@
 {
   "version": 203,
   "season": "2026-27",
-  "as_of_utc": "2026-12-16T21:24:33.182085Z",
+  "as_of_utc": "2026-12-17T18:04:53.677120Z",
   "status": "PROSPECTIVE_RESEARCH_ONLY_NOT_DEPLOYED",
   "production_model_modified": false,
   "published_pregame_forecasts_unchanged": true,
   "baseline_source": "immutable V97 official_saved_v97 forecasts",
   "source_errors": null,
-  "source_checked_utc": "2026-12-15T06:59:15.035057Z",
-  "source_sha256": "e3d0837a9584d57d5c13342929a5729ad0fde09e8f13f9860d72715df284caa6",
+  "source_checked_utc": "2026-12-17T16:00:28.142160Z",
+  "source_sha256": "aaa3c7ada9bd1f23fc1fb8c3a8e625990d2fa22d6fd8769e76455ac0bff2e4d8",
   "teams_audited": {
     "127": {
       "team_id": "127",
@@ -462,8 +462,8 @@
   "new_pairs": 0,
   "total_pairs": 2,
   "skipped": {
-    "invalid_evidence_or_pregame_timing": 2222,
-    "baseline_prediction_not_fresh_no_backfill": 65
+    "invalid_evidence_or_pregame_timing": 2325,
+    "baseline_prediction_not_fresh_no_backfill": 1
   },
   "paired_results": {
     "mens": {
@@ -485,25 +485,20 @@
   "matchup_readiness": {
     "source": "V97 first official pregame forecast journal, future start times only",
     "counts": {
-      "upcoming_locked_mens_baselines": 65,
-      "neither_team_qualified": 62,
-      "exactly_one_team_qualified": 3,
-      "upcoming_opponents_missing_qualification": 3
+      "upcoming_locked_mens_baselines": 55,
+      "neither_team_qualified": 53,
+      "exactly_one_team_qualified": 2,
+      "upcoming_opponents_missing_qualification": 2
     },
     "opponents_to_prioritize": [
       {
-        "team_id": "2413",
-        "team": "Morehead State Eagles",
+        "team_id": "2253",
+        "team": "Grand Canyon Lopes",
         "upcoming_one_sided_games": 1
       },
       {
-        "team_id": "58",
-        "team": "South Florida Bulls",
-        "upcoming_one_sided_games": 1
-      },
-      {
-        "team_id": "3081",
-        "team": "UT Permian Basin Falcons",
+        "team_id": "2623",
+        "team": "Missouri State Bears",
         "upcoming_one_sided_games": 1
       }
     ],
