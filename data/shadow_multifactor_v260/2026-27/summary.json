@@ -2,7 +2,7 @@
   "version": 260,
   "model_id": "multifactor_shadow_v260",
   "mode": "INDEPENDENT_RESEARCH_SHADOW",
-  "generated_utc": "2026-12-16T22:39:02Z",
+  "generated_utc": "2026-12-17T03:16:27Z",
   "season": "2026-27",
   "coefficients_untrained_and_frozen": {
     "ridge": 8.0,
@@ -57,7 +57,7 @@
       ],
       "coaching_source": {
         "status": "not_verified",
-        "observed_at_utc": "2026-12-16T22:39:02.001046+00:00",
+        "observed_at_utc": "2026-12-17T03:16:27.730331+00:00",
         "seasons": [
           {
             "season": 2026,
@@ -80,8 +80,8 @@
         "warning": "Coach ID continuity is not coach quality. Assistants, anonymous roles and ambiguous entries are excluded."
       },
       "events_discovered": 173,
-      "new_immutable_forecasts": 5,
-      "new_final_results": 0
+      "new_immutable_forecasts": 2,
+      "new_final_results": 35
     },
     "womens": {
       "official_source_utc": "2026-12-16T21:17:42Z",
@@ -123,7 +123,7 @@
       ],
       "coaching_source": {
         "status": "not_verified",
-        "observed_at_utc": "2026-12-16T22:39:02.001046+00:00",
+        "observed_at_utc": "2026-12-17T03:16:27.730331+00:00",
         "seasons": [
           {
             "season": 2026,
@@ -146,52 +146,52 @@
         "warning": "Coach ID continuity is not coach quality. Assistants, anonymous roles and ambiguous entries are excluded."
       },
       "events_discovered": 162,
-      "new_immutable_forecasts": 8,
-      "new_final_results": 7
+      "new_immutable_forecasts": 3,
+      "new_final_results": 30
     }
   },
-  "total_immutable_forecasts": 1667,
-  "total_final_results": 1541,
+  "total_immutable_forecasts": 1672,
+  "total_final_results": 1606,
   "comparison_with_immutable_official_forecasts": {
     "mens": {
       "shadow_all_locked_games": {
-        "games": 757,
-        "mae": 9.7068,
-        "signed_bias": 1.646,
-        "winner_accuracy": 0.7371
+        "games": 792,
+        "mae": 9.6974,
+        "signed_bias": 1.6832,
+        "winner_accuracy": 0.7424
       },
       "same_game_paired_shadow": {
-        "games": 757,
-        "mae": 9.7068,
-        "signed_bias": 1.646,
-        "winner_accuracy": 0.7371
+        "games": 792,
+        "mae": 9.6974,
+        "signed_bias": 1.6832,
+        "winner_accuracy": 0.7424
       },
       "same_game_paired_official": {
-        "games": 757,
-        "mae": 11.0095,
-        "signed_bias": 3.346,
-        "winner_accuracy": 0.7305
+        "games": 792,
+        "mae": 11.0041,
+        "signed_bias": 3.4695,
+        "winner_accuracy": 0.7323
       },
       "informative_only_note": "Small early samples are observational; do not select model parameters on these results."
     },
     "womens": {
       "shadow_all_locked_games": {
-        "games": 784,
-        "mae": 11.7857,
-        "signed_bias": 2.2329,
-        "winner_accuracy": 0.7551
+        "games": 814,
+        "mae": 11.7158,
+        "signed_bias": 2.2453,
+        "winner_accuracy": 0.758
       },
       "same_game_paired_shadow": {
-        "games": 784,
-        "mae": 11.7857,
-        "signed_bias": 2.2329,
-        "winner_accuracy": 0.7551
+        "games": 814,
+        "mae": 11.7158,
+        "signed_bias": 2.2453,
+        "winner_accuracy": 0.758
       },
       "same_game_paired_official": {
-        "games": 784,
-        "mae": 13.5738,
-        "signed_bias": 3.7376,
-        "winner_accuracy": 0.7411
+        "games": 814,
+        "mae": 13.5842,
+        "signed_bias": 3.832,
+        "winner_accuracy": 0.7432
       },
       "informative_only_note": "Small early samples are observational; do not select model parameters on these results."
     }
