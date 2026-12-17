@@ -1,52 +1,41 @@
 {
   "version": 226,
   "season": "2026-27",
-  "checked_at_utc": "2026-12-16T21:23:59+00:00",
+  "checked_at_utc": "2026-12-17T06:38:11+00:00",
   "status": "ok",
   "divisions": {
     "mens": {
       "status": "ok",
-      "games_seen": 209,
-      "upcoming_12h": 50,
-      "upcoming_3h": 31,
-      "verified_d1_upcoming_12h": 44,
-      "forecast_eligible_d1_upcoming_12h": 43,
-      "expected_transition_holds_upcoming_12h": 1,
-      "expected_forecast_holds": [
-        {
-          "game_id": "401922256",
-          "home_id": "2697",
-          "away_id": "2011",
-          "matchup": "Alabama State Hornets @ West Florida Argonauts",
-          "held_team_ids": [
-            "2697"
-          ],
-          "reason": "V227_MANUAL_HOLD_PENDING_VALIDATION"
-        }
-      ],
-      "excluded_non_d1_upcoming_12h": 6,
+      "games_seen": 262,
+      "upcoming_12h": 0,
+      "upcoming_3h": 0,
+      "verified_d1_upcoming_12h": 0,
+      "forecast_eligible_d1_upcoming_12h": 0,
+      "expected_transition_holds_upcoming_12h": 0,
+      "expected_forecast_holds": [],
+      "excluded_non_d1_upcoming_12h": 0,
       "d1_classification_available": true,
-      "official_forecasts_total": 2289,
-      "final_results_total": 2219,
+      "official_forecasts_total": 2294,
+      "final_results_total": 2251,
       "results_waiting_for_next_archive": 0,
-      "archive_as_of_utc": "2026-12-16T21:13:56+00:00",
+      "archive_as_of_utc": "2026-12-17T02:46:21+00:00",
       "issues": []
     },
     "womens": {
       "status": "ok",
-      "games_seen": 244,
-      "upcoming_12h": 39,
-      "upcoming_3h": 28,
-      "verified_d1_upcoming_12h": 33,
-      "forecast_eligible_d1_upcoming_12h": 33,
+      "games_seen": 239,
+      "upcoming_12h": 5,
+      "upcoming_3h": 0,
+      "verified_d1_upcoming_12h": 4,
+      "forecast_eligible_d1_upcoming_12h": 4,
       "expected_transition_holds_upcoming_12h": 0,
       "expected_forecast_holds": [],
-      "excluded_non_d1_upcoming_12h": 6,
+      "excluded_non_d1_upcoming_12h": 1,
       "d1_classification_available": true,
-      "official_forecasts_total": 2222,
-      "final_results_total": 2139,
+      "official_forecasts_total": 2227,
+      "final_results_total": 2171,
       "results_waiting_for_next_archive": 0,
-      "archive_as_of_utc": "2026-12-16T21:13:56+00:00",
+      "archive_as_of_utc": "2026-12-17T02:46:21+00:00",
       "issues": []
     }
   },
