@@ -1,7 +1,7 @@
 {
   "version": 203,
   "season": "2026-27",
-  "as_of_utc": "2026-12-18T17:53:52.022468Z",
+  "as_of_utc": "2026-12-18T22:27:36.060665Z",
   "status": "PROSPECTIVE_RESEARCH_ONLY_NOT_DEPLOYED",
   "production_model_modified": false,
   "published_pregame_forecasts_unchanged": true,
@@ -485,8 +485,8 @@
   "matchup_readiness": {
     "source": "V97 first official pregame forecast journal, future start times only",
     "counts": {
-      "upcoming_locked_mens_baselines": 123,
-      "neither_team_qualified": 117,
+      "upcoming_locked_mens_baselines": 119,
+      "neither_team_qualified": 113,
       "exactly_one_team_qualified": 6,
       "upcoming_opponents_missing_qualification": 6
     },
