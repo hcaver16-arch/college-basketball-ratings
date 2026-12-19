@@ -1,6 +1,6 @@
 {
   "version": 233,
-  "generated_utc": "2026-12-19T05:41:53.290406+00:00",
+  "generated_utc": "2026-12-19T11:00:03.881010+00:00",
   "status": "PROSPECTIVE_PAIRED_RESEARCH_ONLY",
   "model_ids": {
     "official": "official_saved_v97",
@@ -8,7 +8,7 @@
   },
   "max_lock_gap_hours": 6,
   "lock_integrity_checks": {
-    "paired_ever_locked": 4061,
+    "paired_ever_locked": 4072,
     "late_or_invalid_time": 0,
     "different_lock_windows": 126,
     "missing_valid_score": 0,
@@ -16,76 +16,76 @@
   },
   "divisions": {
     "mens": {
-      "paired_graded_games": 1876,
-      "informative_grades": 1848,
+      "paired_graded_games": 1877,
+      "informative_grades": 1849,
       "forecast_tolerance_for_information": 0.05,
       "same_fixtures": true,
       "baseline": {
-        "games": 1876,
-        "mae": 14.1323,
-        "rmse": 18.9346,
-        "winner_accuracy": 0.7569,
-        "bias": 7.3074
+        "games": 1877,
+        "mae": 14.128,
+        "rmse": 18.9301,
+        "winner_accuracy": 0.7571,
+        "bias": 7.3004
       },
       "anchored": {
-        "games": 1876,
-        "mae": 13.0839,
-        "rmse": 17.4625,
-        "winner_accuracy": 0.7649,
-        "bias": 5.879
+        "games": 1877,
+        "mae": 13.0814,
+        "rmse": 17.4589,
+        "winner_accuracy": 0.7651,
+        "bias": 5.8714
       },
       "informative_only_baseline": {
-        "games": 1848,
-        "mae": 14.1689,
-        "rmse": 18.9735,
-        "winner_accuracy": 0.7587,
-        "bias": 7.3009
+        "games": 1849,
+        "mae": 14.1644,
+        "rmse": 18.9689,
+        "winner_accuracy": 0.7588,
+        "bias": 7.2938
       },
       "informative_only_anchored": {
-        "games": 1848,
-        "mae": 13.1045,
-        "rmse": 17.4814,
-        "winner_accuracy": 0.7668,
-        "bias": 5.8508
+        "games": 1849,
+        "mae": 13.102,
+        "rmse": 17.4777,
+        "winner_accuracy": 0.7669,
+        "bias": 5.8431
       },
       "status": "RESEARCH_SAMPLE_REVIEW_REQUIRED",
-      "informative_anchor_minus_baseline_mae": -1.0644
+      "informative_anchor_minus_baseline_mae": -1.0624
     },
     "womens": {
-      "paired_graded_games": 1786,
-      "informative_grades": 1770,
+      "paired_graded_games": 1787,
+      "informative_grades": 1771,
       "forecast_tolerance_for_information": 0.05,
       "same_fixtures": true,
       "baseline": {
-        "games": 1786,
-        "mae": 16.0943,
-        "rmse": 21.4948,
-        "winner_accuracy": 0.7632,
-        "bias": 7.2968
+        "games": 1787,
+        "mae": 16.0912,
+        "rmse": 21.4902,
+        "winner_accuracy": 0.7627,
+        "bias": 7.2986
       },
       "anchored": {
-        "games": 1786,
-        "mae": 14.6118,
-        "rmse": 19.6989,
-        "winner_accuracy": 0.7699,
-        "bias": 6.2222
+        "games": 1787,
+        "mae": 14.6097,
+        "rmse": 19.6951,
+        "winner_accuracy": 0.7694,
+        "bias": 6.2248
       },
       "informative_only_baseline": {
-        "games": 1770,
-        "mae": 16.1296,
-        "rmse": 21.5398,
-        "winner_accuracy": 0.7627,
-        "bias": 7.3026
+        "games": 1771,
+        "mae": 16.1265,
+        "rmse": 21.5351,
+        "winner_accuracy": 0.7623,
+        "bias": 7.3045
       },
       "informative_only_anchored": {
-        "games": 1770,
-        "mae": 14.6338,
-        "rmse": 19.7311,
-        "winner_accuracy": 0.7695,
-        "bias": 6.2184
+        "games": 1771,
+        "mae": 14.6317,
+        "rmse": 19.7272,
+        "winner_accuracy": 0.7691,
+        "bias": 6.221
       },
       "status": "RESEARCH_SAMPLE_REVIEW_REQUIRED",
-      "informative_anchor_minus_baseline_mae": -1.4958
+      "informative_anchor_minus_baseline_mae": -1.4948
     }
   },
   "limitations": [
