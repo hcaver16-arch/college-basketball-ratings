@@ -1,63 +1,41 @@
 {
   "version": 226,
   "season": "2026-27",
-  "checked_at_utc": "2026-12-19T12:46:22+00:00",
+  "checked_at_utc": "2026-12-19T21:41:20+00:00",
   "status": "ok",
   "divisions": {
     "mens": {
       "status": "ok",
       "games_seen": 303,
-      "upcoming_12h": 79,
-      "upcoming_3h": 0,
-      "verified_d1_upcoming_12h": 74,
-      "forecast_eligible_d1_upcoming_12h": 73,
-      "expected_transition_holds_upcoming_12h": 1,
-      "expected_forecast_holds": [
-        {
-          "game_id": "401917909",
-          "home_id": "2698",
-          "away_id": "2697",
-          "matchup": "West Florida Argonauts @ West Georgia Wolves",
-          "held_team_ids": [
-            "2697"
-          ],
-          "reason": "V227_MANUAL_HOLD_PENDING_VALIDATION"
-        }
-      ],
-      "excluded_non_d1_upcoming_12h": 5,
+      "upcoming_12h": 28,
+      "upcoming_3h": 18,
+      "verified_d1_upcoming_12h": 26,
+      "forecast_eligible_d1_upcoming_12h": 26,
+      "expected_transition_holds_upcoming_12h": 0,
+      "expected_forecast_holds": [],
+      "excluded_non_d1_upcoming_12h": 2,
       "d1_classification_available": true,
       "official_forecasts_total": 2452,
-      "final_results_total": 2323,
+      "final_results_total": 2349,
       "results_waiting_for_next_archive": 0,
-      "archive_as_of_utc": "2026-12-19T11:00:01+00:00",
+      "archive_as_of_utc": "2026-12-19T21:28:47+00:00",
       "issues": []
     },
     "womens": {
       "status": "ok",
       "games_seen": 324,
-      "upcoming_12h": 73,
-      "upcoming_3h": 1,
-      "verified_d1_upcoming_12h": 67,
-      "forecast_eligible_d1_upcoming_12h": 66,
-      "expected_transition_holds_upcoming_12h": 1,
-      "expected_forecast_holds": [
-        {
-          "game_id": "401913908",
-          "home_id": "2697",
-          "away_id": "2698",
-          "matchup": "West Georgia Wolves @ West Florida Argonauts",
-          "held_team_ids": [
-            "2697"
-          ],
-          "reason": "V227_MANUAL_HOLD_PENDING_VALIDATION"
-        }
-      ],
-      "excluded_non_d1_upcoming_12h": 6,
+      "upcoming_12h": 12,
+      "upcoming_3h": 8,
+      "verified_d1_upcoming_12h": 11,
+      "forecast_eligible_d1_upcoming_12h": 11,
+      "expected_transition_holds_upcoming_12h": 0,
+      "expected_forecast_holds": [],
+      "excluded_non_d1_upcoming_12h": 1,
       "d1_classification_available": true,
       "official_forecasts_total": 2396,
-      "final_results_total": 2239,
+      "final_results_total": 2282,
       "results_waiting_for_next_archive": 0,
-      "archive_as_of_utc": "2026-12-19T11:00:01+00:00",
+      "archive_as_of_utc": "2026-12-19T21:28:47+00:00",
       "issues": []
     }
   },
