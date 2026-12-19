@@ -1,7 +1,7 @@
 {
   "version": 203,
   "season": "2026-27",
-  "as_of_utc": "2026-12-19T17:18:05.072355Z",
+  "as_of_utc": "2026-12-19T21:41:57.824987Z",
   "status": "PROSPECTIVE_RESEARCH_ONLY_NOT_DEPLOYED",
   "production_model_modified": false,
   "published_pregame_forecasts_unchanged": true,
@@ -462,8 +462,8 @@
   "new_pairs": 0,
   "total_pairs": 2,
   "skipped": {
-    "invalid_evidence_or_pregame_timing": 2331,
-    "baseline_prediction_not_fresh_no_backfill": 119
+    "invalid_evidence_or_pregame_timing": 2390,
+    "baseline_prediction_not_fresh_no_backfill": 60
   },
   "paired_results": {
     "mens": {
@@ -485,17 +485,12 @@
   "matchup_readiness": {
     "source": "V97 first official pregame forecast journal, future start times only",
     "counts": {
-      "upcoming_locked_mens_baselines": 119,
-      "neither_team_qualified": 111,
-      "exactly_one_team_qualified": 8,
-      "upcoming_opponents_missing_qualification": 8
+      "upcoming_locked_mens_baselines": 65,
+      "exactly_one_team_qualified": 5,
+      "neither_team_qualified": 60,
+      "upcoming_opponents_missing_qualification": 5
     },
     "opponents_to_prioritize": [
-      {
-        "team_id": "2",
-        "team": "Auburn Tigers",
-        "upcoming_one_sided_games": 1
-      },
       {
         "team_id": "52",
         "team": "Florida State Seminoles",
@@ -512,18 +507,8 @@
         "upcoming_one_sided_games": 1
       },
       {
-        "team_id": "96",
-        "team": "Kentucky Wildcats",
-        "upcoming_one_sided_games": 1
-      },
-      {
         "team_id": "2368",
         "team": "Marist Red Foxes",
-        "upcoming_one_sided_games": 1
-      },
-      {
-        "team_id": "26",
-        "team": "UCLA Bruins",
         "upcoming_one_sided_games": 1
       },
       {
