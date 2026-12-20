@@ -1,7 +1,7 @@
 {
   "version": 203,
   "season": "2026-27",
-  "as_of_utc": "2026-12-20T17:29:56.446638Z",
+  "as_of_utc": "2026-12-20T21:56:34.579226Z",
   "status": "PROSPECTIVE_RESEARCH_ONLY_NOT_DEPLOYED",
   "production_model_modified": false,
   "published_pregame_forecasts_unchanged": true,
@@ -462,8 +462,8 @@
   "new_pairs": 0,
   "total_pairs": 2,
   "skipped": {
-    "invalid_evidence_or_pregame_timing": 2417,
-    "baseline_prediction_not_fresh_no_backfill": 92
+    "invalid_evidence_or_pregame_timing": 2442,
+    "baseline_prediction_not_fresh_no_backfill": 67
   },
   "paired_results": {
     "mens": {
@@ -485,20 +485,15 @@
   "matchup_readiness": {
     "source": "V97 first official pregame forecast journal, future start times only",
     "counts": {
-      "upcoming_locked_mens_baselines": 92,
-      "exactly_one_team_qualified": 9,
-      "neither_team_qualified": 83,
-      "upcoming_opponents_missing_qualification": 9
+      "upcoming_locked_mens_baselines": 68,
+      "neither_team_qualified": 62,
+      "exactly_one_team_qualified": 6,
+      "upcoming_opponents_missing_qualification": 6
     },
     "opponents_to_prioritize": [
       {
         "team_id": "50",
         "team": "Florida A&M Rattlers",
-        "upcoming_one_sided_games": 1
-      },
-      {
-        "team_id": "52",
-        "team": "Florida State Seminoles",
         "upcoming_one_sided_games": 1
       },
       {
@@ -509,11 +504,6 @@
       {
         "team_id": "2294",
         "team": "Iowa Hawkeyes",
-        "upcoming_one_sided_games": 1
-      },
-      {
-        "team_id": "2368",
-        "team": "Marist Red Foxes",
         "upcoming_one_sided_games": 1
       },
       {
@@ -529,11 +519,6 @@
       {
         "team_id": "2643",
         "team": "The Citadel Bulldogs",
-        "upcoming_one_sided_games": 1
-      },
-      {
-        "team_id": "258",
-        "team": "Virginia Cavaliers",
         "upcoming_one_sided_games": 1
       }
     ],
