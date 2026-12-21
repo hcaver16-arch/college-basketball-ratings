@@ -1,14 +1,14 @@
 {
   "version": 203,
   "season": "2026-27",
-  "as_of_utc": "2026-12-20T21:56:34.579226Z",
+  "as_of_utc": "2026-12-21T21:18:20.982443Z",
   "status": "PROSPECTIVE_RESEARCH_ONLY_NOT_DEPLOYED",
   "production_model_modified": false,
   "published_pregame_forecasts_unchanged": true,
   "baseline_source": "immutable V97 official_saved_v97 forecasts",
   "source_errors": null,
-  "source_checked_utc": "2026-12-17T16:00:28.142160Z",
-  "source_sha256": "aaa3c7ada9bd1f23fc1fb8c3a8e625990d2fa22d6fd8769e76455ac0bff2e4d8",
+  "source_checked_utc": "2026-12-21T19:23:57.069458Z",
+  "source_sha256": "eeb22c4d69730405659c1e9a33575a6adb74b637324210a7c069fdb01181aa7f",
   "teams_audited": {
     "127": {
       "team_id": "127",
@@ -296,15 +296,18 @@
     "275": {
       "team_id": "275",
       "official_prior_players": 14,
-      "official_current_players": 15,
+      "official_current_players": 16,
       "matched_prior_stats": 14,
       "prior_stats_coverage_pct": 100.0,
-      "current_identity_coverage_pct": 100.0,
+      "current_identity_coverage_pct": 93.8,
       "returning_players_in_valid_stats": 7,
       "retention_pct_known_only": 44.8,
-      "blocked_reasons": [],
-      "qualified": true,
-      "hypothetical_adjustment_points": -0.26
+      "blocked_reasons": [
+        "ambiguous_or_unlinked_current_player",
+        "current_player_identity_not_all_correlated"
+      ],
+      "qualified": false,
+      "hypothetical_adjustment_points": null
     },
     "2815": {
       "team_id": "2815",
@@ -458,12 +461,11 @@
       "hypothetical_adjustment_points": null
     }
   },
-  "qualified_team_count": 11,
+  "qualified_team_count": 10,
   "new_pairs": 0,
   "total_pairs": 2,
   "skipped": {
-    "invalid_evidence_or_pregame_timing": 2442,
-    "baseline_prediction_not_fresh_no_backfill": 67
+    "invalid_evidence_or_pregame_timing": 2597
   },
   "paired_results": {
     "mens": {
@@ -485,10 +487,10 @@
   "matchup_readiness": {
     "source": "V97 first official pregame forecast journal, future start times only",
     "counts": {
-      "upcoming_locked_mens_baselines": 68,
-      "neither_team_qualified": 62,
-      "exactly_one_team_qualified": 6,
-      "upcoming_opponents_missing_qualification": 6
+      "upcoming_locked_mens_baselines": 127,
+      "neither_team_qualified": 120,
+      "exactly_one_team_qualified": 7,
+      "upcoming_opponents_missing_qualification": 7
     },
     "opponents_to_prioritize": [
       {
@@ -497,18 +499,23 @@
         "upcoming_one_sided_games": 1
       },
       {
-        "team_id": "47",
-        "team": "Howard Bison",
-        "upcoming_one_sided_games": 1
-      },
-      {
         "team_id": "2294",
         "team": "Iowa Hawkeyes",
         "upcoming_one_sided_games": 1
       },
       {
+        "team_id": "2309",
+        "team": "Kent State Golden Flashes",
+        "upcoming_one_sided_games": 1
+      },
+      {
         "team_id": "2464",
         "team": "Northern Arizona Lumberjacks",
+        "upcoming_one_sided_games": 1
+      },
+      {
+        "team_id": "2473",
+        "team": "Oakland Golden Grizzlies",
         "upcoming_one_sided_games": 1
       },
       {
