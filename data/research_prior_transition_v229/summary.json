@@ -1,35 +1,35 @@
 {
   "version": 229,
-  "generated_utc": "2026-12-15T12:52:26.635489+00:00",
-  "asof_date": "2026-12-15",
+  "generated_utc": "2026-12-21T23:08:53.667500+00:00",
+  "asof_date": "2026-12-21",
   "purpose": "RESEARCH_ONLY_NEVER_UPDATE_OFFICIAL_MODEL",
   "divisions": {
     "mens-college-basketball": {
       "status": "EXPLORATORY_MINIMUM_REACHED_NOT_INDEPENDENT_HOLDOUT",
-      "matched_games": 1852,
-      "informative_model_disagreement_games": 1695,
+      "matched_games": 2103,
+      "informative_model_disagreement_games": 1942,
       "informative_disagreement_tolerance_points": 0.05,
       "informative_matchup_metrics": {
         "prior_only": {
-          "games": 1695,
-          "mae": 11.6518,
-          "rmse": 14.8452,
-          "winner_accuracy": 0.7091,
-          "bias": 3.6422
+          "games": 1942,
+          "mae": 11.8163,
+          "rmse": 15.0965,
+          "winner_accuracy": 0.7116,
+          "bias": 3.7475
         },
         "legacy_replay": {
-          "games": 1695,
-          "mae": 11.449,
-          "rmse": 14.6416,
-          "winner_accuracy": 0.728,
-          "bias": 3.7988
+          "games": 1942,
+          "mae": 11.527,
+          "rmse": 14.7635,
+          "winner_accuracy": 0.7317,
+          "bias": 3.8595
         },
         "anchored_ridge8": {
-          "games": 1695,
-          "mae": 10.7057,
-          "rmse": 13.5894,
-          "winner_accuracy": 0.7357,
-          "bias": 2.7479
+          "games": 1942,
+          "mae": 10.7506,
+          "rmse": 13.6624,
+          "winner_accuracy": 0.7405,
+          "bias": 2.7256
         }
       },
       "model_variants": [
@@ -40,25 +40,25 @@
       "all_games_on_identical_matchups": true,
       "metrics": {
         "prior_only": {
-          "games": 1852,
-          "mae": 11.7964,
-          "rmse": 15.0142,
-          "winner_accuracy": 0.7198,
-          "bias": 4.0182
+          "games": 2103,
+          "mae": 11.9321,
+          "rmse": 15.2256,
+          "winner_accuracy": 0.7209,
+          "bias": 4.0719
         },
         "legacy_replay": {
-          "games": 1852,
-          "mae": 11.6049,
-          "rmse": 14.8283,
-          "winner_accuracy": 0.7376,
-          "bias": 4.1635
+          "games": 2103,
+          "mae": 11.6616,
+          "rmse": 14.9208,
+          "winner_accuracy": 0.7399,
+          "bias": 4.1744
         },
         "anchored_ridge8": {
-          "games": 1852,
-          "mae": 10.9247,
-          "rmse": 13.8814,
-          "winner_accuracy": 0.7446,
-          "bias": 3.2017
+          "games": 2103,
+          "mae": 10.9448,
+          "rmse": 13.9186,
+          "winner_accuracy": 0.748,
+          "bias": 3.1273
         }
       },
       "early_sample_buckets": {
@@ -87,27 +87,27 @@
           }
         },
         "either_3_plus_games": {
-          "matched_games": 1431,
+          "matched_games": 1682,
           "prior_only": {
-            "games": 1431,
-            "mae": 11.5362,
-            "rmse": 14.6195,
-            "winner_accuracy": 0.6967,
-            "bias": 3.0614
+            "games": 1682,
+            "mae": 11.7447,
+            "rmse": 14.9488,
+            "winner_accuracy": 0.7015,
+            "bias": 3.2713
           },
           "legacy_replay": {
-            "games": 1431,
-            "mae": 11.2849,
-            "rmse": 14.3538,
-            "winner_accuracy": 0.7184,
-            "bias": 3.1929
+            "games": 1682,
+            "mae": 11.4036,
+            "rmse": 14.5443,
+            "winner_accuracy": 0.7241,
+            "bias": 3.3514
           },
           "anchored_ridge8": {
-            "games": 1431,
-            "mae": 10.516,
-            "rmse": 13.2809,
-            "winner_accuracy": 0.7289,
-            "bias": 2.081
+            "games": 1682,
+            "mae": 10.6021,
+            "rmse": 13.4204,
+            "winner_accuracy": 0.7354,
+            "bias": 2.1552
           }
         }
       },
@@ -375,11 +375,53 @@
           "games_before_day": 2297,
           "latest_used_training_day": "2026-12-13",
           "d1_targets": 11
+        },
+        {
+          "target_day": "2026-12-15",
+          "games_before_day": 2313,
+          "latest_used_training_day": "2026-12-14",
+          "d1_targets": 35
+        },
+        {
+          "target_day": "2026-12-16",
+          "games_before_day": 2358,
+          "latest_used_training_day": "2026-12-15",
+          "d1_targets": 44
+        },
+        {
+          "target_day": "2026-12-17",
+          "games_before_day": 2411,
+          "latest_used_training_day": "2026-12-16",
+          "d1_targets": 14
+        },
+        {
+          "target_day": "2026-12-18",
+          "games_before_day": 2429,
+          "latest_used_training_day": "2026-12-17",
+          "d1_targets": 32
+        },
+        {
+          "target_day": "2026-12-19",
+          "games_before_day": 2470,
+          "latest_used_training_day": "2026-12-18",
+          "d1_targets": 83
+        },
+        {
+          "target_day": "2026-12-20",
+          "games_before_day": 2559,
+          "latest_used_training_day": "2026-12-19",
+          "d1_targets": 33
+        },
+        {
+          "target_day": "2026-12-21",
+          "games_before_day": 2596,
+          "latest_used_training_day": "2026-12-20",
+          "d1_targets": 12
         }
       ],
       "snapshot_source": "saved 2025-26 and 2026-27 ESPN game-result archives",
       "first_eval_date": "2026-11-01",
-      "last_eval_date": "2026-12-14",
+      "last_eval_date": "2026-12-21",
       "Illinois_diagnostic": {
         "team_id": "356",
         "preseason_rating": 18.46,
@@ -401,40 +443,40 @@
         "These 2026-27 results are an exploratory sample; hold out future unseen games for final selection.",
         "No production coefficients, model ratings or original first forecasts were changed."
       ],
-      "delta_mae_anchor_minus_legacy": -0.6802,
-      "fresh_espn_final_game_ids": 603,
-      "new_espn_final_game_ids_not_in_saved_archive": 0,
+      "delta_mae_anchor_minus_legacy": -0.7168,
+      "fresh_espn_final_game_ids": 604,
+      "new_espn_final_game_ids_not_in_saved_archive": 7,
       "fresh_scoreboard_days_retrieved": 14,
       "current_archive_provenance": "saved current-season archive supplemented with live ESPN scoreboard finals",
-      "saved_ratings_snapshot_date": "2026-12-15",
-      "saved_ratings_updated_utc": "2026-12-15T10:12:50.300717+00:00"
+      "saved_ratings_snapshot_date": "2026-12-21",
+      "saved_ratings_updated_utc": "2026-12-21T21:12:42.992580+00:00"
     },
     "womens-college-basketball": {
       "status": "EXPLORATORY_MINIMUM_REACHED_NOT_INDEPENDENT_HOLDOUT",
-      "matched_games": 1855,
-      "informative_model_disagreement_games": 1707,
+      "matched_games": 2154,
+      "informative_model_disagreement_games": 2002,
       "informative_disagreement_tolerance_points": 0.05,
       "informative_matchup_metrics": {
         "prior_only": {
-          "games": 1707,
-          "mae": 14.2795,
-          "rmse": 18.3831,
-          "winner_accuracy": 0.7462,
-          "bias": 4.472
+          "games": 2002,
+          "mae": 14.2293,
+          "rmse": 18.3021,
+          "winner_accuracy": 0.7446,
+          "bias": 4.4738
         },
         "legacy_replay": {
-          "games": 1707,
-          "mae": 14.11,
-          "rmse": 18.3219,
-          "winner_accuracy": 0.7762,
-          "bias": 4.895
+          "games": 2002,
+          "mae": 14.0113,
+          "rmse": 18.1549,
+          "winner_accuracy": 0.7777,
+          "bias": 4.835
         },
         "anchored_ridge8": {
-          "games": 1707,
-          "mae": 12.692,
-          "rmse": 16.4331,
-          "winner_accuracy": 0.7897,
-          "bias": 3.9992
+          "games": 2002,
+          "mae": 12.5467,
+          "rmse": 16.2198,
+          "winner_accuracy": 0.7917,
+          "bias": 3.8579
         }
       },
       "model_variants": [
@@ -445,25 +487,25 @@
       "all_games_on_identical_matchups": true,
       "metrics": {
         "prior_only": {
-          "games": 1855,
-          "mae": 14.2307,
-          "rmse": 18.3184,
-          "winner_accuracy": 0.7508,
-          "bias": 4.663
+          "games": 2154,
+          "mae": 14.1888,
+          "rmse": 18.2455,
+          "winner_accuracy": 0.7487,
+          "bias": 4.6158
         },
         "legacy_replay": {
-          "games": 1855,
-          "mae": 14.0568,
-          "rmse": 18.2545,
-          "winner_accuracy": 0.7779,
-          "bias": 5.0464
+          "games": 2154,
+          "mae": 13.9774,
+          "rmse": 18.1108,
+          "winner_accuracy": 0.779,
+          "bias": 4.9428
         },
         "anchored_ridge8": {
-          "games": 1855,
-          "mae": 12.7521,
-          "rmse": 16.5173,
-          "winner_accuracy": 0.7903,
-          "bias": 4.2221
+          "games": 2154,
+          "mae": 12.6163,
+          "rmse": 16.3149,
+          "winner_accuracy": 0.792,
+          "bias": 4.0346
         }
       },
       "early_sample_buckets": {
@@ -492,27 +534,27 @@
           }
         },
         "either_3_plus_games": {
-          "matched_games": 1455,
+          "matched_games": 1754,
           "prior_only": {
-            "games": 1455,
-            "mae": 13.9418,
-            "rmse": 17.8347,
-            "winner_accuracy": 0.7318,
-            "bias": 3.8327
+            "games": 1754,
+            "mae": 13.9396,
+            "rmse": 17.8265,
+            "winner_accuracy": 0.7325,
+            "bias": 3.9163
           },
           "legacy_replay": {
-            "games": 1455,
-            "mae": 13.6728,
-            "rmse": 17.6846,
-            "winner_accuracy": 0.7663,
-            "bias": 4.2621
+            "games": 1754,
+            "mae": 13.6407,
+            "rmse": 17.6016,
+            "winner_accuracy": 0.7697,
+            "bias": 4.2685
           },
           "anchored_ridge8": {
-            "games": 1455,
-            "mae": 12.1539,
-            "rmse": 15.602,
-            "winner_accuracy": 0.778,
-            "bias": 3.302
+            "games": 1754,
+            "mae": 12.0891,
+            "rmse": 15.5008,
+            "winner_accuracy": 0.7822,
+            "bias": 3.2286
           }
         }
       },
@@ -780,11 +822,53 @@
           "games_before_day": 2206,
           "latest_used_training_day": "2026-12-13",
           "d1_targets": 13
+        },
+        {
+          "target_day": "2026-12-15",
+          "games_before_day": 2224,
+          "latest_used_training_day": "2026-12-14",
+          "d1_targets": 25
+        },
+        {
+          "target_day": "2026-12-16",
+          "games_before_day": 2255,
+          "latest_used_training_day": "2026-12-15",
+          "d1_targets": 40
+        },
+        {
+          "target_day": "2026-12-17",
+          "games_before_day": 2303,
+          "latest_used_training_day": "2026-12-16",
+          "d1_targets": 29
+        },
+        {
+          "target_day": "2026-12-18",
+          "games_before_day": 2338,
+          "latest_used_training_day": "2026-12-17",
+          "d1_targets": 26
+        },
+        {
+          "target_day": "2026-12-19",
+          "games_before_day": 2366,
+          "latest_used_training_day": "2026-12-18",
+          "d1_targets": 71
+        },
+        {
+          "target_day": "2026-12-20",
+          "games_before_day": 2444,
+          "latest_used_training_day": "2026-12-19",
+          "d1_targets": 73
+        },
+        {
+          "target_day": "2026-12-21",
+          "games_before_day": 2525,
+          "latest_used_training_day": "2026-12-20",
+          "d1_targets": 36
         }
       ],
       "snapshot_source": "saved 2025-26 and 2026-27 ESPN game-result archives",
       "first_eval_date": "2026-11-01",
-      "last_eval_date": "2026-12-14",
+      "last_eval_date": "2026-12-21",
       "Illinois_diagnostic": {
         "team_id": "356",
         "preseason_rating": 14.27,
@@ -806,13 +890,13 @@
         "These 2026-27 results are an exploratory sample; hold out future unseen games for final selection.",
         "No production coefficients, model ratings or original first forecasts were changed."
       ],
-      "delta_mae_anchor_minus_legacy": -1.3047,
-      "fresh_espn_final_game_ids": 579,
-      "new_espn_final_game_ids_not_in_saved_archive": 0,
+      "delta_mae_anchor_minus_legacy": -1.3611,
+      "fresh_espn_final_game_ids": 602,
+      "new_espn_final_game_ids_not_in_saved_archive": 9,
       "fresh_scoreboard_days_retrieved": 14,
       "current_archive_provenance": "saved current-season archive supplemented with live ESPN scoreboard finals",
-      "saved_ratings_snapshot_date": "2026-12-15",
-      "saved_ratings_updated_utc": "2026-12-15T10:12:51.246474+00:00"
+      "saved_ratings_snapshot_date": "2026-12-21",
+      "saved_ratings_updated_utc": "2026-12-21T21:12:44.373362+00:00"
     }
   }
 }
