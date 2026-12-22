@@ -1,12 +1,12 @@
 {
   "version": 209,
   "model_id": "cross_division_v209_experimental_v1",
-  "as_of_utc": "2026-12-22T03:56:29.492133+00:00",
+  "as_of_utc": "2026-12-22T17:58:49.548278+00:00",
   "status": "EXPERIMENTAL_CROSS_DIVISION_NOT_OFFICIAL",
   "public_d1_ratings_modified": false,
   "new_pregame_pairs": 0,
   "saved_pregame_pairs": 911,
-  "new_completed_results": 14,
+  "new_completed_results": 0,
   "overall": {
     "completed_paired_games": 860,
     "margin_mae": 15.673,
