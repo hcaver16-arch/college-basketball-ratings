@@ -1,63 +1,41 @@
 {
   "version": 226,
   "season": "2026-27",
-  "checked_at_utc": "2026-12-21T16:14:11+00:00",
+  "checked_at_utc": "2026-12-22T00:59:59+00:00",
   "status": "ok",
   "divisions": {
     "mens": {
       "status": "ok",
       "games_seen": 329,
-      "upcoming_12h": 63,
-      "upcoming_3h": 13,
-      "verified_d1_upcoming_12h": 48,
-      "forecast_eligible_d1_upcoming_12h": 47,
-      "expected_transition_holds_upcoming_12h": 1,
-      "expected_forecast_holds": [
-        {
-          "game_id": "401922257",
-          "home_id": "2453",
-          "away_id": "2697",
-          "matchup": "West Florida Argonauts @ North Alabama Lions",
-          "held_team_ids": [
-            "2697"
-          ],
-          "reason": "V227_MANUAL_HOLD_PENDING_VALIDATION"
-        }
-      ],
-      "excluded_non_d1_upcoming_12h": 15,
+      "upcoming_12h": 14,
+      "upcoming_3h": 14,
+      "verified_d1_upcoming_12h": 10,
+      "forecast_eligible_d1_upcoming_12h": 10,
+      "expected_transition_holds_upcoming_12h": 0,
+      "expected_forecast_holds": [],
+      "excluded_non_d1_upcoming_12h": 4,
       "d1_classification_available": true,
-      "official_forecasts_total": 2588,
-      "final_results_total": 2447,
+      "official_forecasts_total": 2600,
+      "final_results_total": 2469,
       "results_waiting_for_next_archive": 0,
-      "archive_as_of_utc": "2026-12-21T07:50:33+00:00",
+      "archive_as_of_utc": "2026-12-22T00:25:41+00:00",
       "issues": []
     },
     "womens": {
       "status": "ok",
       "games_seen": 284,
-      "upcoming_12h": 49,
-      "upcoming_3h": 25,
-      "verified_d1_upcoming_12h": 44,
-      "forecast_eligible_d1_upcoming_12h": 43,
-      "expected_transition_holds_upcoming_12h": 1,
-      "expected_forecast_holds": [
-        {
-          "game_id": "401913909",
-          "home_id": "2697",
-          "away_id": "2453",
-          "matchup": "North Alabama Lions @ West Florida Argonauts",
-          "held_team_ids": [
-            "2697"
-          ],
-          "reason": "V227_MANUAL_HOLD_PENDING_VALIDATION"
-        }
-      ],
-      "excluded_non_d1_upcoming_12h": 5,
+      "upcoming_12h": 2,
+      "upcoming_3h": 2,
+      "verified_d1_upcoming_12h": 1,
+      "forecast_eligible_d1_upcoming_12h": 1,
+      "expected_transition_holds_upcoming_12h": 0,
+      "expected_forecast_holds": [],
+      "excluded_non_d1_upcoming_12h": 1,
       "d1_classification_available": true,
-      "official_forecasts_total": 2489,
-      "final_results_total": 2391,
+      "official_forecasts_total": 2495,
+      "final_results_total": 2431,
       "results_waiting_for_next_archive": 0,
-      "archive_as_of_utc": "2026-12-21T07:50:33+00:00",
+      "archive_as_of_utc": "2026-12-22T00:25:41+00:00",
       "issues": []
     }
   },
