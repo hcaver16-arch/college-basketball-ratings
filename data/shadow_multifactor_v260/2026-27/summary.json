@@ -2,7 +2,7 @@
   "version": 260,
   "model_id": "multifactor_shadow_v260",
   "mode": "INDEPENDENT_RESEARCH_SHADOW",
-  "generated_utc": "2026-12-23T20:43:18Z",
+  "generated_utc": "2026-12-24T03:16:22Z",
   "season": "2026-27",
   "coefficients_untrained_and_frozen": {
     "ridge": 8.0,
@@ -57,7 +57,7 @@
       ],
       "coaching_source": {
         "status": "not_verified",
-        "observed_at_utc": "2026-12-23T20:43:18.497695+00:00",
+        "observed_at_utc": "2026-12-24T03:16:22.889791+00:00",
         "seasons": [
           {
             "season": 2026,
@@ -81,7 +81,7 @@
       },
       "events_discovered": 162,
       "new_immutable_forecasts": 0,
-      "new_final_results": 15
+      "new_final_results": 7
     },
     "womens": {
       "official_source_utc": "2026-12-23T19:12:42Z",
@@ -123,7 +123,7 @@
       ],
       "coaching_source": {
         "status": "not_verified",
-        "observed_at_utc": "2026-12-23T20:43:18.497695+00:00",
+        "observed_at_utc": "2026-12-24T03:16:22.889791+00:00",
         "seasons": [
           {
             "season": 2026,
@@ -147,30 +147,30 @@
       },
       "events_discovered": 97,
       "new_immutable_forecasts": 0,
-      "new_final_results": 6
+      "new_final_results": 0
     }
   },
   "total_immutable_forecasts": 2196,
-  "total_final_results": 2186,
+  "total_final_results": 2193,
   "comparison_with_immutable_official_forecasts": {
     "mens": {
       "shadow_all_locked_games": {
-        "games": 1084,
-        "mae": 10.0246,
-        "signed_bias": 1.897,
-        "winner_accuracy": 0.7463
+        "games": 1091,
+        "mae": 10.0096,
+        "signed_bias": 1.8603,
+        "winner_accuracy": 0.7479
       },
       "same_game_paired_shadow": {
-        "games": 1084,
-        "mae": 10.0246,
-        "signed_bias": 1.897,
-        "winner_accuracy": 0.7463
+        "games": 1091,
+        "mae": 10.0096,
+        "signed_bias": 1.8603,
+        "winner_accuracy": 0.7479
       },
       "same_game_paired_official": {
-        "games": 1084,
-        "mae": 11.3297,
-        "signed_bias": 3.8215,
-        "winner_accuracy": 0.7343
+        "games": 1091,
+        "mae": 11.3261,
+        "signed_bias": 3.7806,
+        "winner_accuracy": 0.7342
       },
       "informative_only_note": "Small early samples are observational; do not select model parameters on these results."
     },
