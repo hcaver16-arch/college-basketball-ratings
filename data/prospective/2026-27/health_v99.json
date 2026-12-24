@@ -1,7 +1,7 @@
 {
   "version": 226,
   "season": "2026-27",
-  "checked_at_utc": "2026-12-24T06:44:16+00:00",
+  "checked_at_utc": "2026-12-24T19:15:05+00:00",
   "status": "ok",
   "divisions": {
     "mens": {
@@ -16,9 +16,9 @@
       "excluded_non_d1_upcoming_12h": 0,
       "d1_classification_available": true,
       "official_forecasts_total": 2609,
-      "final_results_total": 2600,
+      "final_results_total": 2604,
       "results_waiting_for_next_archive": 0,
-      "archive_as_of_utc": "2026-12-24T01:50:58+00:00",
+      "archive_as_of_utc": "2026-12-24T18:56:10+00:00",
       "issues": []
     },
     "womens": {
@@ -35,7 +35,7 @@
       "official_forecasts_total": 2495,
       "final_results_total": 2486,
       "results_waiting_for_next_archive": 0,
-      "archive_as_of_utc": "2026-12-24T01:50:58+00:00",
+      "archive_as_of_utc": "2026-12-24T18:56:10+00:00",
       "issues": []
     }
   },
