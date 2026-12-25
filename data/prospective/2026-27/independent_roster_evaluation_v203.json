@@ -1,14 +1,14 @@
 {
   "version": 203,
   "season": "2026-27",
-  "as_of_utc": "2026-12-23T19:19:06.222150Z",
+  "as_of_utc": "2026-12-25T19:01:47.158708Z",
   "status": "PROSPECTIVE_RESEARCH_ONLY_NOT_DEPLOYED",
   "production_model_modified": false,
   "published_pregame_forecasts_unchanged": true,
   "baseline_source": "immutable V97 official_saved_v97 forecasts",
   "source_errors": null,
-  "source_checked_utc": "2026-12-21T19:23:57.069458Z",
-  "source_sha256": "eeb22c4d69730405659c1e9a33575a6adb74b637324210a7c069fdb01181aa7f",
+  "source_checked_utc": "2026-12-24T16:48:34.848043Z",
+  "source_sha256": "c0cc7e87c30e6780463988d890803d85bc6f330b1fb8f7f1a7f9c7d2012da33d",
   "teams_audited": {
     "127": {
       "team_id": "127",
@@ -465,8 +465,7 @@
   "new_pairs": 0,
   "total_pairs": 2,
   "skipped": {
-    "invalid_evidence_or_pregame_timing": 2599,
-    "baseline_prediction_not_fresh_no_backfill": 8
+    "invalid_evidence_or_pregame_timing": 2607
   },
   "paired_results": {
     "mens": {
@@ -488,18 +487,9 @@
   "matchup_readiness": {
     "source": "V97 first official pregame forecast journal, future start times only",
     "counts": {
-      "upcoming_locked_mens_baselines": 8,
-      "exactly_one_team_qualified": 1,
-      "neither_team_qualified": 7,
-      "upcoming_opponents_missing_qualification": 1
+      "upcoming_opponents_missing_qualification": 0
     },
-    "opponents_to_prioritize": [
-      {
-        "team_id": "46",
-        "team": "Georgetown Hoyas",
-        "upcoming_one_sided_games": 1
-      }
-    ],
+    "opponents_to_prioritize": [],
     "note": "Unqualified opponents are priorities for independent verification, not automatic exemptions. Archived baselines that predate evidence cannot be used for V203 pairing."
   },
   "limitations": [
