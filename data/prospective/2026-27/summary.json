@@ -1,21 +1,21 @@
 {
   "version": 97,
   "season": "2026-27",
-  "as_of_utc": "2026-12-25T01:44:45Z",
+  "as_of_utc": "2026-12-25T08:54:54Z",
   "counts": {
     "immutable_forecasts": 9426,
     "final_results": 5090
   },
   "today": {
     "mens": {
-      "games_seen": 97,
+      "games_seen": 14,
       "forecasts_created": 0,
       "results_added": 0,
       "official_ratings": "available",
       "experimental_ratings": "available"
     },
     "womens": {
-      "games_seen": 43,
+      "games_seen": 8,
       "forecasts_created": 0,
       "results_added": 0,
       "official_ratings": "available",
