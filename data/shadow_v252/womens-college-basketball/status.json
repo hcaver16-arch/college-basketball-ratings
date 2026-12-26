@@ -1,20 +1,20 @@
 {
   "version": 252,
   "division": "womens-college-basketball",
-  "updated_utc": "2026-12-25T18:54:58.445911+00:00",
+  "updated_utc": "2026-12-26T17:47:49.347306+00:00",
   "status": "RESEARCH_ONLY_NOT_DEPLOYED",
-  "locked_first_shadow_forecasts": 1381,
-  "new_pre_tip_shadow_forecasts": 14,
+  "locked_first_shadow_forecasts": 1500,
+  "new_pre_tip_shadow_forecasts": 119,
   "new_capture_diagnostics": {
-    "already_shadow_locked": 1367,
+    "already_shadow_locked": 1381,
     "official_lock_too_old": 0,
     "not_pre_tip": 1661,
     "rating_snapshot_mismatch": 0,
     "unrated_matchup": 0,
     "invalid_official_forecast": 0,
     "stale_rating_snapshot": false,
-    "fresh_eligible_official_locks": 14,
-    "captured": 14
+    "fresh_eligible_official_locks": 119,
+    "captured": 119
   },
   "evaluated_games": 791,
   "primary_d1_evaluated_games": 728,

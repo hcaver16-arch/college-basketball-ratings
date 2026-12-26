@@ -1,20 +1,20 @@
 {
   "version": 252,
   "division": "mens-college-basketball",
-  "updated_utc": "2026-12-25T18:54:58.445911+00:00",
+  "updated_utc": "2026-12-26T17:47:49.347306+00:00",
   "status": "RESEARCH_ONLY_NOT_DEPLOYED",
-  "locked_first_shadow_forecasts": 1514,
-  "new_pre_tip_shadow_forecasts": 19,
+  "locked_first_shadow_forecasts": 1658,
+  "new_pre_tip_shadow_forecasts": 144,
   "new_capture_diagnostics": {
-    "already_shadow_locked": 1495,
+    "already_shadow_locked": 1514,
     "official_lock_too_old": 0,
     "not_pre_tip": 1666,
     "rating_snapshot_mismatch": 0,
     "unrated_matchup": 0,
     "invalid_official_forecast": 0,
     "stale_rating_snapshot": false,
-    "fresh_eligible_official_locks": 19,
-    "captured": 19
+    "fresh_eligible_official_locks": 144,
+    "captured": 144
   },
   "evaluated_games": 928,
   "primary_d1_evaluated_games": 806,
