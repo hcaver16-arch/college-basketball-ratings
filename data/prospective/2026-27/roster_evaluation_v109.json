@@ -1,7 +1,7 @@
 {
   "version": 109,
   "season": "2026-27",
-  "generated_at_utc": "2026-12-25T18:50:07.788303Z",
+  "generated_at_utc": "2026-12-26T17:44:28.491469Z",
   "status": "PROSPECTIVE_PAIRED_RESEARCH_ONLY",
   "production_modified": false,
   "baseline_source": "V97 official_saved_v97 pregame forecast archive",
@@ -15,7 +15,8 @@
   ],
   "roster_errors": {},
   "skipped_new_pairs": {
-    "invalid_or_late_forecast": 2615
+    "invalid_or_late_forecast": 2615,
+    "not_contemporaneous_or_roster_postdates_forecast": 6
   },
   "new_pairs": 0,
   "total_pairs": 2489,
