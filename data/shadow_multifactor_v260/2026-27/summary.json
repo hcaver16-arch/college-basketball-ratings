@@ -2,7 +2,7 @@
   "version": 260,
   "model_id": "multifactor_shadow_v260",
   "mode": "INDEPENDENT_RESEARCH_SHADOW",
-  "generated_utc": "2026-12-25T20:34:22Z",
+  "generated_utc": "2026-12-26T03:01:44Z",
   "season": "2026-27",
   "coefficients_untrained_and_frozen": {
     "ridge": 8.0,
@@ -57,7 +57,7 @@
       ],
       "coaching_source": {
         "status": "not_verified",
-        "observed_at_utc": "2026-12-25T20:34:22.814079+00:00",
+        "observed_at_utc": "2026-12-26T03:01:44.293718+00:00",
         "seasons": [
           {
             "season": 2026,
@@ -123,7 +123,7 @@
       ],
       "coaching_source": {
         "status": "not_verified",
-        "observed_at_utc": "2026-12-25T20:34:22.814079+00:00",
+        "observed_at_utc": "2026-12-26T03:01:44.293718+00:00",
         "seasons": [
           {
             "season": 2026,
@@ -146,11 +146,11 @@
         "warning": "Coach ID continuity is not coach quality. Assistants, anonymous roles and ambiguous entries are excluded."
       },
       "events_discovered": 8,
-      "new_immutable_forecasts": 0,
+      "new_immutable_forecasts": 2,
       "new_final_results": 0
     }
   },
-  "total_immutable_forecasts": 2196,
+  "total_immutable_forecasts": 2198,
   "total_final_results": 2194,
   "comparison_with_immutable_official_forecasts": {
     "mens": {
