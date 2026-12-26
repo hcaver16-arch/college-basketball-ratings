@@ -2,7 +2,7 @@
   "version": 260,
   "model_id": "multifactor_shadow_v260",
   "mode": "INDEPENDENT_RESEARCH_SHADOW",
-  "generated_utc": "2026-12-26T03:01:44Z",
+  "generated_utc": "2026-12-26T19:26:04Z",
   "season": "2026-27",
   "coefficients_untrained_and_frozen": {
     "ridge": 8.0,
@@ -18,15 +18,15 @@
   },
   "divisions": {
     "mens": {
-      "official_source_utc": "2026-12-25T18:53:58Z",
-      "official_source_hash": "f7a616b66d919a93b0abc67c4a78c28fc00e965fe38648f7bfd27a0ff460d27a",
+      "official_source_utc": "2026-12-26T17:46:51Z",
+      "official_source_hash": "f06d4f3e165819887f52b7a027670b7ff419a2cee841c52fe75b2a4363f289df",
       "model_id": "multifactor_shadow_v260",
-      "input_sha256": "87996df52199884ea278cfe147134681ebd09d511eb2f98cbb4ce8462c4cde71",
+      "input_sha256": "1f40b0680edab665d5a724b2078198fc0fba8868447d8966973397518ea50fde",
       "source_sha256": {
-        "saved_ratings": "f7a616b66d919a93b0abc67c4a78c28fc00e965fe38648f7bfd27a0ff460d27a",
-        "saved_ratings_status": "dfd4385c2ad0e75e60cdfb88df9e03d44d122cea55afa3897220e148194cbae0",
-        "current_scores": "a99f0dbc33cc427a9e13a6d9fefe2012c956e529e70a1c5b696c57770e523ab9",
-        "current_players": "773c89c0e34731737ff53f7432ec2811b0fa9645d460233953daab93cc3e4556",
+        "saved_ratings": "f06d4f3e165819887f52b7a027670b7ff419a2cee841c52fe75b2a4363f289df",
+        "saved_ratings_status": "55e8d4d5eeaee47746cea850202cbebd2b1c0ee05654ade1ace3816de542f9fc",
+        "current_scores": "6b35041eb3ae4f050ef51cc91c638ee8cae7f6adfd922bae40d1f15cd9e0f713",
+        "current_players": "a456ecaba3042fe94ac1e35ac652b253e4b0ce2c2a6f5ea95c1eef3de511b37a",
         "current_player_coverage": "6768fef4f7dcebc68b69dfe0c6cbce52d8802fdd7c2318b05346815a1ce55723",
         "current_roster": "f8dc4173591f9fca80a784dd301cdd1b82b07c44cd4a26e8bc0cc66694a3aa90",
         "previous_stats": "f624ded86a33ad96a9428e3f3229ae28c0e261c7d5fd24369019c2344ec6b1eb",
@@ -57,7 +57,7 @@
       ],
       "coaching_source": {
         "status": "not_verified",
-        "observed_at_utc": "2026-12-26T03:01:44.293718+00:00",
+        "observed_at_utc": "2026-12-26T19:26:04.884383+00:00",
         "seasons": [
           {
             "season": 2026,
@@ -79,20 +79,20 @@
         "qualified_teams": 0,
         "warning": "Coach ID continuity is not coach quality. Assistants, anonymous roles and ambiguous entries are excluded."
       },
-      "events_discovered": 14,
+      "events_discovered": 40,
       "new_immutable_forecasts": 0,
       "new_final_results": 0
     },
     "womens": {
-      "official_source_utc": "2026-12-25T18:53:59Z",
-      "official_source_hash": "4f877f923a41c807e505e184242c6e2c31b13575aa2f4f014f63576cdc783146",
+      "official_source_utc": "2026-12-26T17:46:52Z",
+      "official_source_hash": "9689784dda77a4e5bc8dc73c9284caf1ccc76cb1c499d2bdf2ac03e72d0969dc",
       "model_id": "multifactor_shadow_v260",
-      "input_sha256": "a93f0d2fe5dc78d9eaf88c7805d76fb0bb7c73a8b1efa908b40a5a35f54f3392",
+      "input_sha256": "89f02c58ba8afeca8ceebce36158f5a7818c1b091859bd40590ce40c025c1dad",
       "source_sha256": {
-        "saved_ratings": "4f877f923a41c807e505e184242c6e2c31b13575aa2f4f014f63576cdc783146",
-        "saved_ratings_status": "1144f7d054fba46411b5843a733c2368e2f9379dc61f22058e91026d73329b9e",
-        "current_scores": "388cec1a446cc76868041095f1509355473b7859866a8343b39d3a2c804222a1",
-        "current_players": "37150c126080c7c6b5886ac3bd42f9b696ae7a695707116e418056a043f0c809",
+        "saved_ratings": "9689784dda77a4e5bc8dc73c9284caf1ccc76cb1c499d2bdf2ac03e72d0969dc",
+        "saved_ratings_status": "d2ce2e13bad3c8899ca677926da04ea7a4e596e6e5ed3e0dce7c7bc80563fbb3",
+        "current_scores": "f6fccdfba7e4ceed1436420eec7ac686510cedcda3ba821b4ae1fbb56346357c",
+        "current_players": "2dfe5d4a613109d4394a4904663ebe4063882160e429ffc00f929b2876e5854e",
         "current_player_coverage": "5d87a20f6d84b0f587a48b5873c2abc66f7702bc9d4133ff85c7ba86b600cb5f",
         "current_roster": "18e5140f8e549b82aa2c3fdcda44025f3cdf7ca5dd9e831dd921b51f809bdcbb",
         "previous_stats": "6129bf6d06580ec3189253460802e2316cec49324960dc3ad4b5ccdf75450bf9",
@@ -123,7 +123,7 @@
       ],
       "coaching_source": {
         "status": "not_verified",
-        "observed_at_utc": "2026-12-26T03:01:44.293718+00:00",
+        "observed_at_utc": "2026-12-26T19:26:04.884383+00:00",
         "seasons": [
           {
             "season": 2026,
@@ -145,8 +145,8 @@
         "qualified_teams": 0,
         "warning": "Coach ID continuity is not coach quality. Assistants, anonymous roles and ambiguous entries are excluded."
       },
-      "events_discovered": 8,
-      "new_immutable_forecasts": 2,
+      "events_discovered": 34,
+      "new_immutable_forecasts": 0,
       "new_final_results": 0
     }
   },
