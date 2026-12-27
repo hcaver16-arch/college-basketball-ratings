@@ -1,6 +1,6 @@
 {
   "version": 235,
-  "asof_utc": "2026-12-27T18:13:07Z",
+  "asof_utc": "2026-12-27T22:37:21Z",
   "mode": "track",
   "status": "RESEARCH_ONLY_NOT_DEPLOYED",
   "divisions": {
@@ -27,7 +27,7 @@
           "qualified_roster_evidence": true
         }
       },
-      "new_pregame_pairs": 1,
+      "new_pregame_pairs": 0,
       "scope": "IMMUTABLE_PROSPECTIVE_ONLY_NEW_GAMES",
       "prospective": {
         "matched_games": 486,
@@ -80,38 +80,38 @@
         "qualified_d1_median_abs_rank_change": 1.0,
         "qualified_d1_rank_shift_gt_5": 6
       },
-      "new_pregame_pairs": 5,
+      "new_pregame_pairs": 0,
       "scope": "IMMUTABLE_PROSPECTIVE_ONLY_NEW_GAMES",
       "prospective": {
-        "matched_games": 553,
-        "informative_model_disagreement_games": 433,
+        "matched_games": 554,
+        "informative_model_disagreement_games": 434,
         "official_preseason_only": {
-          "games": 553,
-          "mae": 12.7671,
-          "rmse": 16.1912,
-          "winner_accuracy": 0.7288,
-          "signed_bias": 3.1234
+          "games": 554,
+          "mae": 12.8414,
+          "rmse": 16.3379,
+          "winner_accuracy": 0.7292,
+          "signed_bias": 3.215
         },
         "experimental_roster_preseason": {
-          "games": 553,
-          "mae": 12.7314,
-          "rmse": 16.1411,
-          "winner_accuracy": 0.7269,
-          "signed_bias": 3.1026
+          "games": 554,
+          "mae": 12.8048,
+          "rmse": 16.2855,
+          "winner_accuracy": 0.7274,
+          "signed_bias": 3.1934
         },
         "informative_only_baseline": {
-          "games": 433,
-          "mae": 12.7827,
-          "rmse": 16.1671,
-          "winner_accuracy": 0.7252,
-          "signed_bias": 2.9125
+          "games": 434,
+          "mae": 12.8775,
+          "rmse": 16.3544,
+          "winner_accuracy": 0.7258,
+          "signed_bias": 3.03
         },
         "informative_only_roster": {
-          "games": 433,
-          "mae": 12.7378,
-          "rmse": 16.1029,
-          "winner_accuracy": 0.7229,
-          "signed_bias": 2.8854
+          "games": 434,
+          "mae": 12.8315,
+          "rmse": 16.2875,
+          "winner_accuracy": 0.7235,
+          "signed_bias": 3.0019
         },
         "status": "EXPLORATORY_MINIMUM_NOT_INDEPENDENT_VALIDATION"
       },
