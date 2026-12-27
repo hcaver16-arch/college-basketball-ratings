@@ -1,6 +1,6 @@
 {
   "version": 235,
-  "asof_utc": "2026-12-26T22:21:53Z",
+  "asof_utc": "2026-12-27T18:13:07Z",
   "mode": "track",
   "status": "RESEARCH_ONLY_NOT_DEPLOYED",
   "divisions": {
@@ -27,7 +27,7 @@
           "qualified_roster_evidence": true
         }
       },
-      "new_pregame_pairs": 0,
+      "new_pregame_pairs": 1,
       "scope": "IMMUTABLE_PROSPECTIVE_ONLY_NEW_GAMES",
       "prospective": {
         "matched_games": 486,
@@ -62,7 +62,7 @@
         },
         "status": "EXPLORATORY_MINIMUM_NOT_INDEPENDENT_VALIDATION"
       },
-      "locked_first_forecasts": 487
+      "locked_first_forecasts": 488
     },
     "womens": {
       "source": {
@@ -80,7 +80,7 @@
         "qualified_d1_median_abs_rank_change": 1.0,
         "qualified_d1_rank_shift_gt_5": 6
       },
-      "new_pregame_pairs": 0,
+      "new_pregame_pairs": 5,
       "scope": "IMMUTABLE_PROSPECTIVE_ONLY_NEW_GAMES",
       "prospective": {
         "matched_games": 553,
@@ -115,7 +115,7 @@
         },
         "status": "EXPLORATORY_MINIMUM_NOT_INDEPENDENT_VALIDATION"
       },
-      "locked_first_forecasts": 555
+      "locked_first_forecasts": 560
     }
   },
   "baseline_model_id": "v235_2025_26_preseason_only",
