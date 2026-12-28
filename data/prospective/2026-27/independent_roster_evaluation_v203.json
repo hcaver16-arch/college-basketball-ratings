@@ -1,14 +1,14 @@
 {
   "version": 203,
   "season": "2026-27",
-  "as_of_utc": "2026-12-27T22:39:59.700304Z",
+  "as_of_utc": "2026-12-28T22:59:56.628913Z",
   "status": "PROSPECTIVE_RESEARCH_ONLY_NOT_DEPLOYED",
   "production_model_modified": false,
   "published_pregame_forecasts_unchanged": true,
   "baseline_source": "immutable V97 official_saved_v97 forecasts",
   "source_errors": null,
-  "source_checked_utc": "2026-12-24T16:48:34.848043Z",
-  "source_sha256": "c0cc7e87c30e6780463988d890803d85bc6f330b1fb8f7f1a7f9c7d2012da33d",
+  "source_checked_utc": "2026-12-28T20:17:18.938160Z",
+  "source_sha256": "03008eb6d747c184c35d471c4e260b32cca520efb8f5b5c2a3e9d244abab8cc6",
   "teams_audited": {
     "127": {
       "team_id": "127",
@@ -254,7 +254,7 @@
     "2633": {
       "team_id": "2633",
       "official_prior_players": 16,
-      "official_current_players": 17,
+      "official_current_players": 16,
       "matched_prior_stats": 16,
       "prior_stats_coverage_pct": 100.0,
       "current_identity_coverage_pct": 100.0,
@@ -465,8 +465,7 @@
   "new_pairs": 0,
   "total_pairs": 2,
   "skipped": {
-    "invalid_evidence_or_pregame_timing": 2611,
-    "baseline_prediction_not_fresh_no_backfill": 31
+    "invalid_evidence_or_pregame_timing": 2718
   },
   "paired_results": {
     "mens": {
@@ -488,11 +487,53 @@
   "matchup_readiness": {
     "source": "V97 first official pregame forecast journal, future start times only",
     "counts": {
-      "upcoming_locked_mens_baselines": 31,
-      "neither_team_qualified": 31,
-      "upcoming_opponents_missing_qualification": 0
+      "upcoming_locked_mens_baselines": 95,
+      "neither_team_qualified": 87,
+      "exactly_one_team_qualified": 8,
+      "upcoming_opponents_missing_qualification": 8
     },
-    "opponents_to_prioritize": [],
+    "opponents_to_prioritize": [
+      {
+        "team_id": "112358",
+        "team": "Long Island University Sharks",
+        "upcoming_one_sided_games": 1
+      },
+      {
+        "team_id": "160",
+        "team": "New Hampshire Wildcats",
+        "upcoming_one_sided_games": 1
+      },
+      {
+        "team_id": "2424",
+        "team": "New Mexico Highlands Cowboys",
+        "upcoming_one_sided_games": 1
+      },
+      {
+        "team_id": "2450",
+        "team": "Norfolk State Spartans",
+        "upcoming_one_sided_games": 1
+      },
+      {
+        "team_id": "219",
+        "team": "Pennsylvania Quakers",
+        "upcoming_one_sided_games": 1
+      },
+      {
+        "team_id": "2520",
+        "team": "Rider Broncs",
+        "upcoming_one_sided_games": 1
+      },
+      {
+        "team_id": "2535",
+        "team": "Samford Bulldogs",
+        "upcoming_one_sided_games": 1
+      },
+      {
+        "team_id": "357",
+        "team": "Texas A&M-Corpus Christi Islanders",
+        "upcoming_one_sided_games": 1
+      }
+    ],
     "note": "Unqualified opponents are priorities for independent verification, not automatic exemptions. Archived baselines that predate evidence cannot be used for V203 pairing."
   },
   "limitations": [
