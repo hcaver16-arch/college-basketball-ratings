@@ -1,7 +1,7 @@
 {
   "version": 203,
   "season": "2026-27",
-  "as_of_utc": "2026-12-28T22:59:56.628913Z",
+  "as_of_utc": "2026-12-29T20:29:06.353883Z",
   "status": "PROSPECTIVE_RESEARCH_ONLY_NOT_DEPLOYED",
   "production_model_modified": false,
   "published_pregame_forecasts_unchanged": true,
@@ -465,7 +465,8 @@
   "new_pairs": 0,
   "total_pairs": 2,
   "skipped": {
-    "invalid_evidence_or_pregame_timing": 2718
+    "invalid_evidence_or_pregame_timing": 2718,
+    "baseline_prediction_not_fresh_no_backfill": 47
   },
   "paired_results": {
     "mens": {
@@ -487,12 +488,17 @@
   "matchup_readiness": {
     "source": "V97 first official pregame forecast journal, future start times only",
     "counts": {
-      "upcoming_locked_mens_baselines": 95,
-      "neither_team_qualified": 87,
+      "upcoming_locked_mens_baselines": 114,
+      "neither_team_qualified": 106,
       "exactly_one_team_qualified": 8,
       "upcoming_opponents_missing_qualification": 8
     },
     "opponents_to_prioritize": [
+      {
+        "team_id": "25",
+        "team": "California Golden Bears",
+        "upcoming_one_sided_games": 1
+      },
       {
         "team_id": "112358",
         "team": "Long Island University Sharks",
@@ -526,11 +532,6 @@
       {
         "team_id": "2535",
         "team": "Samford Bulldogs",
-        "upcoming_one_sided_games": 1
-      },
-      {
-        "team_id": "357",
-        "team": "Texas A&M-Corpus Christi Islanders",
         "upcoming_one_sided_games": 1
       }
     ],
