@@ -1,63 +1,41 @@
 {
   "version": 226,
   "season": "2026-27",
-  "checked_at_utc": "2026-12-28T22:59:15+00:00",
+  "checked_at_utc": "2026-12-29T07:40:29+00:00",
   "status": "ok",
   "divisions": {
     "mens": {
       "status": "ok",
-      "games_seen": 168,
-      "upcoming_12h": 21,
-      "upcoming_3h": 17,
-      "verified_d1_upcoming_12h": 10,
-      "forecast_eligible_d1_upcoming_12h": 9,
-      "expected_transition_holds_upcoming_12h": 1,
-      "expected_forecast_holds": [
-        {
-          "game_id": "401922258",
-          "home_id": "2627",
-          "away_id": "2697",
-          "matchup": "West Florida Argonauts @ Tarleton State Texans",
-          "held_team_ids": [
-            "2697"
-          ],
-          "reason": "V227_MANUAL_HOLD_PENDING_VALIDATION"
-        }
-      ],
-      "excluded_non_d1_upcoming_12h": 11,
+      "games_seen": 215,
+      "upcoming_12h": 9,
+      "upcoming_3h": 0,
+      "verified_d1_upcoming_12h": 5,
+      "forecast_eligible_d1_upcoming_12h": 5,
+      "expected_transition_holds_upcoming_12h": 0,
+      "expected_forecast_holds": [],
+      "excluded_non_d1_upcoming_12h": 4,
       "d1_classification_available": true,
-      "official_forecasts_total": 2720,
-      "final_results_total": 2615,
+      "official_forecasts_total": 2728,
+      "final_results_total": 2626,
       "results_waiting_for_next_archive": 0,
-      "archive_as_of_utc": "2026-12-28T22:42:20+00:00",
+      "archive_as_of_utc": "2026-12-29T02:20:08+00:00",
       "issues": []
     },
     "womens": {
       "status": "ok",
-      "games_seen": 136,
-      "upcoming_12h": 16,
-      "upcoming_3h": 15,
-      "verified_d1_upcoming_12h": 12,
-      "forecast_eligible_d1_upcoming_12h": 11,
-      "expected_transition_holds_upcoming_12h": 1,
-      "expected_forecast_holds": [
-        {
-          "game_id": "401913910",
-          "home_id": "2697",
-          "away_id": "250",
-          "matchup": "UT Arlington Mavericks @ West Florida Argonauts",
-          "held_team_ids": [
-            "2697"
-          ],
-          "reason": "V227_MANUAL_HOLD_PENDING_VALIDATION"
-        }
-      ],
-      "excluded_non_d1_upcoming_12h": 4,
+      "games_seen": 207,
+      "upcoming_12h": 10,
+      "upcoming_3h": 0,
+      "verified_d1_upcoming_12h": 4,
+      "forecast_eligible_d1_upcoming_12h": 4,
+      "expected_transition_holds_upcoming_12h": 0,
+      "expected_forecast_holds": [],
+      "excluded_non_d1_upcoming_12h": 6,
       "d1_classification_available": true,
-      "official_forecasts_total": 2560,
-      "final_results_total": 2498,
+      "official_forecasts_total": 2570,
+      "final_results_total": 2512,
       "results_waiting_for_next_archive": 0,
-      "archive_as_of_utc": "2026-12-28T22:42:20+00:00",
+      "archive_as_of_utc": "2026-12-29T02:20:08+00:00",
       "issues": []
     }
   },
