@@ -1,6 +1,6 @@
 {
   "version": 233,
-  "generated_utc": "2026-12-29T09:58:40.849232+00:00",
+  "generated_utc": "2026-12-29T17:54:53.094211+00:00",
   "status": "PROSPECTIVE_PAIRED_RESEARCH_ONLY",
   "model_ids": {
     "official": "official_saved_v97",
@@ -8,7 +8,7 @@
   },
   "max_lock_gap_hours": 6,
   "lock_integrity_checks": {
-    "paired_ever_locked": 4594,
+    "paired_ever_locked": 4595,
     "late_or_invalid_time": 0,
     "different_lock_windows": 126,
     "missing_valid_score": 0,
