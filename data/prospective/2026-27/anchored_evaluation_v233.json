@@ -1,6 +1,6 @@
 {
   "version": 233,
-  "generated_utc": "2026-12-30T03:43:28.689984+00:00",
+  "generated_utc": "2026-12-30T11:46:39.536077+00:00",
   "status": "PROSPECTIVE_PAIRED_RESEARCH_ONLY",
   "model_ids": {
     "official": "official_saved_v97",
@@ -8,7 +8,7 @@
   },
   "max_lock_gap_hours": 6,
   "lock_integrity_checks": {
-    "paired_ever_locked": 4669,
+    "paired_ever_locked": 4710,
     "late_or_invalid_time": 0,
     "different_lock_windows": 126,
     "missing_valid_score": 0,
@@ -16,40 +16,40 @@
   },
   "divisions": {
     "mens": {
-      "paired_graded_games": 2244,
-      "informative_grades": 2210,
+      "paired_graded_games": 2258,
+      "informative_grades": 2224,
       "forecast_tolerance_for_information": 0.05,
       "same_fixtures": true,
       "baseline": {
-        "games": 2244,
-        "mae": 14.4642,
-        "rmse": 19.3253,
-        "winner_accuracy": 0.7652,
-        "bias": 7.7578
+        "games": 2258,
+        "mae": 14.471,
+        "rmse": 19.3338,
+        "winner_accuracy": 0.7653,
+        "bias": 7.7949
       },
       "anchored": {
-        "games": 2244,
-        "mae": 13.284,
-        "rmse": 17.6948,
-        "winner_accuracy": 0.7718,
-        "bias": 6.1765
+        "games": 2258,
+        "mae": 13.2863,
+        "rmse": 17.6973,
+        "winner_accuracy": 0.7724,
+        "bias": 6.205
       },
       "informative_only_baseline": {
-        "games": 2210,
-        "mae": 14.4966,
-        "rmse": 19.3636,
-        "winner_accuracy": 0.767,
-        "bias": 7.7578
+        "games": 2224,
+        "mae": 14.5033,
+        "rmse": 19.3719,
+        "winner_accuracy": 0.7671,
+        "bias": 7.7955
       },
       "informative_only_anchored": {
-        "games": 2210,
-        "mae": 13.2981,
-        "rmse": 17.7104,
-        "winner_accuracy": 0.7738,
-        "bias": 6.1521
+        "games": 2224,
+        "mae": 13.3004,
+        "rmse": 17.7127,
+        "winner_accuracy": 0.7743,
+        "bias": 6.1812
       },
       "status": "RESEARCH_SAMPLE_REVIEW_REQUIRED",
-      "informative_anchor_minus_baseline_mae": -1.1985
+      "informative_anchor_minus_baseline_mae": -1.2029
     },
     "womens": {
       "paired_graded_games": 2097,
