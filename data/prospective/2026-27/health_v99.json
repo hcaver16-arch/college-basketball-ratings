@@ -1,41 +1,63 @@
 {
   "version": 226,
   "season": "2026-27",
-  "checked_at_utc": "2026-12-31T07:22:40+00:00",
+  "checked_at_utc": "2026-12-31T20:13:33+00:00",
   "status": "ok",
   "divisions": {
     "mens": {
       "status": "ok",
       "games_seen": 368,
-      "upcoming_12h": 16,
-      "upcoming_3h": 0,
-      "verified_d1_upcoming_12h": 11,
-      "forecast_eligible_d1_upcoming_12h": 11,
-      "expected_transition_holds_upcoming_12h": 0,
-      "expected_forecast_holds": [],
-      "excluded_non_d1_upcoming_12h": 5,
+      "upcoming_12h": 27,
+      "upcoming_3h": 21,
+      "verified_d1_upcoming_12h": 26,
+      "forecast_eligible_d1_upcoming_12h": 25,
+      "expected_transition_holds_upcoming_12h": 1,
+      "expected_forecast_holds": [
+        {
+          "game_id": "401922259",
+          "home_id": "2697",
+          "away_id": "2198",
+          "matchup": "Eastern Kentucky Colonels @ West Florida Argonauts",
+          "held_team_ids": [
+            "2697"
+          ],
+          "reason": "V227_MANUAL_HOLD_PENDING_VALIDATION"
+        }
+      ],
+      "excluded_non_d1_upcoming_12h": 1,
       "d1_classification_available": true,
       "official_forecasts_total": 2826,
-      "final_results_total": 2761,
+      "final_results_total": 2765,
       "results_waiting_for_next_archive": 0,
-      "archive_as_of_utc": "2026-12-31T07:18:26+00:00",
+      "archive_as_of_utc": "2026-12-31T19:58:52+00:00",
       "issues": []
     },
     "womens": {
       "status": "ok",
       "games_seen": 341,
-      "upcoming_12h": 31,
-      "upcoming_3h": 0,
-      "verified_d1_upcoming_12h": 31,
-      "forecast_eligible_d1_upcoming_12h": 31,
-      "expected_transition_holds_upcoming_12h": 0,
-      "expected_forecast_holds": [],
+      "upcoming_12h": 35,
+      "upcoming_3h": 23,
+      "verified_d1_upcoming_12h": 35,
+      "forecast_eligible_d1_upcoming_12h": 34,
+      "expected_transition_holds_upcoming_12h": 1,
+      "expected_forecast_holds": [
+        {
+          "game_id": "401913911",
+          "home_id": "2198",
+          "away_id": "2697",
+          "matchup": "West Florida Argonauts @ Eastern Kentucky Colonels",
+          "held_team_ids": [
+            "2697"
+          ],
+          "reason": "V227_MANUAL_HOLD_PENDING_VALIDATION"
+        }
+      ],
       "excluded_non_d1_upcoming_12h": 0,
       "d1_classification_available": true,
       "official_forecasts_total": 2705,
-      "final_results_total": 2608,
+      "final_results_total": 2615,
       "results_waiting_for_next_archive": 0,
-      "archive_as_of_utc": "2026-12-31T07:18:26+00:00",
+      "archive_as_of_utc": "2026-12-31T19:58:52+00:00",
       "issues": []
     }
   },
