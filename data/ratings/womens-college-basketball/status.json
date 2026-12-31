@@ -1,10 +1,10 @@
 {
   "division": "womens-college-basketball",
-  "snapshot_date": "2026-12-30",
-  "updated_utc": "2026-12-30T19:47:03.048414+00:00",
+  "snapshot_date": "2026-12-31",
+  "updated_utc": "2026-12-31T20:02:48.487170+00:00",
   "historical_final_games": 6030,
-  "current_final_games": 2699,
-  "team_count": 797,
+  "current_final_games": 2767,
+  "team_count": 800,
   "method": "regularized scoring margins; 2025-26 preseason prior; no automatic roster adjustment",
   "warning": "Season-specific fitting and scale calibration remain experimental; no betting guarantee."
 }
