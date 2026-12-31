@@ -1,14 +1,14 @@
 {
   "version": 203,
   "season": "2026-27",
-  "as_of_utc": "2026-12-30T19:54:55.374386Z",
+  "as_of_utc": "2026-12-31T20:14:36.501794Z",
   "status": "PROSPECTIVE_RESEARCH_ONLY_NOT_DEPLOYED",
   "production_model_modified": false,
   "published_pregame_forecasts_unchanged": true,
   "baseline_source": "immutable V97 official_saved_v97 forecasts",
   "source_errors": null,
-  "source_checked_utc": "2026-12-28T20:17:18.938160Z",
-  "source_sha256": "03008eb6d747c184c35d471c4e260b32cca520efb8f5b5c2a3e9d244abab8cc6",
+  "source_checked_utc": "2026-12-31T17:28:40.883983Z",
+  "source_sha256": "6c2651905c4c9f202e8be6364965f473ab3156376e669cda851b64752e3f519b",
   "teams_audited": {
     "127": {
       "team_id": "127",
@@ -465,8 +465,7 @@
   "new_pairs": 0,
   "total_pairs": 2,
   "skipped": {
-    "invalid_evidence_or_pregame_timing": 2726,
-    "baseline_prediction_not_fresh_no_backfill": 85
+    "invalid_evidence_or_pregame_timing": 2824
   },
   "paired_results": {
     "mens": {
@@ -488,8 +487,8 @@
   "matchup_readiness": {
     "source": "V97 first official pregame forecast journal, future start times only",
     "counts": {
-      "upcoming_locked_mens_baselines": 85,
-      "neither_team_qualified": 83,
+      "upcoming_locked_mens_baselines": 39,
+      "neither_team_qualified": 37,
       "exactly_one_team_qualified": 2,
       "upcoming_opponents_missing_qualification": 2
     },
@@ -500,8 +499,8 @@
         "upcoming_one_sided_games": 1
       },
       {
-        "team_id": "25",
-        "team": "California Golden Bears",
+        "team_id": "2612",
+        "team": "Saint Peter's Peacocks",
         "upcoming_one_sided_games": 1
       }
     ],
