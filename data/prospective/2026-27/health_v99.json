@@ -1,63 +1,41 @@
 {
   "version": 226,
   "season": "2026-27",
-  "checked_at_utc": "2026-12-31T20:13:33+00:00",
+  "checked_at_utc": "2027-01-01T07:39:26+00:00",
   "status": "ok",
   "divisions": {
     "mens": {
       "status": "ok",
-      "games_seen": 368,
-      "upcoming_12h": 27,
-      "upcoming_3h": 21,
-      "verified_d1_upcoming_12h": 26,
-      "forecast_eligible_d1_upcoming_12h": 25,
-      "expected_transition_holds_upcoming_12h": 1,
-      "expected_forecast_holds": [
-        {
-          "game_id": "401922259",
-          "home_id": "2697",
-          "away_id": "2198",
-          "matchup": "Eastern Kentucky Colonels @ West Florida Argonauts",
-          "held_team_ids": [
-            "2697"
-          ],
-          "reason": "V227_MANUAL_HOLD_PENDING_VALIDATION"
-        }
-      ],
-      "excluded_non_d1_upcoming_12h": 1,
+      "games_seen": 357,
+      "upcoming_12h": 6,
+      "upcoming_3h": 0,
+      "verified_d1_upcoming_12h": 6,
+      "forecast_eligible_d1_upcoming_12h": 6,
+      "expected_transition_holds_upcoming_12h": 0,
+      "expected_forecast_holds": [],
+      "excluded_non_d1_upcoming_12h": 0,
       "d1_classification_available": true,
-      "official_forecasts_total": 2826,
-      "final_results_total": 2765,
+      "official_forecasts_total": 2889,
+      "final_results_total": 2802,
       "results_waiting_for_next_archive": 0,
-      "archive_as_of_utc": "2026-12-31T19:58:52+00:00",
+      "archive_as_of_utc": "2027-01-01T02:40:42+00:00",
       "issues": []
     },
     "womens": {
       "status": "ok",
-      "games_seen": 341,
-      "upcoming_12h": 35,
-      "upcoming_3h": 23,
-      "verified_d1_upcoming_12h": 35,
-      "forecast_eligible_d1_upcoming_12h": 34,
-      "expected_transition_holds_upcoming_12h": 1,
-      "expected_forecast_holds": [
-        {
-          "game_id": "401913911",
-          "home_id": "2198",
-          "away_id": "2697",
-          "matchup": "West Florida Argonauts @ Eastern Kentucky Colonels",
-          "held_team_ids": [
-            "2697"
-          ],
-          "reason": "V227_MANUAL_HOLD_PENDING_VALIDATION"
-        }
-      ],
+      "games_seen": 358,
+      "upcoming_12h": 14,
+      "upcoming_3h": 0,
+      "verified_d1_upcoming_12h": 14,
+      "forecast_eligible_d1_upcoming_12h": 14,
+      "expected_transition_holds_upcoming_12h": 0,
+      "expected_forecast_holds": [],
       "excluded_non_d1_upcoming_12h": 0,
       "d1_classification_available": true,
-      "official_forecasts_total": 2705,
-      "final_results_total": 2615,
+      "official_forecasts_total": 2784,
+      "final_results_total": 2672,
       "results_waiting_for_next_archive": 0,
-      "archive_as_of_utc": "2026-12-31T19:58:52+00:00",
+      "archive_as_of_utc": "2027-01-01T02:40:42+00:00",
       "issues": []
     }
   },
