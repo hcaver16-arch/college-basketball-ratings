@@ -14,13 +14,12 @@ on:
       - .github/workflows/evaluate_independent_rosters_v203.yml
   workflow_dispatch:
   schedule:
-    # Existing V97 and V109 jobs run at 12:15/18:15 and 12:20/18:20 UTC.
-    # Run 25 minutes later to allow their append-only baseline archives to commit.
+    # Fallback and results grading. Both V97 producers now pair at lock time.
     - cron: '45 12,18 * * *'
 permissions:
   contents: write
 concurrency:
-  group: courtside-v97-prospective
+  group: ${{ github.event_name == 'pull_request' && format('v203-tests-{0}', github.run_id) || 'courtside-v97-prospective' }}
   cancel-in-progress: false
 jobs:
   prospective-study:
@@ -29,6 +28,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: ${{ github.event_name == 'schedule' && 'main' || github.ref }}
           persist-credentials: true
       - uses: actions/setup-python@v5
         with:
@@ -39,6 +39,7 @@ jobs:
           python -m py_compile independent_roster_prospective_v203.py test_independent_roster_prospective_v203.py
           python test_independent_roster_prospective_v203.py
       - name: Audit real independent roster evidence and lock fresh eligible future predictions
+        if: github.event_name != 'pull_request'
         run: |
           python independent_roster_prospective_v203.py --season 2026-27
           cat data/prospective/2026-27/independent_roster_evaluation_v203.json >> "$GITHUB_STEP_SUMMARY"
@@ -51,5 +52,6 @@ jobs:
           git add -- data/prospective/2026-27/independent_roster_pairs_v203.csv data/prospective/2026-27/independent_roster_evaluation_v203.json
           if ! git diff --cached --quiet; then
             git commit -m 'V203: archive independent roster research predictions and comparison'
-            git push
+            git pull --rebase origin "$GITHUB_REF_NAME"
+            git push origin "HEAD:$GITHUB_REF_NAME"
           fi

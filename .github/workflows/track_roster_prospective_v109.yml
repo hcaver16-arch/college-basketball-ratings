@@ -10,11 +10,13 @@ concurrency:
   cancel-in-progress: false
 jobs:
   paired-research:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main
           persist-credentials: true
       - uses: actions/setup-python@v5
         with:
@@ -23,6 +25,15 @@ jobs:
         run: pip install pandas requests
       - name: Create fresh V97 pregame forecasts and collect final scores
         run: python prospective_archive_v97.py --season 2026-27
+      - name: Pair new official forecasts with verified school rosters
+        # Same checkout and clock window as V97. An optional research failure
+        # must never prevent the official archive from being committed.
+        continue-on-error: true
+        timeout-minutes: 2
+        run: |
+          set -euo pipefail
+          python independent_roster_prospective_v203.py --season 2026-27 --after-v97
+          git add -- data/prospective/2026-27/independent_roster_pairs_v203.csv data/prospective/2026-27/independent_roster_evaluation_v203.json
       - name: Lock V109 paired predictions and compare available final scores
         run: |
           python prospective_roster_eval_v109.py --season 2026-27
@@ -38,5 +49,6 @@ jobs:
           git add -- data/prospective/2026-27/forecasts.csv data/prospective/2026-27/results.csv data/prospective/2026-27/summary.json data/prospective/2026-27/roster_pairs_v109.csv data/prospective/2026-27/roster_evaluation_v109.json
           if ! git diff --cached --quiet; then
             git commit -m 'Track V97 forecasts and paired V109 roster experiment'
-            git push
+            git pull --rebase --autostash origin main
+            git push origin HEAD:main
           fi
