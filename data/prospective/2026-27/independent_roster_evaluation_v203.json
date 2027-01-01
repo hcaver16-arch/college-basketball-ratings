@@ -1,7 +1,7 @@
 {
   "version": 203,
   "season": "2026-27",
-  "as_of_utc": "2026-12-31T20:14:36.501794Z",
+  "as_of_utc": "2027-01-01T10:13:33.939494Z",
   "status": "PROSPECTIVE_RESEARCH_ONLY_NOT_DEPLOYED",
   "production_model_modified": false,
   "published_pregame_forecasts_unchanged": true,
@@ -465,7 +465,7 @@
   "new_pairs": 0,
   "total_pairs": 2,
   "skipped": {
-    "invalid_evidence_or_pregame_timing": 2824
+    "one_or_both_teams_lack_verified_evidence": 77
   },
   "paired_results": {
     "mens": {
@@ -487,20 +487,55 @@
   "matchup_readiness": {
     "source": "V97 first official pregame forecast journal, future start times only",
     "counts": {
-      "upcoming_locked_mens_baselines": 39,
-      "neither_team_qualified": 37,
-      "exactly_one_team_qualified": 2,
-      "upcoming_opponents_missing_qualification": 2
+      "upcoming_locked_mens_baselines": 153,
+      "exactly_one_team_qualified": 9,
+      "neither_team_qualified": 144,
+      "upcoming_opponents_missing_qualification": 9
     },
     "opponents_to_prioritize": [
       {
-        "team_id": "2086",
-        "team": "Butler Bulldogs",
+        "team_id": "12",
+        "team": "Arizona Wildcats",
+        "upcoming_one_sided_games": 1
+      },
+      {
+        "team_id": "103",
+        "team": "Boston College Eagles",
+        "upcoming_one_sided_games": 1
+      },
+      {
+        "team_id": "344",
+        "team": "Mississippi State Bulldogs",
+        "upcoming_one_sided_games": 1
+      },
+      {
+        "team_id": "158",
+        "team": "Nebraska Cornhuskers",
+        "upcoming_one_sided_games": 1
+      },
+      {
+        "team_id": "167",
+        "team": "New Mexico Lobos",
         "upcoming_one_sided_games": 1
       },
       {
         "team_id": "2612",
         "team": "Saint Peter's Peacocks",
+        "upcoming_one_sided_games": 1
+      },
+      {
+        "team_id": "2628",
+        "team": "TCU Horned Frogs",
+        "upcoming_one_sided_games": 1
+      },
+      {
+        "team_id": "251",
+        "team": "Texas Longhorns",
+        "upcoming_one_sided_games": 1
+      },
+      {
+        "team_id": "238",
+        "team": "Vanderbilt Commodores",
         "upcoming_one_sided_games": 1
       }
     ],
