@@ -1,0 +1,40 @@
+name: Validate Courtside scoreboard
+on:
+  pull_request:
+    paths:
+      - app.py
+      - courtside_board.py
+      - courtside_ui/**
+      - requirements.txt
+      - test_courtside_board.*
+      - .github/workflows/validate_courtside_board.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  scoreboard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m py_compile app.py courtside_board.py
+      - run: python test_courtside_board.py
+      - run: node --test test_courtside_board.mjs
+      - run: python test_poll_weekly_v237.py
+      - run: python test_polls_records_movement_v235.py
+      - name: Mount the Streamlit dashboard offline
+        run: |
+          python - <<'PY'
+          from unittest.mock import patch
+          from streamlit.testing.v1 import AppTest
+          import courtside_board
+          with patch.object(courtside_board, 'scoreboard', return_value={'dates': ['2027-01-01']}) as load, patch('requests.sessions.Session.request', side_effect=AssertionError('network disabled')):
+              result = AppTest.from_file('app.py').run(timeout=45)
+          assert load.called, 'Dashboard was not selected'
+          assert not result.exception, result.exception
+          assert not result.warning, result.warning
+          PY
