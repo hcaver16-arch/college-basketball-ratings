@@ -263,7 +263,7 @@ def matchup_readiness(baselines, adjustments, evidence_time, now, lead_minutes=3
     }
 
 
-def run(root:Path, now:datetime, season=SEASON,min_lead_minutes=30):
+def run(root:Path, now:datetime, season=SEASON,min_lead_minutes=30, *, after_v97=False):
     if min_lead_minutes < 30:raise ValueError("Minimum pregame lead must be >=30 minutes")
     directory=root/"data"/"prospective"/season
     baseline_path=directory/"forecasts.csv"
@@ -272,6 +272,21 @@ def run(root:Path, now:datetime, season=SEASON,min_lead_minutes=30):
     summary_path=directory/"independent_roster_evaluation_v203.json"
     baselines=rows(baseline_path)
     scores=rows(result_path)
+    # Inline capture only considers the locks emitted in this V97 invocation.
+    # V97 stamps its summary and all additions with the same UTC instant.
+    settled = {(r["division"], r["game_id"]) for r in scores}
+    eligible = [b for b in baselines if b.get("season") == season
+                and (b["division"], b["game_id"]) not in settled]
+    if after_v97:
+        archive = json.loads((directory / "summary.json").read_text())
+        stamp = utc(archive.get("as_of_utc"))
+        if archive.get("season") != season or archive.get("version") != 97 or not stamp:
+            raise ValueError("Cannot identify the V97 archive run")
+        eligible = [b for b in eligible if b["division"] == "mens"
+                    and b["model_id"] == "official_saved_v97"
+                    and utc(b.get("forecast_created_utc")) == stamp]
+        if not eligible:
+            return {"new_pairs": 0, "reason": "No new official men's locks this run"}
     previous=rows(pair_path)
     if pair_path.exists():
         with pair_path.open(newline="",encoding="utf-8") as handle:
@@ -279,7 +294,7 @@ def run(root:Path, now:datetime, season=SEASON,min_lead_minutes=30):
         if not set(FIELDS).issubset(cols): raise ValueError("Existing V203 pair journal has invalid schema; refusing overwrite")
     snapshot,error=load_evidence(root,now)
     signals,coverage=candidates(snapshot) if snapshot is not None else ({},{})
-    additions,skip=lock_pairs(baselines,previous,signals,snapshot,now,season,min_lead_minutes) if snapshot else ([],{"source_unavailable":1})
+    additions,skip=lock_pairs(eligible,previous,signals,snapshot,now,season,min_lead_minutes) if snapshot else ([],{"source_unavailable":1})
     all_pairs=previous+additions
     # Immutable journal: append only. Existing rows are never recreated from updated evidence.
     if additions or not pair_path.exists():
@@ -317,8 +332,11 @@ def main():
     p.add_argument("--root",type=Path,default=Path("."))
     p.add_argument("--season",default=SEASON)
     p.add_argument("--minimum-lead-minutes",type=int,default=30)
+    p.add_argument("--after-v97", action="store_true",
+                   help="Only pair fresh official forecasts from the current archive run")
     args=p.parse_args()
-    print(json.dumps(run(args.root,datetime.now(timezone.utc),args.season,args.minimum_lead_minutes),indent=2))
+    print(json.dumps(run(args.root,datetime.now(timezone.utc),args.season,args.minimum_lead_minutes,
+                         after_v97=args.after_v97),indent=2))
 
 if __name__=="__main__":
     main()

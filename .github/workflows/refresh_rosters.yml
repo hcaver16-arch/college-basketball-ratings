@@ -10,22 +10,45 @@ concurrency:
   cancel-in-progress: false
 jobs:
   refresh:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 55
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: pip install pandas requests
-      - name: Collect next roster batch
-        run: python archive_roster_batch.py --batch 12 --sport both
-      - name: Commit archived data
+      - run: pip install 'pandas>=2.1,<3' requests
+      - name: Refresh current rosters and reconcile verified playing time
         run: |
+          set -euo pipefail
+          failed=0
+          for sport in mens-college-basketball womens-college-basketball; do
+            if python refresh_current_rosters.py --sport "$sport"; then
+              git add -- "data/${sport}_current_rosters.csv.gz" "data/roster_refresh/2026-27/${sport}.json"
+            else
+              failed=1
+            fi
+          done
+          exit "$failed"
+      - name: Collect next historical roster batch
+        if: ${{ !cancelled() }}
+        run: |
+          set -euo pipefail
+          python archive_roster_batch.py --batch 12 --sport both
+          # The legacy collector also writes current rosters. Only the validated
+          # rotation above may stage current-season updates in this workflow.
+          git add -- data/{mens,womens}-college-basketball_{previous_player_pool,previous_rosters,previous_stats,collection_status}.csv.gz
+      - name: Commit successful batches independently of other failures
+        if: ${{ !cancelled() }}
+        run: |
+          set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/
           if ! git diff --cached --quiet; then
             git commit -m 'Update archived basketball roster data'
-            git push
+            git pull --rebase --autostash origin main
+            git push origin HEAD:main
           fi

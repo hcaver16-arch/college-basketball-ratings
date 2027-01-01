@@ -159,3 +159,47 @@ unready=matchup_readiness([before_verified],
 assert unready["counts"]["both_but_first_baseline_predates_verified_evidence"]==1
 
 print("V203 locks, evidence quality, one-sided rejection and result grading passed")
+
+# V97 and V109 should pair only this execution's new official locks.
+with TemporaryDirectory() as tmp:
+    root = Path(tmp)
+    folder = setup_root(root)
+    stamp = "2026-11-03T13:40:00Z"
+    (folder/"summary.json").write_text(json.dumps({
+        "version": 97, "season": "2026-27", "as_of_utc": stamp,
+    }))
+    games = [
+        baseline("fresh", "2638", "94"),
+        baseline("prior-run", "2638", "94", created="2026-11-03T13:39:59Z"),
+        baseline("final", "2638", "94"),
+        baseline("too-close", "2638", "94", start="2026-11-03T14:30:00Z"),
+        baseline("unverified", "2638", "105"),
+        baseline("shadow", "2638", "94", model="experimental_anchored_ridge8_v233"),
+        dict(baseline("women", "2638", "94"), division="womens"),
+        dict(baseline("wrong-season", "2638", "94"), season="2025-26"),
+    ]
+    csvwrite(folder/"forecasts.csv", games, BASE_FIELDS)
+    csvwrite(folder/"results.csv", [{
+        "season":"2026-27", "division":"mens", "game_id":"final",
+        "status":"Final", "actual_home_margin":"3"
+    }], RESULT_FIELDS)
+    protected = {path: path.read_bytes() for path in folder.iterdir()}
+    result = run(root, NOW, after_v97=True)
+    assert result["new_pairs"] == 1, result
+    pairs = folder/"independent_roster_pairs_v203.csv"
+    assert [r["game_id"] for r in rows(pairs)] == ["fresh"]
+    locked = pairs.read_bytes()
+    assert run(root, NOW + timedelta(minutes=1), after_v97=True)["new_pairs"] == 0
+    assert pairs.read_bytes() == locked
+    assert all(path.read_bytes() == content for path,content in protected.items())
+    # A retry after the freshness limit cannot reconstruct a missed pairing.
+    csvwrite(folder/"forecasts.csv", [baseline("missed", "2638", "94")], BASE_FIELDS)
+    assert run(root, NOW + timedelta(minutes=41), after_v97=True)["new_pairs"] == 0
+    assert pairs.read_bytes() == locked
+    # An archive with no additions does not overwrite the last research report.
+    report = folder/"independent_roster_evaluation_v203.json"
+    prior = report.read_bytes()
+    csvwrite(folder/"forecasts.csv", [], BASE_FIELDS)
+    assert run(root, NOW, after_v97=True)["new_pairs"] == 0
+    assert report.read_bytes() == prior
+print("V203 same-run capture, result exclusion and retry checks passed")

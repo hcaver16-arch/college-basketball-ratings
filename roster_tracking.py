@@ -7,12 +7,22 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 HEADERS = {'User-Agent':'Mozilla/5.0','Accept':'application/json'}
 COLUMNS = ['Team ID','Team','Player ID','Player','Position','Class','Roster season','Roster source']
 
-def read_roster(sport, team_id, team_name, season, session=None):
+def read_roster(sport, team_id, team_name, season, session=None, *, verify_identity=False):
     url=f'https://site.api.espn.com/apis/site/v2/sports/basketball/{sport}/teams/{team_id}/roster'
     http=session or requests
     resp=http.get(url,params={'season':season},headers=HEADERS,timeout=25)
     resp.raise_for_status()
     payload=resp.json()
+    if verify_identity:
+        # Check provider metadata before assigning our request's team and year.
+        source_team = payload.get('team') or {}
+        source_season = payload.get('season') or {}
+        source_id = source_team.get('id') if isinstance(source_team, dict) else None
+        year = source_season.get('year') if isinstance(source_season, dict) else source_season
+        if source_id is not None and str(source_id) != str(team_id):
+            raise ValueError("Roster response identifies a different team")
+        if year is not None and str(year) != str(season):
+            raise ValueError("Roster response identifies a different season")
     athletes=payload.get('athletes') or []
     if isinstance(athletes,dict):
         athletes=[a for group in athletes.values() if isinstance(group,list) for a in group]

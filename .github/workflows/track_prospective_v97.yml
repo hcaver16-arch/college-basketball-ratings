@@ -17,6 +17,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main
           persist-credentials: true
       - uses: actions/setup-python@v5
         with:
@@ -45,6 +46,15 @@ jobs:
             cat data/prospective/2026-27/summary.json
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
+      - name: Pair new official forecasts with verified school rosters
+        # Same checkout and clock window as V97. An optional research failure
+        # must never prevent the official archive from being committed.
+        continue-on-error: true
+        timeout-minutes: 2
+        run: |
+          set -euo pipefail
+          python independent_roster_prospective_v203.py --season 2026-27 --after-v97
+          git add -- data/prospective/2026-27/independent_roster_pairs_v203.csv data/prospective/2026-27/independent_roster_evaluation_v203.json
       - name: Evaluate matched experimental vs official pre-tip forecasts
         run: |
           python paired_anchor_eval_v233.py --root . --season 2026-27
@@ -69,5 +79,5 @@ jobs:
             exit 0
           fi
           git commit -m 'Archive immutable official and V233 experimental forecasts'
-          git pull --rebase origin main
+          git pull --rebase --autostash origin main
           git push origin HEAD:main
