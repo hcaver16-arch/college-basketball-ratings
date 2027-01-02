@@ -66,252 +66,6 @@ def _v130_measure(label, function, *args, **kwargs):
         _v130_timings[label] = _v130_timings.get(label, 0.0) + (perf_counter() - started)
 
 st.set_page_config(page_title="Courtside | College Basketball Analytics", page_icon="🏀", layout="wide", initial_sidebar_state="collapsed")
-courtside_style()
-apply_v153_theme()
-apply_table_theme()
-
-# Responsive overrides: keep desktop presentation and shrink only phone widths.
-st.markdown("""<style>
-/* V158: reclaim Streamlit's oversized default top padding and header spacing. */
-[data-testid="stMainBlockContainer"], .main .block-container {
-  padding-top:0.65rem !important;
-}
-.st-key-courtside_desktop_nav {margin-top:-.3rem !important;}
-.st-key-courtside_desktop_division_caption {margin-top:-.35rem !important;}
-@media (max-width:700px) {
-  [data-testid="stMainBlockContainer"], .main .block-container {padding-top:.4rem !important;}
-}
-/* V161: balanced header/navigation and reduced gaps above homepage content. */
-.cs159-brand {font-size:1.75rem !important;line-height:1.3 !important;}
-.cs159-brand strong {font-weight:850;}
-.st-key-courtside_desktop_nav {margin-top:0 !important;margin-bottom:0 !important;}
-[data-testid="stMainBlockContainer"] > [data-testid="stVerticalBlock"] {gap:.7rem !important;}
-@media(max-width:700px){.cs159-brand{font-size:1.25rem !important;}}
-.st-key-courtside_unified_nav [data-testid="stColumn"] {min-width:0 !important;}
-/* V167: compact Settings trigger without changing popover contents. */
-.st-key-courtside_header_top .st-key-courtside_sticky_settings {
-  max-width:116px !important;
-  margin-left:auto !important;
-}
-.st-key-courtside_header_top .st-key-courtside_sticky_settings button {
-  min-height:32px !important;height:32px !important;
-  padding:3px 8px !important;
-  font-size:.78rem !important;
-}
-@media(max-width:700px){
-  .st-key-courtside_header_top .st-key-courtside_sticky_settings {max-width:105px !important;}
-}
-/* V166: high-contrast active division and unified navy-blue header palette. */
-.st-key-courtside_header_top {background:linear-gradient(110deg,#12306a,#1b469d) !important;}
-.st-key-courtside_header_top .cs165-brand span {color:#c7daf8 !important;}
-.st-key-courtside_header_top .st-key-courtside_top_division [data-baseweb="button-group"] {
-  background:rgba(255,255,255,.10) !important;
-  border:1px solid rgba(255,255,255,.28) !important;
-  border-radius:10px !important;padding:2px !important;
-}
-.st-key-courtside_header_top .st-key-courtside_top_division button {
-  min-height:36px !important;height:36px !important;
-  background:transparent !important;color:#e7efff !important;
-  border:0 !important;border-radius:8px !important;font-weight:700 !important;
-}
-.st-key-courtside_header_top .st-key-courtside_top_division button p {color:inherit !important;}
-.st-key-courtside_header_top .st-key-courtside_top_division button[aria-pressed="true"],
-.st-key-courtside_header_top .st-key-courtside_top_division button[aria-checked="true"],
-.st-key-courtside_header_top .st-key-courtside_top_division button[data-active="true"] {
-  background:#ffffff !important;color:#153560 !important;
-  box-shadow:0 2px 5px rgba(0,0,0,.16) !important;
-}
-.st-key-courtside_header_top .st-key-courtside_top_division button[aria-pressed="false"]:hover {background:rgba(255,255,255,.18) !important;}
-.st-key-courtside_header_top .st-key-courtside_sticky_settings button {
-  background:#f8fbff !important;color:#153560 !important;
-  border:1px solid #d6e2f5 !important;border-radius:10px !important;
-}
-/* V165 two-row layout, scoped without fixed-position or hidden Settings widgets. */
-.st-key-courtside_header_top {background:linear-gradient(110deg,#152F68,#193C94);padding:10px 15px;border-radius:12px 12px 0 0;}
-.cs165-brand {color:white;font-size:1.32rem;line-height:1.3;white-space:nowrap;}
-.cs165-brand strong {color:#fff;letter-spacing:-.025em;}
-.cs165-brand span {color:#c2d8f7;font-size:.67rem;font-weight:650;letter-spacing:.035em;margin-left:14px;}
-.st-key-courtside_header_top .st-key-courtside_sticky_settings button {background:#f8fbff !important;}
-.st-key-courtside_header_top .st-key-courtside_top_division button {min-height:36px;}
-.st-key-courtside_desktop_nav {background:#e5eefb;border:1px solid #d5e3f7;border-top:0;border-radius:0 0 12px 12px;padding:7px 11px;margin:0 0 8px !important;max-width:none !important;}
-.st-key-courtside_desktop_nav button {min-height:36px !important;height:36px !important;}
-@media(max-width:700px){
- .st-key-courtside_header_top {padding:9px 10px;border-radius:12px;}
- .cs165-brand {font-size:1.08rem;}
- .cs165-brand span {display:none;}
- .st-key-courtside_header_top .st-key-courtside_top_division {display:none !important;}
- .st-key-courtside_desktop_nav {display:none !important;}
-}
-/* V164 unified navigation row: align each control at the same vertical origin. */
-.st-key-courtside_unified_nav {margin:0 !important;}
-.st-key-courtside_unified_nav [data-testid="stHorizontalBlock"] {align-items:center !important;}
-.st-key-courtside_unified_nav button {min-height:38px !important;}
-@media(max-width:700px){
- /* Mobile retains its dedicated page/division selects; show only Settings
-    from the shared desktop row, keeping the sole popover and widget keys. */
- .st-key-courtside_unified_nav [data-testid="stHorizontalBlock"] > [data-testid="stColumn"]:not(:last-child) {display:none !important;}
- .st-key-courtside_unified_nav [data-testid="stHorizontalBlock"] > [data-testid="stColumn"]:last-child {width:100% !important;min-width:0 !important;flex:1 1 100% !important;}
-}
-/* V163: match navigation, division and Settings control heights and baselines. */
-.st-key-courtside_desktop_nav,
-.st-key-courtside_top_division,
-.st-key-courtside_sticky_settings {align-self:center !important;margin-top:0 !important;margin-bottom:0 !important;}
-.st-key-courtside_desktop_nav button,
-.st-key-courtside_sticky_settings button {height:38px !important;min-height:38px !important;}
-.st-key-courtside_top_division [data-baseweb="button-group"] {height:38px !important;align-items:stretch !important;}
-.st-key-courtside_top_division [data-baseweb="button-group"] button {min-height:38px !important;height:38px !important;}
-.st-key-courtside_top_division [data-testid="stWidgetLabel"] {display:none !important;}
-@media(max-width:700px){
-  .st-key-courtside_sticky_settings button {height:36px !important;min-height:36px !important;}
-}
-/* V162: align controls on one compact row below the brand. */
-.st-key-courtside_desktop_nav {max-width:none !important;margin:0 !important;}
-.st-key-courtside_top_division {margin:0 !important;}
-.st-key-courtside_sticky_settings {margin:0 !important;}
-@media(max-width:700px){.st-key-courtside_top_division{display:none !important;}}
-/* V159 compact navigation: preserve normal-flow Settings menu (V156). */
-.cs159-brand {font-size:1.5rem;line-height:1.4;color:#152b57;white-space:nowrap;}
-.cs159-brand strong {letter-spacing:-.035em;}
-.cs159-brand span {font-size:.72rem;color:#7286a4;font-weight:500;margin-left:.5rem;}
-.st-key-courtside_desktop_nav {max-width:650px;margin-top:-.15rem !important;margin-bottom:.25rem !important;}
-.st-key-courtside_desktop_nav button, .st-key-courtside_sticky_settings button {min-height:34px !important;}
-.st-key-courtside_top_division [data-testid="stWidgetLabel"] {display:none;}
-.st-key-courtside_top_division {display:block;}
-@media(max-width:700px){
-  .cs159-brand {font-size:1.2rem;}
-  .cs159-brand span {display:none;}
-  .st-key-courtside_top_division {display:none !important;}
-}
-/* Keep the settings popover in normal document flow for reliable rendering. */
-.st-key-courtside_sticky_settings {position:relative !important;z-index:10;}
-.st-key-courtside_sticky_settings button {min-height:38px !important;}
-/* Move all sidebar settings into the header popover. */
-[data-testid="stSidebar"], [data-testid="stSidebarCollapsedControl"] {display:none !important;}
-/* Native select is easier to use on narrow phones than eight stacked buttons. */
-.st-key-courtside_mobile_nav, .st-key-courtside_mobile_division_control {display:none;}
-.st-key-courtside_desktop_division_caption {display:block;}
-@media (max-width: 700px) {
-  .block-container {padding: 0.55rem 0.75rem 2rem !important; max-width:100% !important;}
-  .st-key-courtside_mobile_nav, .st-key-courtside_mobile_division_control {margin-top:-0.15rem !important; margin-bottom:0 !important;}
-  .st-key-courtside_mobile_nav [data-testid="stWidgetLabel"], .st-key-courtside_mobile_division_control [data-testid="stWidgetLabel"] {margin-bottom:0.15rem !important;}
-  [data-testid="stMainBlockContainer"] > [data-testid="stVerticalBlock"] {gap:0.75rem !important;}
-  h1 {margin-bottom:0 !important;}
-  [data-testid="stCaptionContainer"] {margin-top:0 !important;}
-  .st-key-courtside_desktop_nav, .st-key-courtside_desktop_division, .st-key-courtside_desktop_division_caption {display:none !important;}
-  .st-key-courtside_mobile_nav, .st-key-courtside_mobile_division_control {display:block !important;}
-  .st-key-courtside_mobile_nav [data-testid='stSelectbox'],
-  .st-key-courtside_mobile_division_control [data-testid='stSelectbox'] {margin-bottom:.35rem;}
-  h1 {font-size:1.75rem !important;}
-  h2 {font-size:1.35rem !important;}
-  h3 {font-size:1.15rem !important;}
-  /* Keep metric labels and team names from escaping their cards. */
-  [data-testid='stMetricValue'], .cs-profile-number {overflow-wrap:anywhere; font-size:1.15rem !important;}
-  [data-testid='stHorizontalBlock'] {gap:.5rem;}
-  .cs-profile-head {padding:10px 12px !important;}
-  .cs-profile-head h2 {font-size:1.25rem !important;}
-  .cs-profile-stat {min-height:74px !important; padding:9px 8px !important;}
-  .cs-profile-label {font-size:.58rem !important;letter-spacing:0 !important;}
-  .cs-profile-hint {font-size:.64rem !important;}
-  /* Tables and brackets scroll inside themselves, not across the whole page. */
-  [data-testid='stDataFrame'], .st-key-courtside-bracket {max-width:100%; overflow-x:auto;}
-  .element-container {max-width:100%;}
-  [data-testid='stTabs'] [data-baseweb='tab-list'] {overflow-x:auto; flex-wrap:nowrap;}
-  [data-testid='stTabs'] [data-baseweb='tab'] {flex-shrink:0;}
-}
-</style>""", unsafe_allow_html=True)
-# One site-wide logo preference. The URL setting survives browser refreshes,
-# and session state makes it consistent across every page and matchup.
-# V165: reliable two-row header: brand and controls first, page navigation second.
-if st.session_state.get("courtside_division") not in ("Men's", "Women's"):
-    st.session_state["courtside_division"] = "Men's"
-with st.container(key="courtside_header_top"):
-    brand_area, division_area, settings_area = st.columns([6, 2.0, 1.55], gap="small", vertical_alignment="center")
-    with brand_area:
-        st.markdown('<div class="cs165-brand">🏀 <strong>Courtside</strong><span>COLLEGE BASKETBALL ANALYTICS · 2026–27</span></div>', unsafe_allow_html=True)
-    with division_area:
-        with st.container(key="courtside_top_division"):
-            st.segmented_control("Division", ["Men's", "Women's"], key="courtside_division", label_visibility="collapsed")
-    with settings_area:
-        with st.container(key="courtside_sticky_settings"):
-            settings_panel = st.popover("⚙ Settings", use_container_width=True)
-sections=["Home","Games","Rankings","Players","Teams","Conferences","Tournament","Strength","Model Lab"]
-# Preserve navigation from sessions opened before SOS and SOR were combined.
-legacy_strength_tabs = {"Schedule strength": "Schedule strength (SOS)",
-                        "Record strength": "Strength of record (SOR)"}
-requested_page = st.session_state.get("courtside_requested_page")
-if requested_page in legacy_strength_tabs:
-    st.session_state["cs_strength_view"] = legacy_strength_tabs[requested_page]
-    st.session_state["courtside_page"] = "Strength"
-    st.session_state.pop("courtside_requested_page", None)
-elif requested_page in sections:
-    st.session_state["courtside_page"] = st.session_state.pop("courtside_requested_page")
-if st.session_state.get("courtside_page") in legacy_strength_tabs:
-    st.session_state["cs_strength_view"] = legacy_strength_tabs[st.session_state["courtside_page"]]
-    st.session_state["courtside_page"] = "Strength"
-if st.session_state.get('courtside_page') not in sections:
-    st.session_state['courtside_page']='Home'
-# Mobile uses one compact navigation select; desktop keeps the button row.
-# The two controls mirror the same session-state destination.
-def _mobile_go():
-    st.session_state['courtside_page'] = st.session_state['courtside_mobile_page']
-
-st.session_state['courtside_mobile_page'] = st.session_state['courtside_page']
-with st.container(key='courtside_mobile_nav'):
-    st.selectbox('Navigate Courtside', sections, key='courtside_mobile_page', on_change=_mobile_go)
-with st.container(key="courtside_desktop_nav"):
-    nav_cols = st.columns([1, 1, 1.1, 1.35, 1.05, 4.0], gap="small", vertical_alignment="center")
-    primary_pages = ["Home", "Games", "Rankings", "Tournament"]
-    more_pages = ["Players", "Teams", "Conferences", "Strength", "Model Lab"]
-    for nav_col, nav_label in zip(nav_cols[:4], primary_pages):
-        with nav_col:
-            if st.button(nav_label,
-                key=f"courtside_nav_{nav_label.lower().replace(' ', '_')}",
-                type="primary" if st.session_state['courtside_page'] == nav_label else "secondary",
-                use_container_width=True):
-                st.session_state['courtside_page'] = nav_label
-                st.rerun()
-    with nav_cols[4]:
-        with st.popover("More ▾", use_container_width=True):
-            for nav_label in more_pages:
-                if st.button(nav_label,
-                    key=f"courtside_nav_{nav_label.lower().replace(' ', '_')}",
-                    type="primary" if st.session_state['courtside_page'] == nav_label else "secondary",
-                    use_container_width=True):
-                    st.session_state['courtside_page'] = nav_label
-                    st.rerun()
-
-def _persist_logo_preference():
-    # Store the user's explicit choice outside the widget's disposable state.
-    # The URL keeps the preference across browser reloads on the same link.
-    enabled = bool(st.session_state["courtside_logos_enabled"])
-    st.session_state["courtside_logo_preference"] = enabled
-    st.query_params["logos"] = "1" if enabled else "0"
-
-if "courtside_logo_preference" not in st.session_state:
-    st.session_state["courtside_logo_preference"] = parse_logo_setting(st.query_params.get("logos", "1"))
-if "courtside_logos_enabled" not in st.session_state:
-    st.session_state["courtside_logos_enabled"] = st.session_state["courtside_logo_preference"]
-settings_panel.toggle(
-    "Show team logos", key="courtside_logos_enabled",
-    on_change=_persist_logo_preference,
-    help="Uses externally hosted ESPN team logos when available; otherwise shows team initials. School marks belong to their respective rights holders."
-)
-
-# V225: phone filters collapse automatically (best effort using request headers),
-# while desktop retains the existing inline controls. Override in Settings.
-from mobile_filters_v225 import compact_filters_enabled, mobile_client, active_game_filters
-if "courtside_compact_filters" not in st.session_state:
-    try:
-        st.session_state["courtside_compact_filters"] = mobile_client(st.context.headers)
-    except (AttributeError, RuntimeError, TypeError, ValueError):
-        st.session_state["courtside_compact_filters"] = False
-settings_panel.toggle(
-    "Compact filter panels", key="courtside_compact_filters",
-    help="Automatically on for detected phones. Turn off to show the full controls or on to condense filters on any device."
-)
-
-selected_section = st.session_state['courtside_page']
-
 SPORTS = {"Men's": "mens-college-basketball", "Women's": "womens-college-basketball"}
 START = date(2026, 11, 1)
 END = date(2027, 4, 12)
@@ -448,7 +202,7 @@ def get_schedule(sport: str, first: date, last: date):
 
 
 @st.cache_data(ttl=24 * 60 * 60, show_spinner=False)
-def fetch_directory(sport: str):
+def fetch_directory(sport: str, *, presentation=False):
     """Team directory, separate from the schedule. Not guaranteed to include every D1 program."""
     base = f"https://site.api.espn.com/apis/site/v2/sports/basketball/{sport}"
     resp = requests.get(base + "/teams", params={"limit": 1000, "groups": "50"}, timeout=30,
@@ -472,6 +226,9 @@ def fetch_directory(sport: str):
                      "Logo": (t.get("logos") or [{}])[0].get("href", "")})
     if not rows:
         raise ValueError("ESPN returned no teams in the directory response")
+        if presentation:
+            rows[-1].update(School=t.get("location") or t.get("shortDisplayName") or "",
+                            Nickname=t.get("name") or "", Color=t.get("color") or "")
     return pd.DataFrame(rows).drop_duplicates("Team ID")
 
 
@@ -737,6 +494,273 @@ def attach_model_lines(frame: pd.DataFrame, rating_lookup: dict, verified_d1: se
         return f"{favorite} -{abs(margin):.1f}"
     out["Model line"] = out.apply(get_line, axis=1) if not out.empty else pd.Series(dtype=str)
     return out
+
+# The scoreboard and the full analysis pages use the same data providers.
+# Keep a direct full-tools URL for older installations and troubleshooting.
+if hasattr(st.components, "v2") and st.query_params.get("classic") != "1":
+    if not st.session_state.get("cs_full_tools"):
+        try:
+            from courtside_board import render_board
+            render_board(SPORTS, START, END, parse_game, game_projection,
+                         fetch_directory, fetch_membership, _v208_cached_day_events)
+        except Exception:
+            import logging
+            logging.getLogger(__name__).exception("Courtside dashboard failed")
+            st.warning("The scoreboard couldn’t load. Full Courtside tools are available below.")
+        else:
+            st.stop()
+    else:
+        if st.button("← Back to Courtside", key="cs_return_board"):
+            st.session_state["cs_full_tools"] = False
+            st.session_state["cs_board_league"] = st.session_state.get("courtside_division", "Men's")
+            st.rerun()
+
+courtside_style()
+apply_v153_theme()
+apply_table_theme()
+
+# Responsive overrides: keep desktop presentation and shrink only phone widths.
+st.markdown("""<style>
+/* V158: reclaim Streamlit's oversized default top padding and header spacing. */
+[data-testid="stMainBlockContainer"], .main .block-container {
+  padding-top:0.65rem !important;
+}
+.st-key-courtside_desktop_nav {margin-top:-.3rem !important;}
+.st-key-courtside_desktop_division_caption {margin-top:-.35rem !important;}
+@media (max-width:700px) {
+  [data-testid="stMainBlockContainer"], .main .block-container {padding-top:.4rem !important;}
+}
+/* V161: balanced header/navigation and reduced gaps above homepage content. */
+.cs159-brand {font-size:1.75rem !important;line-height:1.3 !important;}
+.cs159-brand strong {font-weight:850;}
+.st-key-courtside_desktop_nav {margin-top:0 !important;margin-bottom:0 !important;}
+[data-testid="stMainBlockContainer"] > [data-testid="stVerticalBlock"] {gap:.7rem !important;}
+@media(max-width:700px){.cs159-brand{font-size:1.25rem !important;}}
+.st-key-courtside_unified_nav [data-testid="stColumn"] {min-width:0 !important;}
+/* V167: compact Settings trigger without changing popover contents. */
+.st-key-courtside_header_top .st-key-courtside_sticky_settings {
+  max-width:116px !important;
+  margin-left:auto !important;
+}
+.st-key-courtside_header_top .st-key-courtside_sticky_settings button {
+  min-height:32px !important;height:32px !important;
+  padding:3px 8px !important;
+  font-size:.78rem !important;
+}
+@media(max-width:700px){
+  .st-key-courtside_header_top .st-key-courtside_sticky_settings {max-width:105px !important;}
+}
+/* V166: high-contrast active division and unified navy-blue header palette. */
+.st-key-courtside_header_top {background:linear-gradient(110deg,#12306a,#1b469d) !important;}
+.st-key-courtside_header_top .cs165-brand span {color:#c7daf8 !important;}
+.st-key-courtside_header_top .st-key-courtside_top_division [data-baseweb="button-group"] {
+  background:rgba(255,255,255,.10) !important;
+  border:1px solid rgba(255,255,255,.28) !important;
+  border-radius:10px !important;padding:2px !important;
+}
+.st-key-courtside_header_top .st-key-courtside_top_division button {
+  min-height:36px !important;height:36px !important;
+  background:transparent !important;color:#e7efff !important;
+  border:0 !important;border-radius:8px !important;font-weight:700 !important;
+}
+.st-key-courtside_header_top .st-key-courtside_top_division button p {color:inherit !important;}
+.st-key-courtside_header_top .st-key-courtside_top_division button[aria-pressed="true"],
+.st-key-courtside_header_top .st-key-courtside_top_division button[aria-checked="true"],
+.st-key-courtside_header_top .st-key-courtside_top_division button[data-active="true"] {
+  background:#ffffff !important;color:#153560 !important;
+  box-shadow:0 2px 5px rgba(0,0,0,.16) !important;
+}
+.st-key-courtside_header_top .st-key-courtside_top_division button[aria-pressed="false"]:hover {background:rgba(255,255,255,.18) !important;}
+.st-key-courtside_header_top .st-key-courtside_sticky_settings button {
+  background:#f8fbff !important;color:#153560 !important;
+  border:1px solid #d6e2f5 !important;border-radius:10px !important;
+}
+/* V165 two-row layout, scoped without fixed-position or hidden Settings widgets. */
+.st-key-courtside_header_top {background:linear-gradient(110deg,#152F68,#193C94);padding:10px 15px;border-radius:12px 12px 0 0;}
+.cs165-brand {color:white;font-size:1.32rem;line-height:1.3;white-space:nowrap;}
+.cs165-brand strong {color:#fff;letter-spacing:-.025em;}
+.cs165-brand span {color:#c2d8f7;font-size:.67rem;font-weight:650;letter-spacing:.035em;margin-left:14px;}
+.st-key-courtside_header_top .st-key-courtside_sticky_settings button {background:#f8fbff !important;}
+.st-key-courtside_header_top .st-key-courtside_top_division button {min-height:36px;}
+.st-key-courtside_desktop_nav {background:#e5eefb;border:1px solid #d5e3f7;border-top:0;border-radius:0 0 12px 12px;padding:7px 11px;margin:0 0 8px !important;max-width:none !important;}
+.st-key-courtside_desktop_nav button {min-height:36px !important;height:36px !important;}
+@media(max-width:700px){
+ .st-key-courtside_header_top {padding:9px 10px;border-radius:12px;}
+ .cs165-brand {font-size:1.08rem;}
+ .cs165-brand span {display:none;}
+ .st-key-courtside_header_top .st-key-courtside_top_division {display:none !important;}
+ .st-key-courtside_desktop_nav {display:none !important;}
+}
+/* V164 unified navigation row: align each control at the same vertical origin. */
+.st-key-courtside_unified_nav {margin:0 !important;}
+.st-key-courtside_unified_nav [data-testid="stHorizontalBlock"] {align-items:center !important;}
+.st-key-courtside_unified_nav button {min-height:38px !important;}
+@media(max-width:700px){
+ /* Mobile retains its dedicated page/division selects; show only Settings
+    from the shared desktop row, keeping the sole popover and widget keys. */
+ .st-key-courtside_unified_nav [data-testid="stHorizontalBlock"] > [data-testid="stColumn"]:not(:last-child) {display:none !important;}
+ .st-key-courtside_unified_nav [data-testid="stHorizontalBlock"] > [data-testid="stColumn"]:last-child {width:100% !important;min-width:0 !important;flex:1 1 100% !important;}
+}
+/* V163: match navigation, division and Settings control heights and baselines. */
+.st-key-courtside_desktop_nav,
+.st-key-courtside_top_division,
+.st-key-courtside_sticky_settings {align-self:center !important;margin-top:0 !important;margin-bottom:0 !important;}
+.st-key-courtside_desktop_nav button,
+.st-key-courtside_sticky_settings button {height:38px !important;min-height:38px !important;}
+.st-key-courtside_top_division [data-baseweb="button-group"] {height:38px !important;align-items:stretch !important;}
+.st-key-courtside_top_division [data-baseweb="button-group"] button {min-height:38px !important;height:38px !important;}
+.st-key-courtside_top_division [data-testid="stWidgetLabel"] {display:none !important;}
+@media(max-width:700px){
+  .st-key-courtside_sticky_settings button {height:36px !important;min-height:36px !important;}
+}
+/* V162: align controls on one compact row below the brand. */
+.st-key-courtside_desktop_nav {max-width:none !important;margin:0 !important;}
+.st-key-courtside_top_division {margin:0 !important;}
+.st-key-courtside_sticky_settings {margin:0 !important;}
+@media(max-width:700px){.st-key-courtside_top_division{display:none !important;}}
+/* V159 compact navigation: preserve normal-flow Settings menu (V156). */
+.cs159-brand {font-size:1.5rem;line-height:1.4;color:#152b57;white-space:nowrap;}
+.cs159-brand strong {letter-spacing:-.035em;}
+.cs159-brand span {font-size:.72rem;color:#7286a4;font-weight:500;margin-left:.5rem;}
+.st-key-courtside_desktop_nav {max-width:650px;margin-top:-.15rem !important;margin-bottom:.25rem !important;}
+.st-key-courtside_desktop_nav button, .st-key-courtside_sticky_settings button {min-height:34px !important;}
+.st-key-courtside_top_division [data-testid="stWidgetLabel"] {display:none;}
+.st-key-courtside_top_division {display:block;}
+@media(max-width:700px){
+  .cs159-brand {font-size:1.2rem;}
+  .cs159-brand span {display:none;}
+  .st-key-courtside_top_division {display:none !important;}
+}
+/* Keep the settings popover in normal document flow for reliable rendering. */
+.st-key-courtside_sticky_settings {position:relative !important;z-index:10;}
+.st-key-courtside_sticky_settings button {min-height:38px !important;}
+/* Move all sidebar settings into the header popover. */
+[data-testid="stSidebar"], [data-testid="stSidebarCollapsedControl"] {display:none !important;}
+/* Native select is easier to use on narrow phones than eight stacked buttons. */
+.st-key-courtside_mobile_nav, .st-key-courtside_mobile_division_control {display:none;}
+.st-key-courtside_desktop_division_caption {display:block;}
+@media (max-width: 700px) {
+  .block-container {padding: 0.55rem 0.75rem 2rem !important; max-width:100% !important;}
+  .st-key-courtside_mobile_nav, .st-key-courtside_mobile_division_control {margin-top:-0.15rem !important; margin-bottom:0 !important;}
+  .st-key-courtside_mobile_nav [data-testid="stWidgetLabel"], .st-key-courtside_mobile_division_control [data-testid="stWidgetLabel"] {margin-bottom:0.15rem !important;}
+  [data-testid="stMainBlockContainer"] > [data-testid="stVerticalBlock"] {gap:0.75rem !important;}
+  h1 {margin-bottom:0 !important;}
+  [data-testid="stCaptionContainer"] {margin-top:0 !important;}
+  .st-key-courtside_desktop_nav, .st-key-courtside_desktop_division, .st-key-courtside_desktop_division_caption {display:none !important;}
+  .st-key-courtside_mobile_nav, .st-key-courtside_mobile_division_control {display:block !important;}
+  .st-key-courtside_mobile_nav [data-testid='stSelectbox'],
+  .st-key-courtside_mobile_division_control [data-testid='stSelectbox'] {margin-bottom:.35rem;}
+  h1 {font-size:1.75rem !important;}
+  h2 {font-size:1.35rem !important;}
+  h3 {font-size:1.15rem !important;}
+  /* Keep metric labels and team names from escaping their cards. */
+  [data-testid='stMetricValue'], .cs-profile-number {overflow-wrap:anywhere; font-size:1.15rem !important;}
+  [data-testid='stHorizontalBlock'] {gap:.5rem;}
+  .cs-profile-head {padding:10px 12px !important;}
+  .cs-profile-head h2 {font-size:1.25rem !important;}
+  .cs-profile-stat {min-height:74px !important; padding:9px 8px !important;}
+  .cs-profile-label {font-size:.58rem !important;letter-spacing:0 !important;}
+  .cs-profile-hint {font-size:.64rem !important;}
+  /* Tables and brackets scroll inside themselves, not across the whole page. */
+  [data-testid='stDataFrame'], .st-key-courtside-bracket {max-width:100%; overflow-x:auto;}
+  .element-container {max-width:100%;}
+  [data-testid='stTabs'] [data-baseweb='tab-list'] {overflow-x:auto; flex-wrap:nowrap;}
+  [data-testid='stTabs'] [data-baseweb='tab'] {flex-shrink:0;}
+}
+</style>""", unsafe_allow_html=True)
+# One site-wide logo preference. The URL setting survives browser refreshes,
+# and session state makes it consistent across every page and matchup.
+# V165: reliable two-row header: brand and controls first, page navigation second.
+if st.session_state.get("courtside_division") not in ("Men's", "Women's"):
+    st.session_state["courtside_division"] = "Men's"
+with st.container(key="courtside_header_top"):
+    brand_area, division_area, settings_area = st.columns([6, 2.0, 1.55], gap="small", vertical_alignment="center")
+    with brand_area:
+        st.markdown('<div class="cs165-brand">🏀 <strong>Courtside</strong><span>COLLEGE BASKETBALL ANALYTICS · 2026–27</span></div>', unsafe_allow_html=True)
+    with division_area:
+        with st.container(key="courtside_top_division"):
+            st.segmented_control("Division", ["Men's", "Women's"], key="courtside_division", label_visibility="collapsed")
+    with settings_area:
+        with st.container(key="courtside_sticky_settings"):
+            settings_panel = st.popover("⚙ Settings", use_container_width=True)
+sections=["Home","Games","Rankings","Players","Teams","Conferences","Tournament","Strength","Model Lab"]
+# Preserve navigation from sessions opened before SOS and SOR were combined.
+legacy_strength_tabs = {"Schedule strength": "Schedule strength (SOS)",
+                        "Record strength": "Strength of record (SOR)"}
+requested_page = st.session_state.get("courtside_requested_page")
+if requested_page in legacy_strength_tabs:
+    st.session_state["cs_strength_view"] = legacy_strength_tabs[requested_page]
+    st.session_state["courtside_page"] = "Strength"
+    st.session_state.pop("courtside_requested_page", None)
+elif requested_page in sections:
+    st.session_state["courtside_page"] = st.session_state.pop("courtside_requested_page")
+if st.session_state.get("courtside_page") in legacy_strength_tabs:
+    st.session_state["cs_strength_view"] = legacy_strength_tabs[st.session_state["courtside_page"]]
+    st.session_state["courtside_page"] = "Strength"
+if st.session_state.get('courtside_page') not in sections:
+    st.session_state['courtside_page']='Home'
+# Mobile uses one compact navigation select; desktop keeps the button row.
+# The two controls mirror the same session-state destination.
+def _mobile_go():
+    st.session_state['courtside_page'] = st.session_state['courtside_mobile_page']
+
+st.session_state['courtside_mobile_page'] = st.session_state['courtside_page']
+with st.container(key='courtside_mobile_nav'):
+    st.selectbox('Navigate Courtside', sections, key='courtside_mobile_page', on_change=_mobile_go)
+with st.container(key="courtside_desktop_nav"):
+    nav_cols = st.columns([1, 1, 1.1, 1.35, 1.05, 4.0], gap="small", vertical_alignment="center")
+    primary_pages = ["Home", "Games", "Rankings", "Tournament"]
+    more_pages = ["Players", "Teams", "Conferences", "Strength", "Model Lab"]
+    for nav_col, nav_label in zip(nav_cols[:4], primary_pages):
+        with nav_col:
+            if st.button(nav_label,
+                key=f"courtside_nav_{nav_label.lower().replace(' ', '_')}",
+                type="primary" if st.session_state['courtside_page'] == nav_label else "secondary",
+                use_container_width=True):
+                st.session_state['courtside_page'] = nav_label
+                st.rerun()
+    with nav_cols[4]:
+        with st.popover("More ▾", use_container_width=True):
+            for nav_label in more_pages:
+                if st.button(nav_label,
+                    key=f"courtside_nav_{nav_label.lower().replace(' ', '_')}",
+                    type="primary" if st.session_state['courtside_page'] == nav_label else "secondary",
+                    use_container_width=True):
+                    st.session_state['courtside_page'] = nav_label
+                    st.rerun()
+
+def _persist_logo_preference():
+    # Store the user's explicit choice outside the widget's disposable state.
+    # The URL keeps the preference across browser reloads on the same link.
+    enabled = bool(st.session_state["courtside_logos_enabled"])
+    st.session_state["courtside_logo_preference"] = enabled
+    st.query_params["logos"] = "1" if enabled else "0"
+
+if "courtside_logo_preference" not in st.session_state:
+    st.session_state["courtside_logo_preference"] = parse_logo_setting(st.query_params.get("logos", "1"))
+if "courtside_logos_enabled" not in st.session_state:
+    st.session_state["courtside_logos_enabled"] = st.session_state["courtside_logo_preference"]
+settings_panel.toggle(
+    "Show team logos", key="courtside_logos_enabled",
+    on_change=_persist_logo_preference,
+    help="Uses externally hosted ESPN team logos when available; otherwise shows team initials. School marks belong to their respective rights holders."
+)
+
+# V225: phone filters collapse automatically (best effort using request headers),
+# while desktop retains the existing inline controls. Override in Settings.
+from mobile_filters_v225 import compact_filters_enabled, mobile_client, active_game_filters
+if "courtside_compact_filters" not in st.session_state:
+    try:
+        st.session_state["courtside_compact_filters"] = mobile_client(st.context.headers)
+    except (AttributeError, RuntimeError, TypeError, ValueError):
+        st.session_state["courtside_compact_filters"] = False
+settings_panel.toggle(
+    "Compact filter panels", key="courtside_compact_filters",
+    help="Automatically on for detected phones. Turn off to show the full controls or on to condense filters on any device."
+)
+
+selected_section = st.session_state['courtside_page']
+
 
 # Mobile keeps an accessible division selector directly below the mobile page menu.
 def _mobile_division_change():
