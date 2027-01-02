@@ -1,7 +1,7 @@
 {
   "version": 203,
   "season": "2026-27",
-  "as_of_utc": "2027-01-02T13:30:36.060554Z",
+  "as_of_utc": "2027-01-02T18:44:10.693636Z",
   "status": "PROSPECTIVE_RESEARCH_ONLY_NOT_DEPLOYED",
   "production_model_modified": false,
   "published_pregame_forecasts_unchanged": true,
@@ -465,7 +465,8 @@
   "new_pairs": 0,
   "total_pairs": 2,
   "skipped": {
-    "one_or_both_teams_lack_verified_evidence": 1
+    "invalid_evidence_or_pregame_timing": 58,
+    "baseline_prediction_not_fresh_no_backfill": 113
   },
   "paired_results": {
     "mens": {
@@ -487,17 +488,12 @@
   "matchup_readiness": {
     "source": "V97 first official pregame forecast journal, future start times only",
     "counts": {
-      "upcoming_locked_mens_baselines": 165,
-      "exactly_one_team_qualified": 10,
-      "neither_team_qualified": 155,
-      "upcoming_opponents_missing_qualification": 10
+      "upcoming_locked_mens_baselines": 144,
+      "neither_team_qualified": 135,
+      "exactly_one_team_qualified": 9,
+      "upcoming_opponents_missing_qualification": 9
     },
     "opponents_to_prioritize": [
-      {
-        "team_id": "12",
-        "team": "Arizona Wildcats",
-        "upcoming_one_sided_games": 1
-      },
       {
         "team_id": "103",
         "team": "Boston College Eagles",
