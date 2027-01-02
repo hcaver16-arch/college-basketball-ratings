@@ -21,6 +21,9 @@ def official_table(previous, current_fit, games, effects=None, *, asof=None):
     Model Lab scenario supplies effects. Production always uses unadjusted priors.
     """
     out = make_combined(previous, current_fit, effects or {})
+    # An empty early-season fit can leave these columns as object dtype.
+    for column in ("Current power", "On-court rating"):
+        out[column] = pd.to_numeric(out[column], errors="raise").astype(float)
     out["Legacy power"] = out["Current power"]
     has_prior = out["Team ID"].isin(previous["Team ID"])
     priors = out.loc[has_prior].set_index("Team ID")["Preseason rating"].to_dict()
