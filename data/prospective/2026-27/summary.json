@@ -1,23 +1,23 @@
 {
   "version": 97,
   "season": "2026-27",
-  "as_of_utc": "2027-01-02T13:30:34Z",
+  "as_of_utc": "2027-01-02T18:33:57Z",
   "counts": {
     "immutable_forecasts": 10930,
-    "final_results": 5516
+    "final_results": 5517
   },
   "today": {
     "mens": {
       "games_seen": 247,
-      "forecasts_created": 2,
+      "forecasts_created": 0,
       "results_added": 0,
       "official_ratings": "available",
       "experimental_ratings": "available"
     },
     "womens": {
       "games_seen": 266,
-      "forecasts_created": 2,
-      "results_added": 0,
+      "forecasts_created": 0,
+      "results_added": 1,
       "official_ratings": "available",
       "experimental_ratings": "available"
     }
@@ -42,26 +42,26 @@
       "brier_reason": "No saved pregame win probabilities"
     },
     "womens/experimental_anchored_ridge8_v233": {
-      "graded_games": 2311,
-      "margin_mae": 14.4503,
-      "winner_accuracy_non_ties": 0.775,
-      "winner_sample": 2311,
-      "bias_actual_minus_prediction": 5.8762,
+      "graded_games": 2312,
+      "margin_mae": 14.4474,
+      "winner_accuracy_non_ties": 0.7751,
+      "winner_sample": 2312,
+      "bias_actual_minus_prediction": 5.877,
       "brier_score": null,
       "brier_reason": "No saved pregame win probabilities"
     },
     "womens/official_saved_v97": {
-      "graded_games": 2696,
-      "margin_mae": 16.6849,
-      "winner_accuracy_non_ties": 0.7763,
-      "winner_sample": 2696,
-      "bias_actual_minus_prediction": 8.2534,
+      "graded_games": 2697,
+      "margin_mae": 16.6829,
+      "winner_accuracy_non_ties": 0.7764,
+      "winner_sample": 2697,
+      "bias_actual_minus_prediction": 8.2545,
       "brier_score": null,
       "brier_reason": "No saved pregame win probabilities"
     }
   },
   "notes": [
-    "Official forecasts read saved current power snapshots; does not rebuild official rating generation.",
+    "Official V97 spans multiple eras. Use forecast_type and pair by final team IDs before model selection. Summary metrics are unverified all-game diagnostics.",
     "Only the first qualifying pre-tip forecast per game/model is retained.",
     "Outcome collection covers a rolling five-day window; rerun to catch delayed finals.",
     "Experimental model results require separately timestamped input; no experimental model is fabricated.",
