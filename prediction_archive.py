@@ -139,6 +139,7 @@ def forecast_new_games(schedule,latest,rosters,now,sport,existing_ids):
     rated=latest.copy()
     rated['Team ID']=rated['Team ID'].astype(str)
     lookup=dict(zip(rated['Team ID'],pd.to_numeric(rated['Current power'],errors='coerce')))
+    models = rated.set_index('Team ID')['Power model'].to_dict() if 'Power model' in rated else {}
     prior,current,totals,_=rosters
     ids=set(schedule['Home ID'].astype(str))|set(schedule['Away ID'].astype(str)) if not schedule.empty else set()
     adjustments=evidence_adjustments(prior,current,totals,ids)
@@ -162,7 +163,8 @@ def forecast_new_games(schedule,latest,rosters,now,sport,existing_ids):
           'Home retention %':adjustments[h]['retention'] if eligible else None,
           'Away retention %':adjustments[a]['retention'] if eligible else None,
           'Rating snapshot date':str(latest.iloc[0].get('As of UTC','')),
-          'Source':'Saved daily ratings + ESPN fixture schedule; first pre-tip forecast',
+          'Source':('Saved daily ratings + ESPN fixture schedule; first pre-tip forecast'
+                    + (f" [{models[h]} / {models[a]}]" if models else '')),
           'Experimental coefficient':'0.5 rating points per 10% retention; cap 3/team; untrained'})
     return pd.DataFrame(new,columns=FIELDS)
 

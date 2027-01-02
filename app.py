@@ -24,7 +24,8 @@ from league_transfer_lookup import scan_previous_rosters, match_candidates
 from transfer_stats import retrieve_previous_school_stats, transfer_coverage
 from roster_rating_experiment import roster_sensitivity, roster_quality
 from saved_roster_data import load_saved_data, build_team_roster_view, roster_archive_summary, team_saved_analysis, archive_counts
-from rating_engine import calculate_power, make_combined
+from rating_engine import calculate_power
+from official_ridge_v262 import MODEL as RIDGE_MODEL, official_table
 from saved_ratings import load_ratings, load_history
 from rating_movement_v233 import latest_movement
 from roster_validation import model_feature_table, backtest_readiness
@@ -929,6 +930,8 @@ if archived_teams is not None:
         st.session_state[f"teams_{SPORTS[league]}"] = archived_teams.copy()
         st.session_state[f"ratings_{SPORTS[league]}"] = archived_teams.set_index('Team ID')['Current power'].to_dict()
         st.session_state[f"saved_snapshot_{SPORTS[league]}"] = archive_identity
+    if archived_meta.get("model_id") == RIDGE_MODEL:
+        settings_panel.caption("Power model · Ridge 8 anchored to last season")
     settings_panel.caption(f"Saved power ratings: {archived_meta.get('snapshot_date', 'unknown')} (experimental)")
 else:
     settings_panel.caption('Saved daily power ratings not collected yet; calculate in Model Lab if needed.')
@@ -1470,7 +1473,7 @@ if selected_section == "Model Lab":
             if previous.empty:
                 st.error("Insufficient historical results; not producing predictions or conference ranks.")
             else:
-                combined=make_combined(previous, this_year, effects)
+                combined=official_table(previous, this_year, current_games, effects)
                 if not directory.empty:
                     conf_data=directory[["Team ID","Conference"]].drop_duplicates("Team ID")
                     combined=combined.merge(conf_data, how="left", on="Team ID")
@@ -1482,12 +1485,12 @@ if selected_section == "Model Lab":
                 st.session_state[f"ratings_{SPORTS[league]}"] = ratings_for_schedule
                 st.session_state[f"teams_{SPORTS[league]}"] = combined.copy()
                 st.caption(f"Historical finals: {previous_stats['games']:,} | Current-season finals: {current_stats['games']:,} | Rated teams: {len(combined):,}. Prior rating is zero for new teams not in last season's network.")
-                st.warning("CAUTION: This first version fits each season separately and centers each fitted network independently. Blended ratings and point spreads are exploratory until cross-season calibration and roster coverage are validated.")
+                st.caption("Ridge 8 uses last season’s power as the starting point. Teams without a prior keep their previous fallback. Uploaded adjustments affect this session only.")
                 t1,t2,t3,t4,t5=st.tabs(["Team ratings","Conference strength","Strength of schedule","Game lines","Model evaluation"])
                 with t1:
                     courtside_dataframe(combined[["Rank","Team","Conference","Preseason rating","On-court rating","Games played","Preseason weight","Current power","Rating change"]], hide_index=True,use_container_width=True)
                     st.download_button("Download team ratings", combined.to_csv(index=False).encode(),"team_ratings.csv","text/csv")
-                    st.caption("At 0, 5, 10, 15, 20 and 25 games, on-court weights are 0%, 35%, 65%, 85%, 95% and 100%. Recruiting inputs have no influence after 25 games.")
+                    st.caption("With Ridge 8, the direct preseason weight is 8 / (8 + games played). On-court performance accounts for opponent strength and location.")
                 with t2:
                     known=combined[combined["Conference"]!="Unassigned (not verified)"]
                     if known.empty:
@@ -2148,7 +2151,10 @@ if selected_section == "Teams":
                 m4.metric("Games played", int(row["Games played"]))
                 with st.expander("📈 Detailed rating breakdown", expanded=False):
                     courtside_dataframe(pd.DataFrame([row])[['Preseason rating','On-court rating','Preseason weight','Current power','Rating change']],hide_index=True,use_container_width=True)
-                    st.caption("Preseason weight drops with on-court results. Missing on-court rating means the season has not supplied enough games.")
+                    if row.get("Power model") == RIDGE_MODEL:
+                        st.caption("Ridge 8 · The preseason weight falls as results accumulate. On-court rating averages performances adjusted for opponent and venue.")
+                    else:
+                        st.caption("Preseason weight drops with on-court results. Missing on-court rating means the season has not supplied enough games.")
             else:
                 st.info("Power ratings have not been loaded for this team. Open Model Lab to calculate them.")
             if not preliminary_ratings.empty:
@@ -2194,7 +2200,7 @@ if selected_section == "Teams":
                             st.markdown("**National rank over time** (lower is better)")
                             st.line_chart(valid_rank.set_index("Snapshot date")[["Rank"]], use_container_width=True)
                     with st.expander("View dated rating records"):
-                        view_cols = [c for c in ["Snapshot date", "Rank", "Current power", "Preseason rating", "On-court rating", "Games played", "Preseason weight"] if c in trend.columns]
+                        view_cols = [c for c in ["Snapshot date", "Rank", "Current power", "Preseason rating", "On-court rating", "Games played", "Preseason weight", "Power model"] if c in trend.columns]
                         courtside_dataframe(trend[view_cols].sort_values("Snapshot date", ascending=False), hide_index=True, use_container_width=True)
                     st.caption("Only successful saved daily runs appear here. A flat graph can simply mean no games were played between snapshots; preseason numbers remain experimental.")
             team_games=games[(games["Away ID"].astype(str)==tid)|(games["Home ID"].astype(str)==tid)].copy()

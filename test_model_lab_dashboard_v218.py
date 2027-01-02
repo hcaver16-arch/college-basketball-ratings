@@ -113,9 +113,12 @@ for marker in (
     "def schedule_difficulty(",
     "def game_projection(",
     "calculate_power(",
-    "make_combined(",
+    "official_table(previous, this_year, current_games, effects)",
 ):
     assert marker in app,marker
+engine = Path("official_ridge_v262.py").read_text()
+assert "make_combined(previous, current_fit," in engine
+assert "anchored_ridge(priors, finals, ridge=RIDGE)" in engine
 assert "from live_performance_v123 import _read, _graded, _score" in page
 assert "D1 vs D1" in page and "st.line_chart" in page
 print("V218 Model Lab dashboard metrics, navigation and workflow preservation passed")

@@ -16,6 +16,7 @@ from datetime import datetime, timedelta, timezone, date
 from pathlib import Path
 from zoneinfo import ZoneInfo
 from transition_research_v227 import newcomer_game
+from official_ridge_v262 import MODEL, LEGACY, HALF
 import requests
 import pandas as pd
 
@@ -94,7 +95,38 @@ def load_official(sport,root,now,max_age_hours=48):
     if not {'Team ID','Current power'}.issubset(df.columns):return None,'saved ratings schema unavailable'
     df['Current power']=pd.to_numeric(df['Current power'],errors='coerce')
     df=df.dropna(subset=['Current power']).drop_duplicates('Team ID')
-    return {'ratings':dict(zip(df['Team ID'].astype(str),df['Current power'].astype(float))), 'asof':asof, 'id':'official_saved_v97', 'file':str(snap.relative_to(root)), 'sha256':hashlib.sha256(snap.read_bytes()).hexdigest(), 'type':'official_saved_model'},None
+    official = {'ratings':dict(zip(df['Team ID'].astype(str),df['Current power'].astype(float))),
+                'asof':asof,'id':'official_saved_v97','file':str(snap.relative_to(root)),
+                'sha256':hashlib.sha256(snap.read_bytes()).hexdigest(),'type':'official_saved_model'}
+    if meta.get('model_id') == MODEL:
+        if not {'Power model', 'Legacy power'}.issubset(df):
+            return None, 'incomplete Ridge 8 snapshot'
+        eligible = df.loc[df['Power model'].eq(MODEL)]
+        control = pd.to_numeric(eligible['Legacy power'], errors='coerce')
+        official['legacy'] = dict(zip(eligible['Team ID'].astype(str), control))
+        official['type'] = 'official_' + MODEL
+    return official, None
+
+
+def new_controls(row, model):
+    """Emit research rows only alongside a newly created V262 official lock."""
+    legacy = model.get('legacy', {})
+    h, a = row['home_id'], row['away_id']
+    if h not in legacy or a not in legacy:
+        return []
+    old_h, old_a = float(legacy[h]), float(legacy[a])
+    if not (math.isfinite(old_h) and math.isfinite(old_a)):
+        return []
+    site = 0.0 if row['neutral'] == 'true' else 3.0
+    output = []
+    for key, new_weight in ((LEGACY, 0.0), (HALF, 0.5)):
+        hp = old_h + new_weight * (model['ratings'][h] - old_h)
+        ap = old_a + new_weight * (model['ratings'][a] - old_a)
+        output.append(dict(row, model_id=key, forecast_type='research_only',
+                           home_rating=round(hp, 6), away_rating=round(ap, 6),
+                           predicted_home_margin=round(hp - ap + site, 6)))
+    return output
+
 
 def load_optional(sport,root,now,max_age_hours=48):
     # Only accept an explicit snapshot with a documented timestamp and model ID.
@@ -157,6 +189,14 @@ def new_forecasts(games,models,existing,now,season,division,minimum_lead_minutes
             projected=hm-am+(0.0 if g['neutral'] else 3.0)
             if not math.isfinite(projected):continue
             rec={'season':season,'division':division,'game_id':g['game_id'],'game_start_utc':g['game_start_utc'],'game_date_et':g['game_date_et'],'home_id':g['home_id'],'away_id':g['away_id'],'home_team':g['home_team'],'away_team':g['away_team'],'neutral':str(g['neutral']).lower(),'model_id':model['id'],'forecast_created_utc':iso(now),'ratings_snapshot_utc':iso(model['asof']),'snapshot_file':model['file'],'snapshot_sha256':model['sha256'],'home_rating':round(hm,6),'away_rating':round(am,6),'predicted_home_margin':round(projected,6),'forecast_type':model['type']}
+            if model['id'] == 'official_saved_v97' and 'legacy' in model:
+                if not all(t in model['legacy'] for t in (g['home_id'],g['away_id'])):
+                    rec['forecast_type'] = 'official_mixed_prior_coverage'
+                for control in new_controls(rec, model):
+                    control_key = (division, g['game_id'], control['model_id'])
+                    if control_key not in keys:
+                        additions.append(control)
+                        keys.add(control_key)
             additions.append(rec);keys.add(key)
     return additions
 
@@ -214,7 +254,12 @@ def run(root,now,season,minimum_lead_minutes=30,session=None):
         if errors: # Fail closed: partial response must not appear as a complete run.
             raise RuntimeError(f'{division}: could not fetch all required scoreboard days: {errors}')
         official,err=load_official(sport,root,now)
-        optional,opt_err=load_optional(sport,root,now)
+        # A V233 lock would duplicate the promoted model. Never relabel an
+        # earlier official game or add a control to one on a later pass.
+        if official is not None and 'legacy' in official:
+            optional,opt_err=None,'Ridge 8 active. Legacy and 50/50 controls accompany new eligible locks.'
+        else:
+            optional,opt_err=load_optional(sport,root,now)
         models=[m for m in (official,optional) if m is not None]
         added=new_forecasts(fetched,models,forecasts,now,season,division,minimum_lead_minutes)
         forecasts.extend(added)
@@ -222,7 +267,7 @@ def run(root,now,season,minimum_lead_minutes=30,session=None):
         info[division]={'games_seen':len(fetched),'forecasts_created':len(added),'results_added':len(settled),'official_ratings':err or 'available','experimental_ratings':opt_err or 'available'}
     if not fpath.exists() or any(v['forecasts_created'] for v in info.values()):write_csv(fpath,forecasts,FIELDS)
     if not rpath.exists() or any(v['results_added'] for v in info.values()):write_csv(rpath,results,RESULT_FIELDS)
-    value={'version':97,'season':season,'as_of_utc':iso(now),'counts':{'immutable_forecasts':len(forecasts),'final_results':len(results)},'today':info,'evaluation':report(forecasts,results),'notes':['Official forecasts read saved current power snapshots; does not rebuild official rating generation.','Only the first qualifying pre-tip forecast per game/model is retained.','Outcome collection covers a rolling five-day window; rerun to catch delayed finals.','Experimental model results require separately timestamped input; no experimental model is fabricated.','No Brier score until genuine pregame win probabilities are stored.','Research-only: no live app or model change.']}
+    value={'version':97,'season':season,'as_of_utc':iso(now),'counts':{'immutable_forecasts':len(forecasts),'final_results':len(results)},'today':info,'evaluation':report(forecasts,results),'notes':['Official V97 spans multiple eras. Use forecast_type and pair by final team IDs before model selection. Summary metrics are unverified all-game diagnostics.','Only the first qualifying pre-tip forecast per game/model is retained.','Outcome collection covers a rolling five-day window; rerun to catch delayed finals.','Experimental model results require separately timestamped input; no experimental model is fabricated.','No Brier score until genuine pregame win probabilities are stored.','Research-only: no live app or model change.']}
     summary.parent.mkdir(parents=True,exist_ok=True);summary.write_text(json.dumps(value,indent=2)+'\n')
     return value
 

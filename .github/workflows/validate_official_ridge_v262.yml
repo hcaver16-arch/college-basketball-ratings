@@ -1,0 +1,41 @@
+name: Validate official Ridge 8 and paired controls
+on:
+  pull_request:
+    paths:
+      - 'official_ridge_v262.py'
+      - 'daily_ratings.py'
+      - 'rating_engine.py'
+      - 'prior_transition_research_v229.py'
+      - 'prospective_archive_v97.py'
+      - 'prediction_archive.py'
+      - 'test_official_ridge_v262.py'
+      - '.github/workflows/validate_official_ridge_v262.yml'
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy pandas requests
+      - name: Validate both divisions without live scores or archive writes
+        run: |
+          python -m py_compile app.py daily_ratings.py prediction_archive.py prospective_archive_v97.py
+          python test_official_ridge_v262.py
+          python test_rating_reliability_v181.py
+          python test_anchored_parallel_v233.py
+          python test_prior_transition_v229.py
+          python test_health_transition_holds_v241.py
+          python test_forecast_cadence_v253.py
+          python test_independent_roster_prospective_v203.py
+          python test_shadow_forecasts_v252.py
+          python test_shadow_multifactor_v260.py
+          git diff --exit-code -- data
