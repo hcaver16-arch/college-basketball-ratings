@@ -10,7 +10,8 @@ from datetime import date, timedelta, datetime, timezone
 from pathlib import Path
 import pandas as pd
 import requests
-from rating_engine import calculate_power, make_combined
+from rating_engine import calculate_power
+from official_ridge_v262 import MODEL, official_table
 
 ROOT=Path(__file__).resolve().parent/'data'/'ratings'
 SPORTS=['mens-college-basketball','womens-college-basketball']
@@ -100,11 +101,11 @@ def run(sport, asof):
         current=pd.concat([current,new],ignore_index=True).drop_duplicates('Game ID',keep='last')
         write_csv(current,active_path)
     current_rating,current_stats=calculate_power(current)
-    combined=make_combined(prior_rating,current_rating,{})
+    combined=official_table(prior_rating,current_rating,current,asof=asof)
     combined.insert(0,'Rank',range(1,len(combined)+1))
     combined['Division']=sport
     combined['As of UTC']=datetime.now(timezone.utc).isoformat(timespec='seconds')
-    combined['Rating source']='2025-26 game margins + 2026-27 game margins (no roster adjustments)'
+    combined['Rating source']=combined['Power model'].map({MODEL: 'Ridge 8 anchored to 2025-26 game margins', 'legacy_no_prior': 'Legacy fallback without a prior'})
     # Record a daily snapshot, replacing a previous snapshot for the same UTC calendar date.
     snapshot_path=root/'latest.csv.gz'
     history_path=root/'history.csv.gz'
@@ -113,13 +114,15 @@ def run(sport, asof):
         snapshots=pd.read_csv(history_path,compression='gzip',dtype={'Team ID':str})
         snapshots=snapshots[snapshots['Snapshot date']!=str(asof)]
     else:snapshots=pd.DataFrame()
-    daily=combined[['Team ID','Team','Rank','Current power','Preseason rating','On-court rating','Games played','Preseason weight']].copy()
+    daily=combined[['Team ID','Team','Rank','Current power','Preseason rating','On-court rating','Games played','Preseason weight','Power model','Legacy power']].copy()
     daily.insert(0,'Snapshot date',str(asof))
     all_dates=pd.concat([snapshots,daily],ignore_index=True)
     write_csv(all_dates,history_path)
     details={'division':sport,'snapshot_date':str(asof),'updated_utc':datetime.now(timezone.utc).isoformat(),
       'historical_final_games':int(prior_stats['games']),'current_final_games':int(current_stats['games']),
-      'team_count':len(combined),'method':'regularized scoring margins; 2025-26 preseason prior; no automatic roster adjustment',
+      'team_count':len(combined),'model_id':MODEL,'method':'Ridge 8 anchored to 2025-26 power, home +3, margin cap 40, no automatic roster adjustment',
+      'anchored_teams':int(combined['Power model'].eq(MODEL).sum()),
+      'legacy_fallback_teams':int(combined['Power model'].ne(MODEL).sum()),
       'warning':'Season-specific fitting and scale calibration remain experimental; no betting guarantee.'}
     (root/'status.json').write_text(json.dumps(details,indent=2)+'\n')
     print(f'{sport}: {len(combined)} saved ratings, {prior_stats["games"]} historical finals, {current_stats["games"]} current finals, snapshot {asof}',flush=True)
