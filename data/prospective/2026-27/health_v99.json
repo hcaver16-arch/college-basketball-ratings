@@ -1,16 +1,16 @@
 {
   "version": 226,
   "season": "2026-27",
-  "checked_at_utc": "2027-01-02T07:08:49+00:00",
+  "checked_at_utc": "2027-01-02T18:43:53+00:00",
   "status": "ok",
   "divisions": {
     "mens": {
       "status": "ok",
       "games_seen": 298,
-      "upcoming_12h": 53,
-      "upcoming_3h": 0,
-      "verified_d1_upcoming_12h": 53,
-      "forecast_eligible_d1_upcoming_12h": 52,
+      "upcoming_12h": 122,
+      "upcoming_3h": 70,
+      "verified_d1_upcoming_12h": 115,
+      "forecast_eligible_d1_upcoming_12h": 114,
       "expected_transition_holds_upcoming_12h": 1,
       "expected_forecast_holds": [
         {
@@ -24,29 +24,40 @@
           "reason": "V227_MANUAL_HOLD_PENDING_VALIDATION"
         }
       ],
-      "excluded_non_d1_upcoming_12h": 0,
+      "excluded_non_d1_upcoming_12h": 7,
       "d1_classification_available": true,
-      "official_forecasts_total": 2990,
+      "official_forecasts_total": 2991,
       "final_results_total": 2820,
       "results_waiting_for_next_archive": 0,
-      "archive_as_of_utc": "2027-01-02T05:55:39+00:00",
+      "archive_as_of_utc": "2027-01-02T18:33:57+00:00",
       "issues": []
     },
     "womens": {
       "status": "ok",
       "games_seen": 326,
-      "upcoming_12h": 60,
-      "upcoming_3h": 0,
-      "verified_d1_upcoming_12h": 59,
-      "forecast_eligible_d1_upcoming_12h": 59,
-      "expected_transition_holds_upcoming_12h": 0,
-      "expected_forecast_holds": [],
-      "excluded_non_d1_upcoming_12h": 1,
+      "upcoming_12h": 101,
+      "upcoming_3h": 77,
+      "verified_d1_upcoming_12h": 98,
+      "forecast_eligible_d1_upcoming_12h": 97,
+      "expected_transition_holds_upcoming_12h": 1,
+      "expected_forecast_holds": [
+        {
+          "game_id": "401916226",
+          "home_id": "2046",
+          "away_id": "2697",
+          "matchup": "West Florida Argonauts @ Austin Peay Governors",
+          "held_team_ids": [
+            "2697"
+          ],
+          "reason": "V227_MANUAL_HOLD_PENDING_VALIDATION"
+        }
+      ],
+      "excluded_non_d1_upcoming_12h": 3,
       "d1_classification_available": true,
-      "official_forecasts_total": 2869,
-      "final_results_total": 2696,
+      "official_forecasts_total": 2870,
+      "final_results_total": 2697,
       "results_waiting_for_next_archive": 0,
-      "archive_as_of_utc": "2027-01-02T05:55:39+00:00",
+      "archive_as_of_utc": "2027-01-02T18:33:57+00:00",
       "issues": []
     }
   },
