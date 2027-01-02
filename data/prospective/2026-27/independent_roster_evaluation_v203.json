@@ -1,7 +1,7 @@
 {
   "version": 203,
   "season": "2026-27",
-  "as_of_utc": "2027-01-02T00:05:11.427384Z",
+  "as_of_utc": "2027-01-02T05:55:41.849339Z",
   "status": "PROSPECTIVE_RESEARCH_ONLY_NOT_DEPLOYED",
   "production_model_modified": false,
   "published_pregame_forecasts_unchanged": true,
@@ -465,7 +465,7 @@
   "new_pairs": 0,
   "total_pairs": 2,
   "skipped": {
-    "one_or_both_teams_lack_verified_evidence": 5
+    "one_or_both_teams_lack_verified_evidence": 19
   },
   "paired_results": {
     "mens": {
@@ -487,10 +487,10 @@
   "matchup_readiness": {
     "source": "V97 first official pregame forecast journal, future start times only",
     "counts": {
-      "upcoming_locked_mens_baselines": 145,
-      "exactly_one_team_qualified": 9,
-      "neither_team_qualified": 136,
-      "upcoming_opponents_missing_qualification": 9
+      "upcoming_locked_mens_baselines": 164,
+      "exactly_one_team_qualified": 10,
+      "neither_team_qualified": 154,
+      "upcoming_opponents_missing_qualification": 10
     },
     "opponents_to_prioritize": [
       {
@@ -501,6 +501,11 @@
       {
         "team_id": "103",
         "team": "Boston College Eagles",
+        "upcoming_one_sided_games": 1
+      },
+      {
+        "team_id": "156",
+        "team": "Creighton Bluejays",
         "upcoming_one_sided_games": 1
       },
       {
