@@ -63,7 +63,7 @@ assert report["matched_games"] == len(season)
 assert report["status"] == "TOO_FEW_INFORMATIVE_MATCHUPS_FOR_MODEL_SELECTION"
 assert 0 < report["informative_model_disagreement_games"] < len(matched)
 assert set(report["metrics"]) == {"prior_only","legacy_replay","anchored_ridge8"}
-assert all(r["latest_training_day"] is None or r["latest_training_day"] < r["day"]
+assert all(pd.isna(r["latest_training_day"]) or r["latest_training_day"] < r["day"]
            for r in matched.to_dict("records"))
 ill = matched[matched.game_id.eq("1")].iloc[0]
 assert ill.day == "2026-11-02" and ill.latest_training_day == "2026-11-01"
